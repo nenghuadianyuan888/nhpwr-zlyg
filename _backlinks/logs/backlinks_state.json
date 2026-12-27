@@ -1,45 +1,170 @@
 {
-  "updated_at": "2026-12-27T13:15:06+08:00",
+  "updated_at": "2026-12-27T23:55:39+08:00",
   "last_run": {
-    "at": "2026-12-27T13:14:50+08:00",
+    "at": "2026-12-27T23:52:17+08:00",
     "processed": [
       {
-        "key": "bh_linkcentre_com",
+        "key": "bh_seo_friend_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_myseodirectory_info",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_viesearch_com",
+        "status": "failed",
+        "detail": "提交后返回报错: {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before s"
+      },
+      {
+        "key": "bh_freeonlinesubmitdirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_bestdirectory4you_com",
+        "status": "failed",
+        "detail": "GET 失败: HTTPConnectionPool(host='www.bestdirectory4you.com', port=80): Read timed out. (read timeout=25)"
+      },
+      {
+        "key": "bh_rdirectory_net",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_exampledir_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_submitdirectory_org",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_ezilon_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_ebay_dir_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_upsdirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_syndirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_smoothdirectory_com",
         "status": "skipped",
         "detail": "未能映射标题字段"
       },
       {
-        "key": "bh_jayde_com",
+        "key": "bh_splashdirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_sitedirectory_biz",
+        "status": "failed",
+        "detail": "GET HTTP 503 / 空响应"
+      },
+      {
+        "key": "bh_one_sublime_directory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_tkdirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_linkate_net",
+        "status": "failed",
+        "detail": "未识别到成功提示: Digital Business Cards, NFC & WhatsApp Stores | Linkate كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل معنا AR Arabic English دخول ابدأ "
+      },
+      {
+        "key": "bh_gimpsy_com",
+        "status": "skipped",
+        "detail": "未能映射 URL 字段"
+      },
+      {
+        "key": "bh_afunnydir_com",
+        "status": "failed",
+        "detail": "GET HTTP 503 / 空响应"
+      },
+      {
+        "key": "bh_authorizeddir_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_exactseek_com",
         "status": "skipped",
         "detail": "页面含验证码/Cloudflare 防护，跳过"
       },
       {
-        "key": "bh_mediafiredirectlink_com",
+        "key": "bh_linksider_com",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_suggest_link_net",
+        "key": "bh_the_free_directory_co_uk",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_monsterlinkdirectory_com",
+        "key": "bh_justanotherdirectory_com",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_activdirectory_net",
+        "key": "bh_goaldir_com",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_simple_directory_net",
+        "key": "bh_incrawler_com",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_global_weblinks_com",
+        "key": "bh_abstractdirectory_net",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_sitedir_net",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_directorycritic_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_acedirectory_org",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_01webdirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_directory4_org",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       }
@@ -532,6 +657,243 @@
       "attempts": 1,
       "at": "2026-12-27T13:15:06+08:00",
       "name": "global-weblinks.com"
+    },
+    "bh_seo_friend_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:52:18+08:00",
+      "name": "seo-friend.com"
+    },
+    "bh_myseodirectory_info": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:52:25+08:00",
+      "name": "myseodirectory.info"
+    },
+    "bh_viesearch_com": {
+      "status": "failed",
+      "http": 429,
+      "url": "https://viesearch.com/submit",
+      "detail": "提交后返回报错: {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}",
+      "attempts": 1,
+      "at": "2026-12-27T23:52:29+08:00",
+      "name": "viesearch.com"
+    },
+    "bh_freeonlinesubmitdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:52:33+08:00",
+      "name": "freeonlinesubmitdirectory.com"
+    },
+    "bh_bestdirectory4you_com": {
+      "status": "failed",
+      "detail": "GET 失败: HTTPConnectionPool(host='www.bestdirectory4you.com', port=80): Read timed out. (read timeout=25)",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:00+08:00",
+      "name": "bestdirectory4you.com"
+    },
+    "bh_rdirectory_net": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:03+08:00",
+      "name": "rdirectory.net"
+    },
+    "bh_exampledir_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:07+08:00",
+      "name": "exampledir.com"
+    },
+    "bh_submitdirectory_org": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:11+08:00",
+      "name": "submitdirectory.org"
+    },
+    "bh_ezilon_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:14+08:00",
+      "name": "ezilon.com"
+    },
+    "bh_ebay_dir_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:17+08:00",
+      "name": "ebay-dir.com"
+    },
+    "bh_upsdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:21+08:00",
+      "name": "upsdirectory.com"
+    },
+    "bh_syndirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:27+08:00",
+      "name": "syndirectory.com"
+    },
+    "bh_smoothdirectory_com": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:32+08:00",
+      "name": "smoothdirectory.com"
+    },
+    "bh_splashdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:37+08:00",
+      "name": "splashdirectory.com"
+    },
+    "bh_sitedirectory_biz": {
+      "status": "failed",
+      "http": 503,
+      "detail": "GET HTTP 503 / 空响应",
+      "attempts": 1,
+      "at": "2026-12-27T23:53:57+08:00",
+      "name": "sitedirectory.biz"
+    },
+    "bh_one_sublime_directory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:00+08:00",
+      "name": "one-sublime-directory.com"
+    },
+    "bh_tkdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:08+08:00",
+      "name": "tkdirectory.com"
+    },
+    "bh_linkate_net": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://linkate.net/",
+      "detail": "未识别到成功提示: Digital Business Cards, NFC & WhatsApp Stores | Linkate كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل معنا AR Arabic English دخول ابدأ مجاناً كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل مع",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:14+08:00",
+      "name": "linkate.net"
+    },
+    "bh_gimpsy_com": {
+      "status": "skipped",
+      "detail": "未能映射 URL 字段",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:17+08:00",
+      "name": "gimpsy.com"
+    },
+    "bh_afunnydir_com": {
+      "status": "failed",
+      "http": 503,
+      "detail": "GET HTTP 503 / 空响应",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:24+08:00",
+      "name": "afunnydir.com"
+    },
+    "bh_authorizeddir_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:31+08:00",
+      "name": "authorizeddir.com"
+    },
+    "bh_exactseek_com": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:35+08:00",
+      "name": "exactseek.com"
+    },
+    "bh_linksider_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:37+08:00",
+      "name": "linksider.com"
+    },
+    "bh_the_free_directory_co_uk": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:42+08:00",
+      "name": "the-free-directory.co.uk"
+    },
+    "bh_justanotherdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:51+08:00",
+      "name": "justanotherdirectory.com"
+    },
+    "bh_goaldir_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:54+08:00",
+      "name": "goaldir.com"
+    },
+    "bh_incrawler_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:54:59+08:00",
+      "name": "incrawler.com"
+    },
+    "bh_abstractdirectory_net": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:55:05+08:00",
+      "name": "abstractdirectory.net"
+    },
+    "bh_sitedir_net": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:55:10+08:00",
+      "name": "sitedir.net"
+    },
+    "bh_directorycritic_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:55:13+08:00",
+      "name": "directorycritic.com"
+    },
+    "bh_acedirectory_org": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:55:19+08:00",
+      "name": "acedirectory.org"
+    },
+    "bh_01webdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:55:22+08:00",
+      "name": "01webdirectory.com"
+    },
+    "bh_directory4_org": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T23:55:39+08:00",
+      "name": "directory4.org"
     }
   }
 }
