@@ -51,7 +51,7 @@ jobs:
       - name: Deploy dist to gh-pages (GitHub Pages)
         run: |
           rm -rf dist && mkdir -p dist
-          rsync -a --exclude='.git' --exclude='dist' --exclude='_build' --exclude='.github' --exclude='.gitignore' --exclude='README.md' ./ dist/
+          rsync -a --exclude='.git' --exclude='dist' --exclude='_build' --exclude='_backlinks' --exclude='_ops' --exclude='.github' --exclude='.gitignore' --exclude='README.md' ./ dist/
           echo "zlyg.nhpwr.com" > dist/CNAME
           touch dist/.nojekyll
           cd dist

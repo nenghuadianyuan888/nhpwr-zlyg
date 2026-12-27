@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-27T12:05:50+08:00",
+  "last_run": {
+    "at": "2026-12-27T12:05:47+08:00",
+    "processed": [
+      {
+        "key": "terralink",
+        "status": "published",
+        "detail": "listing verified"
+      }
+    ]
+  },
+  "targets": {
+    "terralink": {
+      "status": "published",
+      "url": "https://rjcwild.xyz/sites/zlyg.nhpwr.com",
+      "http": 200,
+      "detail": "listing verified",
+      "attempts": 1,
+      "at": "2026-12-27T12:05:50+08:00",
+      "name": "TerraLink"
+    }
+  }
+}
