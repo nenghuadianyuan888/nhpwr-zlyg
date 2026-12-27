@@ -48,7 +48,11 @@ def main():
             return None
 
     opener = urllib.request.build_opener(NoRedirect)
-    req = urllib.request.Request("http://" + DOMAIN + "/", method="GET")
+    # Cloudflare 会拦截默认的 Python-urllib User-Agent（返回 403），这里使用普通浏览器 UA
+    req = urllib.request.Request("http://" + DOMAIN + "/", method="GET", headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    })
     try:
         resp = opener.open(req, timeout=25)
         print("http: status=%d (no redirect)" % resp.status)
