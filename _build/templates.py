@@ -504,6 +504,7 @@ def render_page(site, page, root, footer_cols):
 <meta property="og:locale" content="{'zh_CN' if lang == 'zh' else 'en_US'}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#006ef1">
+<meta name="msvalidate.01" content="6AD877B328987A6992A62F83A4A03260">
 <link rel="icon" href="{root}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/css/style.css">
 <link rel="stylesheet" href="{root}assets/css/sct.css">
