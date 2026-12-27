@@ -1,2 +1,17 @@
-[backlinks] submitting meweblink MeWebLink
-[backlinks] meweblink {"status": "published", "url": "https://meweblink.com/site/15999-zlyg-nhpwr-com/", "http": 200, "detail": "listing verified", "attempts": 1, "at": "2026-12-27T12:07:28+08:00", "name": "MeWebLink"}
+[backlinks] try bh_linkcentre_com linkcentre.com
+[backlinks] bh_linkcentre_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-27T13:14:51+08:00", "name": "linkcentre.com"}
+[backlinks] try bh_jayde_com jayde.com
+[backlinks] bh_jayde_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-27T13:14:53+08:00", "name": "jayde.com"}
+[backlinks] try bh_mediafiredirectlink_com mediafiredirectlink.com
+[backlinks] bh_mediafiredirectlink_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-27T13:14:55+08:00", "name": "mediafiredirectlink.com"}
+[backlinks] try bh_suggest_link_net suggest-link.net
+[backlinks] bh_suggest_link_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-27T13:14:57+08:00", "name": "suggest-link.net"}
+[backlinks] try bh_monsterlinkdirectory_com monsterlinkdirectory.com
+[backlinks] bh_monsterlinkdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-27T13:14:59+08:00", "name": "monsterlinkdirectory.com"}
+[backlinks] try bh_activdirectory_net activdirectory.net
+[backlinks] bh_activdirectory_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-27T13:15:01+08:00", "name": "activdirectory.net"}
+[backlinks] try bh_simple_directory_net simple-directory.net
+[backlinks] bh_simple_directory_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-27T13:15:04+08:00", "name": "simple-directory.net"}
+[backlinks] try bh_global_weblinks_com global-weblinks.com
+[backlinks] bh_global_weblinks_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-27T13:15:06+08:00", "name": "global-weblinks.com"}
+[backlinks] run finished: delivered=0 attempted=8 remaining=44
