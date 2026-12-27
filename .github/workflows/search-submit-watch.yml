@@ -1,0 +1,32 @@
+name: search-submit-watch
+
+# 每 30 分钟检查一次自定义域名是否已上线；一旦上线，自动向 Bing/IndexNow 提交全量 sitemap URL，
+# 并向 Bing/Google 提交 sitemap。状态落盘后只执行一次，不重复提交。
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: search-submit-watch-zlyg
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Submit sitemap when site is live
+        run: python3 _build/search_submit.py --site zlyg
+      - name: Commit submit state if changed
+        run: |
+          git config user.name "nhpwr-bot"
+          git config user.email "18766446695@163.com"
+          git add _build/search_submit_state_zlyg.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no state change"; else git commit -m "seo: submit sitemap to Bing and Google" && git pull --rebase origin main && git push origin HEAD:main; fi

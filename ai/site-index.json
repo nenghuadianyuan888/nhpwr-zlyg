@@ -1,0 +1,1310 @@
+{
+ "site": "DC Remote Power Supply",
+ "site_zh": "能华直流远供电源",
+ "site_key": "zlyg",
+ "url": "https://zlyg.nhpwr.com",
+ "languages": [
+  "zh-CN",
+  "en"
+ ],
+ "generated_at": "2026-12-27",
+ "page_count": 142,
+ "sections": [
+  "products",
+  "solutions",
+  "selection",
+  "cases",
+  "support",
+  "news",
+  "about",
+  "contact"
+ ],
+ "contact": {
+  "company": "济南能华机电设备有限公司",
+  "company_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "phone": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com",
+  "address": "山东省济南市高新区联合财富广场1号楼1506"
+ },
+ "pages": [
+  {
+   "url": "https://zlyg.nhpwr.com/",
+   "rel": "",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源_直流远供系统_高压直流远供电源厂家-能华",
+   "description": "济南能华机电专注直流远供电源系统，提供局端电源发生器、隔离转换器、远端机、终端智能电源转换柜与户外远供电源柜，把 380V 市电升压到 400–1500V 直流并送到 3–20km 外的分散负载，支持按距离与负载选型报价。",
+   "priority": "1.0"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/",
+   "rel": "products/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源_产品中心_局端/隔离/末端/户外柜全系-能华",
+   "description": "直流远供设备全系产品：局端电源发生器、模块化机架、隔离转换器、远端机及户外远供电源柜，按场景快速选型，提供参数表与选型支持。",
+   "priority": "0.95"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/headend/",
+   "rel": "products/headend/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供局端设备_远供电源发生器_模块化机架-能华",
+   "description": "局端发生设备负责将市电升压为可远距离输送的直流母线，含远供电源发生器与模块化电源机架，支持并机扩容与绝缘监测，适用于高速、隧道、通信机房。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/headend/power-generator.html",
+   "rel": "products/headend/power-generator.html",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源发生器_ZGY-SG系列_直流远供局端升压电源-能华",
+   "description": "ZGY-SG 系列远供电源发生器：AC 380V 输入、DC 400–1500V 输出，10–60kW 多型号，具备软启动、限流、绝缘监测与并机扩容，适用于 3–20km 级远距离供电。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/headend/modular-rack.html",
+   "rel": "products/headend/modular-rack.html",
+   "lang": "zh",
+   "type": "",
+   "title": "模块化远供电源机架_ZGY-RM系列_4U热插拔远供电源-能华",
+   "description": "ZGY-RM 系列模块化远供电源机架，4U 机架/多柜并机，5–50kW 容量，模块热插拔与 N+1 冗余，输出 DC 48V，适用于通信机房、收费站与隧道控制室集中供电。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/transmission/",
+   "rel": "products/transmission/",
+   "lang": "zh",
+   "type": "",
+   "title": "线路传输与隔离_隔离电源转换器_远距离供电变换设备-能华",
+   "description": "远距离线路传输与隔离设备：隔离电源转换器与户外双规格隔离转换器，抑制地电位差与共模干扰，支持升压/降压补偿线路压降，适用于隧道、立杆与港口堆场。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/transmission/isolation-converter.html",
+   "rel": "products/transmission/isolation-converter.html",
+   "lang": "zh",
+   "type": "",
+   "title": "隔离电源转换器_ZGY-IT系列_1:1电气隔离远供隔离设备-能华",
+   "description": "ZGY-IT 系列隔离电源转换器，5–30kVA，1:1 电气隔离，抑制地电位差与共模干扰，输出畸变低、过载能力强，适用于监控机房、收费亭、隧道控制柜与通信机房。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/transmission/outdoor-isolation-converter.html",
+   "rel": "products/transmission/outdoor-isolation-converter.html",
+   "lang": "zh",
+   "type": "",
+   "title": "户外隔离转换器_ZGY-ITB系列_IP55户外双规格-能华",
+   "description": "ZGY-ITB 系列户外隔离转换器，3–50kVA，壁挂/落地两种柜体，IP55 防护，支持 AC 220V/380V 输入输出，适用于立杆设备、隧道洞口、港口泵站等户外场景。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/terminal/",
+   "rel": "products/terminal/",
+   "lang": "zh",
+   "type": "",
+   "title": "远端供电设备_远距离供电终端转换器_远端机-能华",
+   "description": "末端转换与配电设备：远程供电系统远端机与终端智能电源转换柜，将 DC 400–1500V 远供母线转换为 AC 220V / DC 48V，IP65 户外与室内机型齐全，就近供给前端负载。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html",
+   "rel": "products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "zh",
+   "type": "",
+   "title": "终端智能电源转换柜_ZGY-ATS系列_DC400-1500V转220V48V-能华",
+   "description": "ZGY-ATS 系列终端智能电源转换柜，将 DC 400–1500V 远供母线转换为 AC 220V 与 DC 48V，5–30kVA，室内 IP54 / 户外 IP55 可选，适用于 ETC 门架、监控箱、隧道区域控制器。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/terminal/remote-terminal.html",
+   "rel": "products/terminal/remote-terminal.html",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电远端机_ZGY-RT系列_AC220V与DC48V输出-能华",
+   "description": "ZGY-RT 系列远程供电系统远端机，1–10kW，将 DC 400–1500V 降压为 DC 48V / AC 220V，IP65 壁挂/落地、IP66 不锈钢防腐，适用于路侧设备、ETC 门架、隧道与海边盐雾环境。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/outdoor/",
+   "rel": "products/outdoor/",
+   "lang": "zh",
+   "type": "",
+   "title": "户外远距离供电设备_室外远供电源柜_远供电源模块-能华",
+   "description": "户外远距离供电设备：智能室外远供电源柜、户外一体化远供电源柜、综合智能配电远供柜、铸铝防水与铝壳室外远供电源模块，IP55–IP67 防护，适应抱杆、立杆、盐雾与高温环境。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html",
+   "rel": "products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "zh",
+   "type": "",
+   "title": "智能室外远供电源柜_ZGY-OC系列_IP55双开门远供柜-能华",
+   "description": "ZGY-OC 系列智能室外远供电源柜，5–25kVA，双开门防护柜，集成远供转换、配电与温控，IP55/IP65 可选，适用于立杆监控、隧道洞口、收费站、港口园区。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/outdoor/integrated-outdoor-cabinet.html",
+   "rel": "products/outdoor/integrated-outdoor-cabinet.html",
+   "lang": "zh",
+   "type": "",
+   "title": "户外一体化远供电源柜_ZGY-OI系列_窄体IP65远供柜-能华",
+   "description": "ZGY-OI 系列户外一体化远供电源柜，3–15kW，窄体一体化设计，DC 400–1500V 输入、DC 48V / AC 220V 输出，IP65 壁挂/落地，IP66 不锈钢防腐，适合立杆、壁挂与占地受限点位。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/outdoor/smart-distribution-cabinet.html",
+   "rel": "products/outdoor/smart-distribution-cabinet.html",
+   "lang": "zh",
+   "type": "",
+   "title": "综合智能配电远供柜_ZGY-PD系列_远供配电计量监控一体-能华",
+   "description": "ZGY-PD 系列综合智能配电远供柜，20–100kVA，集远供、配电、计量、监控与保护于一体，AC 380V 输入、DC 48V / AC 220V 输出，IP54 落地，适用于收费站、隧道洞口、园区与港口集中配电。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/outdoor/cast-aluminum-module.html",
+   "rel": "products/outdoor/cast-aluminum-module.html",
+   "lang": "zh",
+   "type": "",
+   "title": "铸铝防水远供电源模块_ZGY-M系列_IP67抱杆安装-能华",
+   "description": "ZGY-M 系列铸铝防水远供电源模块，5–10kW，IP67 防护，压铸铝壳体，抱杆/挂墙安装，输入 DC 400–1500V，输出 DC 48V，适用于单点监控、通信点位、海边盐雾与高温地区。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/products/outdoor/aluminum-module.html",
+   "rel": "products/outdoor/aluminum-module.html",
+   "lang": "zh",
+   "type": "",
+   "title": "铝壳室外远供电源模块_ZGY-ML系列_IP66轻量化-能华",
+   "description": "ZGY-ML 系列铝壳室外远供电源模块，3–8kW，铝型材壳体轻量化设计，IP66 防护，抱杆/挂墙安装，DC 400–1500V 转 DC 48V，适用于立杆摄像机、路侧设备与狭小安装空间。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/solutions/",
+   "rel": "solutions/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源解决方案_按场景选型配置-能华",
+   "description": "按行业场景查看直流远供方案：高速公路 ETC、隧道管廊、视频监控、通信基站、港口码头、海岛边海防，给出系统架构、设备配置与选型要点。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/solutions/highway-etc.html",
+   "rel": "solutions/highway-etc.html",
+   "lang": "zh",
+   "type": "",
+   "title": "高速公路远距离供电方案_ETC门架与路侧远供-能华",
+   "description": "高速公路 ETC 门架与路侧远供方案：收费站机房集中升压，沿电缆将 DC 400–1500V 送到门架，远端机降压为 48V/220V，解决点多线长、取电难、维护远的问题，附设备配置清单。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/solutions/tunnel.html",
+   "rel": "solutions/tunnel.html",
+   "lang": "zh",
+   "type": "",
+   "title": "隧道远距离供电方案_洞口集中升压_洞内分段降压-能华",
+   "description": "隧道与地下管廊远供方案：洞口变电所集中升压，洞内分段布置 IP65 远端机与户外柜，减少潮湿狭小空间配电设备，降低压降与维护量，适用于公路隧道与综合管廊。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/solutions/video-surveillance.html",
+   "rel": "solutions/video-surveillance.html",
+   "lang": "zh",
+   "type": "",
+   "title": "视频监控远距离供电方案_平安城市雪亮工程前端远供-能华",
+   "description": "视频监控前端远供方案：集中电源点升压，沿主干电缆送到各立杆，通过远端机或 IP67 模块就近转 DC 48V，解决监控点位分散、拉市电成本高的问题，附立杆配置清单。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/solutions/communication-base-station.html",
+   "rel": "solutions/communication-base-station.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信基站远距离供电方案_5G基站与通信点位远供-能华",
+   "description": "5G 基站与通信点位远供方案：机房模块化机架集中供电，远端站点用远端机或电源模块降压，兼容通信 48V 设备，适用于基站、微波站、直放站与通信机房远距覆盖。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/solutions/port.html",
+   "rel": "solutions/port.html",
+   "lang": "zh",
+   "type": "",
+   "title": "港口码头远距离供电方案_堆场远供电源_耐盐雾-能华",
+   "description": "港口码头与堆场远距离供电方案：高防护电源模块与远端机组合，应对盐雾、潮湿、高温环境，覆盖岸桥、场桥、闸口、堆场照明与监控等分散负载，附防腐选型建议。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/solutions/island-border.html",
+   "rel": "solutions/island-border.html",
+   "lang": "zh",
+   "type": "",
+   "title": "海岛边海防偏远站点远距离供电方案-能华",
+   "description": "海岛、边海防与偏远站点远供方案：取电难、登点维护成本高，用耐盐雾不锈钢设备与集中远供减少上点次数，支持光伏/柴发/市电多能源输入场景，附耐候选型建议。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/selection/guide.html",
+   "rel": "selection/guide.html",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电系统选型指南_五步算出设备配置-能华",
+   "description": "远距离供电系统怎么选？按「最远距离→总负载与同时率→送出电压→线径与压降→局端/末端设备」五步计算，附选型表、典型配置组合与询价清单，工程师可直接照着算。",
+   "priority": "0.92"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/selection/voltage-drop-calculation.html",
+   "rel": "selection/voltage-drop-calculation.html",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电如何计算_线径截面积与压降计算公式-能华",
+   "description": "远距离供电计算教程：给出直流线路压降公式 ΔU=2×I×L×ρ/S、导线截面积反推公式与算例，解释电压、电流、截面、距离四者关系，附在线计算器与选型建议。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/selection/dc-vs-ac.html",
+   "rel": "selection/dc-vs-ac.html",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供和交流远供区别_三种远距离供电方式对比-能华",
+   "description": "对比直流远供、交流远供与本地取电三种方式：在传输距离、线径成本、压降、防护与维护上的差异，给出不同距离和场景的选型建议，帮助判断该不该上直流远供。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/selection/working-principle.html",
+   "rel": "selection/working-principle.html",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供系统原理_远距离供电系统组成与工作原理-能华",
+   "description": "图解直流远供系统原理：局端升压—线路传输—末端降压三部分组成，说明为什么升压能送得更远、局端与远端如何配合、绝缘监测与保护如何配置。",
+   "priority": "0.82"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/selection/faq.html",
+   "rel": "selection/faq.html",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电常见问题FAQ_距离_压降_安装_故障-能华",
+   "description": "汇总远距离供电常见问题：能供多远、电压不够怎么办、12V/24V 供电不足如何解决、线径怎么选、局端与远端区别、安装接线与故障排查，工程师问答式解答。",
+   "priority": "0.8"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/cases/",
+   "rel": "cases/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供案例_高速公路隧道项目实录-能华",
+   "description": "直流远供项目案例汇总：高速公路 ETC、隧道等场景，记录项目背景、供电距离、设备配置与运行效果，附配置清单。",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/cases/highway-etc.html",
+   "rel": "cases/highway-etc.html",
+   "lang": "zh",
+   "type": "",
+   "title": "高速公路ETC门架远供案例_项目配置与运行效果-能华",
+   "description": "高速公路 ETC 门架远供项目案例：记录项目背景、供电距离、设备配置清单、实施要点与运行效果，供同类高速机电项目参考。",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/cases/tunnel.html",
+   "rel": "cases/tunnel.html",
+   "lang": "zh",
+   "type": "",
+   "title": "隧道远距离供电案例_项目配置与运行效果-能华",
+   "description": "隧道远距离供电项目案例：记录隧道长度、洞口升压与洞内分段配置、设备清单与运行效果，供隧道机电项目参考。",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/support/downloads.html",
+   "rel": "support/downloads.html",
+   "lang": "zh",
+   "type": "",
+   "title": "资料下载中心_直流远供选型手册_说明书与图纸-能华",
+   "description": "免费下载直流远供相关资料：产品选型手册、说明书、系统拓扑图、接线图与 CAD 图纸，按产品分类检索，留资后获取下载链接。",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/support/installation.html",
+   "rel": "support/installation.html",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供安装调试指南_接线图与验收要点-能华",
+   "description": "直流远供设备安装调试指南：开箱检查、局端与远端接线、防雷接地、上电顺序、通讯调试与试运行验收，附接线示意图与常见错误清单。",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/support/inquiry-checklist.html",
+   "rel": "support/inquiry-checklist.html",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供选型询价清单_6项参数快速报价-能华",
+   "description": "提交直流远供项目询价前请准备：最远供电距离、负载总功率、负载电压、点位数量、安装环境、现有供电条件，附在线询价表单，技术工程师 1 个工作日内回复配置与报价。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/about/",
+   "rel": "about/",
+   "lang": "zh",
+   "type": "",
+   "title": "关于能华_远距离供电设备厂家_济南能华机电设备有限公司-能华",
+   "description": "济南能华机电设备有限公司专注电源设备研发与制造，提供远距离供电系统成套设备、直流远供电源与非标定制，具备生产与检测能力，服务高速、隧道、监控、通信等行业。",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/about/factory.html",
+   "rel": "about/factory.html",
+   "lang": "zh",
+   "type": "",
+   "title": "工厂与检测能力_远供电源生产厂家_济南能华机电-能华",
+   "description": "走进能华生产车间与检测环节：钣金加工、装配、老化测试、电气性能检测与出厂检验，展示远距离供电设备从订单到交付的质量控制过程。",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/about/quality.html",
+   "rel": "about/quality.html",
+   "lang": "zh",
+   "type": "",
+   "title": "资质与质量体系_远供电源认证与检测报告-能华",
+   "description": "能华质量管理体系与产品资质：ISO9001 质量管理、产品认证、第三方检测报告与出厂检验标准，确保远距离供电设备稳定可靠交付。",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/contact/",
+   "rel": "contact/",
+   "lang": "zh",
+   "type": "",
+   "title": "联系我们_直流远供设备选型咨询与报价-能华",
+   "description": "联系济南能华机电：电话/微信 18766446695，提交直流远供选型需求或询价表单，技术工程师 1 个工作日内回复配置建议与报价，支持全国发货与现场调试。",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/",
+   "rel": "news/",
+   "lang": "zh",
+   "type": "",
+   "title": "新闻资讯_直流远供技术文章与行业动态-能华",
+   "description": "直流远供技术文章与公司动态：原理、选型计算、安装调试、故障排查与场景应用案例，持续更新，帮助工程技术人员解决现场问题。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e08/",
+   "rel": "news/e08/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源非标定制：非标远供电源柜定制流程：从需求到交付_直流远供电源_能华",
+   "description": "远供电源非标定制：远供电源非标定制：需求表。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e07/",
+   "rel": "news/e07/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供设备质保：远供设备的交期、质保与售后怎么谈_直流远供电源_能华",
+   "description": "远供设备质保：远供设备质保：标准交期与加急。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e06/",
+   "rel": "news/e06/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供系统成本：远供系统全生命周期成本怎么算？_直流远供电源_能华",
+   "description": "远供系统成本：远供系统成本：初投资、电缆成本、线路损耗、运维人工、故障损失。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e05/",
+   "rel": "news/e05/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源验厂：远供设备怎么验厂？工厂审查清单_直流远供电源_能华",
+   "description": "远供电源验厂：远供电源验厂：生产设备。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e04/",
+   "rel": "news/e04/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供设备采购清单与招标技术要求模板_直流远供电源_能华",
+   "description": "直流远供设备采购：直流远供设备采购：设备清单模板。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e03/",
+   "rel": "news/e03/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源价格：直流远供设备价格由什么决定？一份报价的构成_直流远供电源_",
+   "description": "直流远供电源价格：直流远供电源价格：功率与容量。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e02/",
+   "rel": "news/e02/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源十大品牌：远供电源品牌排名靠谱吗？看懂榜单背后的口径_直流远供电源_",
+   "description": "远供电源十大品牌：远供电源十大品牌：榜单的来源与局限。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/e01/",
+   "rel": "news/e01/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源厂家怎么选？6 个维度逐项核对_直流远供电源_能华",
+   "description": "直流远供电源厂家：直流远供电源厂家：资质与检测。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d12/",
+   "rel": "news/d12/",
+   "lang": "zh",
+   "type": "",
+   "title": "无市电远距离供电：野外无市电监控点：远供、光伏、柴发怎么选_直流远供电源_能",
+   "description": "无市电远距离供电：无市电远距离供电：初投资、运维、可靠性、适用场景四维对比。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d11/",
+   "rel": "news/d11/",
+   "lang": "zh",
+   "type": "",
+   "title": "道路远距离供电：市政道路与轨道交通沿线远供怎么分区_直流远供电源_能华",
+   "description": "道路远距离供电：道路远距离供电：沿线负载类型。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d10/",
+   "rel": "news/d10/",
+   "lang": "zh",
+   "type": "",
+   "title": "水利远距离供电：水利泵站与灌区远供：分区设计与防潮_直流远供电源_能华",
+   "description": "水利远距离供电：水利远距离供电：闸站/泵站/遥测点分布。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d09/",
+   "rel": "news/d09/",
+   "lang": "zh",
+   "type": "",
+   "title": "海岛远距离供电：海岛与边海防远供：耐盐雾与少维护设计_直流远供电源_能华",
+   "description": "海岛远距离供电：海岛远距离供电：盐雾环境选型（S 后缀）。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d08/",
+   "rel": "news/d08/",
+   "lang": "zh",
+   "type": "",
+   "title": "林区远距离供电：长线路、防雷与巡检_直流远供电源_能华",
+   "description": "林区远距离供电：林区远距离供电：长距离线路压降。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d07/",
+   "rel": "news/d07/",
+   "lang": "zh",
+   "type": "",
+   "title": "矿山远距离供电怎么做？无市电点位方案_直流远供电源_能华",
+   "description": "矿山远距离供电：矿山远距离供电：矿区点位分散。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d06/",
+   "rel": "news/d06/",
+   "lang": "zh",
+   "type": "",
+   "title": "港口远距离供电：港口码头堆场远供：盐雾环境选型要点_直流远供电源_能华",
+   "description": "港口远距离供电：港口远距离供电：盐雾腐蚀等级。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d05/",
+   "rel": "news/d05/",
+   "lang": "zh",
+   "type": "",
+   "title": "智慧公路远距离供电：智慧公路路侧设备远供怎么配？RSU、雷达_直流远供电源_",
+   "description": "智慧公路远距离供电：智慧公路远距离供电：路侧设备负载清单。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d04/",
+   "rel": "news/d04/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远距离供电：通信基站远距离供电的三种做法对比_直流远供电源_能华",
+   "description": "通信远距离供电：通信远距离供电：机房集中 48V、远端降压、混合方案。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d03/",
+   "rel": "news/d03/",
+   "lang": "zh",
+   "type": "",
+   "title": "监控远距离供电：视频监控点位远距离供电方案（含 48V 选型_直流远供电源_",
+   "description": "监控远距离供电：监控远距离供电：监控立杆供电痛点。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d02/",
+   "rel": "news/d02/",
+   "lang": "zh",
+   "type": "",
+   "title": "隧道远距离供电怎么做？洞口升压 + 洞内分段降压_直流远供电源_能华",
+   "description": "隧道远距离供电：隧道远距离供电：洞口变电所条件。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/d01/",
+   "rel": "news/d01/",
+   "lang": "zh",
+   "type": "",
+   "title": "ETC远距离供电：高速公路 ETC 门架为什么适合用远供？_直流远供电源_能",
+   "description": "ETC远距离供电：ETC远距离供电：门架点位分散、取电难、单点功率不大。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c10/",
+   "rel": "news/c10/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供系统巡检：远供系统日常巡检清单（月度/季度/年度）_直流远供电源_能华",
+   "description": "远供系统巡检：远供系统巡检：电压电流记录。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c09/",
+   "rel": "news/c09/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供供电系统调试定额：直流远供系统调试定额与验收清单_直流远供电源_能华",
+   "description": "直流远供供电系统调试定额：直流远供供电系统调试定额：调试项目与顺序。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c08/",
+   "rel": "news/c08/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供设备高低温运行：远供设备高温与冬季运行注意事项_直流远供电源_能华",
+   "description": "远供设备高低温运行：远供设备高低温运行：高温降额。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c07/",
+   "rel": "news/c07/",
+   "lang": "zh",
+   "type": "",
+   "title": "远端均流怎么接？多台并机与多点负载注意事项_直流远供电源_能华",
+   "description": "远端均流怎么接：远端均流怎么接：均流母线接法。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c06/",
+   "rel": "news/c06/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供绝缘监测：原理、告警与处理_直流远供电源_能华",
+   "description": "直流远供绝缘监测：直流远供绝缘监测：绝缘监测原理。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c05/",
+   "rel": "news/c05/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供系统防雷接地怎么做？等电位、SPD 与接地电阻_直流远供电源_能华",
+   "description": "远供系统防雷接地：远供系统防雷接地：雷击侵入路径。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c04/",
+   "rel": "news/c04/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源烧降压模块是什么原因？5 类常见诱因_直流远供电源_能华",
+   "description": "远供电源烧降压模块：远供电源烧降压模块：过压、雷击浪涌、反接、散热不足、选型余量不够。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c03/",
+   "rel": "news/c03/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供系统故障排查手册：12 类故障树_直流远供电源_能华",
+   "description": "直流远供系统故障排查：直流远供系统故障排查：无输出、压降大、跳闸、通信中断、绝缘告警、过温等 12 类现象→原因→处理步骤。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c02/",
+   "rel": "news/c02/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源如何接线：直流远供设备怎么接线？局端、远端、接地_直流远供电源_",
+   "description": "直流远供电源如何接线：直流远供电源如何接线：端子定义与线序。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/c01/",
+   "rel": "news/c01/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供系统原理图与接线图（工程版）_直流远供电源_能华",
+   "description": "直流远供系统原理图：直流远供系统原理图：系统拓扑。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b12/",
+   "rel": "news/b12/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供备电计算：远供系统需要配多大后备电源？备电容量计算_直流远供电源_能华",
+   "description": "远供备电计算：远供备电计算：UPS/电池/柴发选择。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b11/",
+   "rel": "news/b11/",
+   "lang": "zh",
+   "type": "",
+   "title": "远端机选型：远端机功率怎么选？附点位负载清单模板_直流远供电源_能华",
+   "description": "远端机选型：远端机选型：负载类型与功率清单。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b10/",
+   "rel": "news/b10/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供回路划分：多路负载怎么分回路？路段、分区与防火分区划分方_直流远供电源_",
+   "description": "远供回路划分：远供回路划分：单回路长度与压降平衡。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b09/",
+   "rel": "news/b09/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源容量计算：远供电源容量怎么算？负载功率、同时率与扩容_直流远供电源_",
+   "description": "远供电源容量计算：远供电源容量计算：额定功率与峰值。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b08/",
+   "rel": "news/b08/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源供电距离要求：直流远供电源供电距离与功率对照表（_直流远供电源_",
+   "description": "直流远供电源供电距离要求：直流远供电源供电距离要求：按功率 × 距离 × 截面列参考表。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b07/",
+   "rel": "news/b07/",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电电缆选择：远距离供电电缆怎么选？材质、截面、敷设三_直流远供电源_",
+   "description": "远距离供电电缆选择：远距离供电电缆选择：铜芯与铝芯。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b06/",
+   "rel": "news/b06/",
+   "lang": "zh",
+   "type": "",
+   "title": "供电距离太远怎么解决：供电距离太远怎么办？先算清线损、造价、_直流远供电源_",
+   "description": "供电距离太远怎么解决：供电距离太远怎么解决：直接拉电、加大线径、升压远供、本地电源四种路径的成本与边界。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b05/",
+   "rel": "news/b05/",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离12V供电不足如何解决：远距离 12V 供电不足如何解_直流远供电源_",
+   "description": "远距离12V供电不足如何解决：远距离12V供电不足如何解决：12V 远供为何压降大。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b04/",
+   "rel": "news/b04/",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电电压不够怎么办？6 种解决方法_直流远供电源_能华",
+   "description": "远距离供电电压不够怎么办：远距离供电电压不够怎么办：末端电压不足的原因。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b03/",
+   "rel": "news/b03/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供能供多远？400–1500V 母线距离边界与电压选择_直流远供电源_",
+   "description": "直流远供能供多远：直流远供能供多远：距离由什么决定。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b02/",
+   "rel": "news/b02/",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电导线截面积计算公式（含压降与载流量）_直流远供电源_能华",
+   "description": "远距离供电导线截面积计算公式：远距离供电导线截面积计算公式：ΔU 公式与反推截面。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/b01/",
+   "rel": "news/b01/",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电如何计算？五步法 + 完整算例_直流远供电源_能华",
+   "description": "远距离供电如何计算：远距离供电如何计算：距离、负载、电压、线径、设备五步。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a10/",
+   "rel": "news/a10/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源线是什么？线缆结构、截面与敷设要点_直流远供电源_能华",
+   "description": "远供电源线：远供电源线：远供电缆与普通电缆的区别。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a09/",
+   "rel": "news/a09/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供系统组成：直流远供系统由哪些设备组成？附完整设备清单_直流远供电源_",
+   "description": "直流远供系统组成：直流远供系统组成：局端、线路、末端、户外柜、辅材。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a08/",
+   "rel": "news/a08/",
+   "lang": "zh",
+   "type": "",
+   "title": "局端和远端区别：局端和远端是什么意思？一张图看懂两者差别_直流远供电源_能华",
+   "description": "局端和远端区别：局端和远端区别：定义与安装位置。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a07/",
+   "rel": "news/a07/",
+   "lang": "zh",
+   "type": "",
+   "title": "750V直流远供：400–1500V 直流远供是什么？典型 _直流远供电源_",
+   "description": "750V直流远供：750V直流远供：电压等级比较。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a06/",
+   "rel": "news/a06/",
+   "lang": "zh",
+   "type": "",
+   "title": "高压直流远供是什么意思？常见电压等级与安全要求_直流远供电源_能华",
+   "description": "高压直流远供：高压直流远供：什么是高压直流远供。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a05/",
+   "rel": "news/a05/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供的优点和缺点（客观版）：适合什么、不适合什么_直流远供电源_能华",
+   "description": "直流远供的优点和缺点：直流远供的优点和缺点：优点 4 条：距离、线径、损耗、集中维护。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a04/",
+   "rel": "news/a04/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供和交流远供区别：直流远供和交流远供有什么区别？一张表_直流远供电源_",
+   "description": "直流远供和交流远供区别：直流远供和交流远供区别：传输距离、线损、线径成本、防护与维护差异。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a03/",
+   "rel": "news/a03/",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电为什么使用高压供电：为什么远距离供电要升压？用 P_直流远供电源_",
+   "description": "远距离供电为什么使用高压供电：远距离供电为什么使用高压供电：电流与线损的关系。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a02/",
+   "rel": "news/a02/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供系统原理：直流远供系统是怎么工作的？从局端到远端的完_直流远供电源_",
+   "description": "直流远供系统原理：直流远供系统原理：局端升压、线路传输、末端降压。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/a01/",
+   "rel": "news/a01/",
+   "lang": "zh",
+   "type": "",
+   "title": "什么是远距离供电系统？组成、原理与适用场景一篇讲清_直流远供电源_能华",
+   "description": "远距离供电系统：远距离供电系统：定义与三要素：局端、线路、末端。本文按现场条件、计算方法和设备配置逐步说明，供直流远供电源项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/",
+   "rel": "en/",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply 400–1500 V | Head-End to Terminal | NH POWER",
+   "description": "DC remote power supply for scattered loads 3–20 km away: head-end generators, isolation converters, remote terminals and outdoor cabinets. Sizing guide, voltage-drop calculator and full model tables.",
+   "priority": "1.0"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/",
+   "rel": "en/products/",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Products | Head-end, Line, Terminal & Outdoor Equipment | NH POWER",
+   "description": "Browse the dc remote power supply product range: head-end generators, modular racks, isolation converters, remote terminals, outdoor cabinets and IP-rated modules. Technical data and model tables on every page.",
+   "priority": "0.95"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/headend/",
+   "rel": "en/products/headend/",
+   "lang": "en",
+   "type": "",
+   "title": "Head-end Generation – DC Remote Power Supply Equipment | NH POWER",
+   "description": "Step-up generators and modular racks that turn mains or -48 V into a long-distance DC bus. Model tables, application notes and selection guidance from NH POWER.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/headend/power-generator.html",
+   "rel": "en/products/headend/power-generator.html",
+   "lang": "en",
+   "type": "",
+   "title": "Remote Feeding Power Generator ZGY-SG | DC Remote Power Supply | NH POWER",
+   "description": "Remote Feeding Power Generator (ZGY-SG): Head-end step-up and transmission: sends power to scattered loads 3–20 km away. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/headend/modular-rack.html",
+   "rel": "en/products/headend/modular-rack.html",
+   "lang": "en",
+   "type": "",
+   "title": "Modular Remote Power Rack ZGY-RM | DC Remote Power Supply | NH POWER",
+   "description": "Modular Remote Power Rack (ZGY-RM): 4U rack with hot-swappable modules for centralized DC 48 V in equipment rooms. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/transmission/",
+   "rel": "en/products/transmission/",
+   "lang": "en",
+   "type": "",
+   "title": "Line Transmission & Isolation – DC Remote Power Supply Equipment | NH POWER",
+   "description": "Isolation converters and outdoor conversion cabinets that stabilise and isolate the long feeder. Model tables, application notes and selection guidance from NH POWER.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/transmission/isolation-converter.html",
+   "rel": "en/products/transmission/isolation-converter.html",
+   "lang": "en",
+   "type": "",
+   "title": "Isolation Power Converter ZGY-IT | DC Remote Power Supply | NH POWER",
+   "description": "Isolation Power Converter (ZGY-IT): 1:1 electrical isolation that suppresses earth potential differences and common-mode interference. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/transmission/outdoor-isolation-converter.html",
+   "rel": "en/products/transmission/outdoor-isolation-converter.html",
+   "lang": "en",
+   "type": "",
+   "title": "Outdoor Isolation Converter (Dual Enclosure) ZGY-ITB | DC Remote Power Supply | NH POWER",
+   "description": "Outdoor Isolation Converter (Dual Enclosure) (ZGY-ITB): Two outdoor enclosure sizes covering 3–50 kVA isolation and conversion. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/terminal/",
+   "rel": "en/products/terminal/",
+   "lang": "en",
+   "type": "",
+   "title": "Terminal Conversion & Distribution – DC Remote Power Supply Equipment | NH POWER",
+   "description": "Remote terminals and intelligent conversion cabinets that deliver 48 V DC and 220 V AC at the load. Model tables, application notes and selection guidance from NH POWER.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/terminal/intelligent-conversion-cabinet.html",
+   "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "en",
+   "type": "",
+   "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | DC Remote Power Supply | NH POWER",
+   "description": "Intelligent Terminal Power Conversion Cabinet (ZGY-ATS): Converts the remote DC bus into 220 V AC and 48 V DC at the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/terminal/remote-terminal.html",
+   "rel": "en/products/terminal/remote-terminal.html",
+   "lang": "en",
+   "type": "",
+   "title": "Remote Feeding System Terminal ZGY-RT | DC Remote Power Supply | NH POWER",
+   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/",
+   "rel": "en/products/outdoor/",
+   "lang": "en",
+   "type": "",
+   "title": "Outdoor Cabinets & Power Modules – DC Remote Power Supply Equipment | NH POWER",
+   "description": "IP-rated outdoor cabinets, integrated cabinets and pole/wall modules for harsh environments. Model tables, application notes and selection guidance from NH POWER.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/smart-outdoor-cabinet.html",
+   "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "en",
+   "type": "",
+   "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | DC Remote Power Supply | NH POWER",
+   "description": "Smart Outdoor Remote Power Cabinet (ZGY-OC): Double-door outdoor cabinet integrating conversion, distribution and thermal control. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/integrated-outdoor-cabinet.html",
+   "rel": "en/products/outdoor/integrated-outdoor-cabinet.html",
+   "lang": "en",
+   "type": "",
+   "title": "Integrated Outdoor Remote Power Cabinet ZGY-OI | DC Remote Power Supply | NH POWER",
+   "description": "Integrated Outdoor Remote Power Cabinet (ZGY-OI): Slim integrated cabinet for pole, wall or space-constrained sites. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/smart-distribution-cabinet.html",
+   "rel": "en/products/outdoor/smart-distribution-cabinet.html",
+   "lang": "en",
+   "type": "",
+   "title": "Integrated Intelligent Distribution & Remote Power Cabinet ZGY-PD | DC Remote Power Supply | NH POWER",
+   "description": "Integrated Intelligent Distribution & Remote Power Cabinet (ZGY-PD): Combines remote power, distribution, metering, monitoring and protection in one cabinet. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/cast-aluminum-module.html",
+   "rel": "en/products/outdoor/cast-aluminum-module.html",
+   "lang": "en",
+   "type": "",
+   "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | DC Remote Power Supply | NH POWER",
+   "description": "Cast-aluminium Waterproof Remote Power Module (ZGY-M): Die-cast aluminium, IP67, pole or wall mounted directly. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/aluminum-module.html",
+   "rel": "en/products/outdoor/aluminum-module.html",
+   "lang": "en",
+   "type": "",
+   "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | DC Remote Power Supply | NH POWER",
+   "description": "Aluminium-housing Outdoor Remote Power Module (ZGY-ML): Aluminium profile, lightweight, for poles and tight spaces. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/solutions/",
+   "rel": "en/solutions/",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Solutions by Application | NH POWER",
+   "description": "Application solutions for dc remote power supply: system architecture, equipment configuration, design points, FAQs and recommended products for each site type.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/solutions/highway-etc.html",
+   "rel": "en/solutions/highway-etc.html",
+   "lang": "en",
+   "type": "",
+   "title": "Expressway ETC Gantry & Roadside Remote Power | DC Remote Power Supply Solution | NH POWER",
+   "description": "Expressway ETC Gantry & Roadside Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/solutions/tunnel.html",
+   "rel": "en/solutions/tunnel.html",
+   "lang": "en",
+   "type": "",
+   "title": "Tunnel & Utility Gallery Remote Power | DC Remote Power Supply Solution | NH POWER",
+   "description": "Tunnel & Utility Gallery Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/solutions/video-surveillance.html",
+   "rel": "en/solutions/video-surveillance.html",
+   "lang": "en",
+   "type": "",
+   "title": "Video Surveillance Front-end Remote Power | DC Remote Power Supply Solution | NH POWER",
+   "description": "Video Surveillance Front-end Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/solutions/communication-base-station.html",
+   "rel": "en/solutions/communication-base-station.html",
+   "lang": "en",
+   "type": "",
+   "title": "5G Base Station & Telecom Site Remote Power | DC Remote Power Supply Solution | NH POWER",
+   "description": "5G Base Station & Telecom Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/solutions/port.html",
+   "rel": "en/solutions/port.html",
+   "lang": "en",
+   "type": "",
+   "title": "Port, Terminal & Yard Remote Power | DC Remote Power Supply Solution | NH POWER",
+   "description": "Port, Terminal & Yard Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/solutions/island-border.html",
+   "rel": "en/solutions/island-border.html",
+   "lang": "en",
+   "type": "",
+   "title": "Island, Border & Off-grid Site Remote Power | DC Remote Power Supply Solution | NH POWER",
+   "description": "Island, Border & Off-grid Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/selection/guide.html",
+   "rel": "en/selection/guide.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Sizing Guide – Five Steps to Select a System | NH POWER",
+   "description": "Size a dc remote power supply system in five steps: farthest distance, coincident load, transmission voltage, cable size and voltage drop, then head-end and terminal equipment. Includes worked examples and a typical configuration table.",
+   "priority": "0.92"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/selection/voltage-drop-calculation.html",
+   "rel": "en/selection/voltage-drop-calculation.html",
+   "lang": "en",
+   "type": "",
+   "title": "Remote Power Voltage Drop Calculator | DC Remote Power Supply | NH POWER",
+   "description": "Calculate line current, voltage drop, end-point voltage and line loss for a two-wire DC remote power feeder. Change distance, load, bus voltage and cable size to see the result instantly.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/selection/dc-vs-ac.html",
+   "rel": "en/selection/dc-vs-ac.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power vs AC Remote Power vs Local Supply | DC Remote Power Supply | NH POWER",
+   "description": "Compare DC remote power, AC remote power and individual local connections on reach, conductor size, voltage drop, protection, maintenance and suitable applications for dc remote power supply projects.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/selection/working-principle.html",
+   "rel": "en/selection/working-principle.html",
+   "lang": "en",
+   "type": "",
+   "title": "How DC Remote Power Works – System Principle | DC Remote Power Supply | NH POWER",
+   "description": "Understand the head-end, DC feeder, isolation and terminal stages of a remote power system, plus chain and star topologies, earthing, insulation monitoring and protection.",
+   "priority": "0.82"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/selection/faq.html",
+   "rel": "en/selection/faq.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply FAQ – Frequently Asked Questions | NH POWER",
+   "description": "Answers to common questions about dc remote power supply: distance limits, voltage drop, protection, outdoor IP ratings, redundancy, installation and quotation inputs.",
+   "priority": "0.8"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/cases/",
+   "rel": "en/cases/",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Project Reference Templates | NH POWER",
+   "description": "Reference layouts for dc remote power supply projects. Each case shows the site scope, load list, equipment configuration and lessons, ready to be replaced with verified project data before publication.",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/cases/highway-etc.html",
+   "rel": "en/cases/highway-etc.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Case Reference: Expressway ETC Gantry Remote Power | NH POWER",
+   "description": "Reference case layout for a dc remote power supply project: site challenges, load and distance, equipment configuration, commissioning notes and results. Example data is marked as a template.",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/cases/tunnel.html",
+   "rel": "en/cases/tunnel.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Case Reference: Highway Tunnel Remote Power | NH POWER",
+   "description": "Reference case layout for a dc remote power supply project: site challenges, load and distance, equipment configuration, commissioning notes and results. Example data is marked as a template.",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/support/downloads.html",
+   "rel": "en/support/downloads.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Technical Downloads – Selection Manuals & Datasheets | NH POWER",
+   "description": "Download the selection manual, product datasheet summary, inquiry checklist and site survey form for NH POWER remote power systems.",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/support/installation.html",
+   "rel": "en/support/installation.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Installation & Commissioning Guide | NH POWER",
+   "description": "Installation guide for remote power systems: routing and separation, cable termination, polarity checks, earthing, SPD, insulation tests, commissioning and handover records.",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/support/inquiry-checklist.html",
+   "rel": "en/support/inquiry-checklist.html",
+   "lang": "en",
+   "type": "",
+   "title": "Request a DC Remote Power Supply Quote – Six Inputs for a Fast Proposal | NH POWER",
+   "description": "Send six project inputs (farthest distance, total load, load voltage, number of points, installation environment and existing supply) and receive a configuration proposal within one business day.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/about/",
+   "rel": "en/about/",
+   "lang": "en",
+   "type": "",
+   "title": "About NH POWER – DC Remote Power Supply Manufacturer | Jinan Nenghua",
+   "description": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. designs and manufactures dc remote power supply equipment in Jinan, China, from head-end generators to outdoor modules and cabinets.",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/about/factory.html",
+   "rel": "en/about/factory.html",
+   "lang": "en",
+   "type": "",
+   "title": "NH POWER Factory – Manufacturing & Testing | DC Remote Power Supply",
+   "description": "Inside the NH POWER factory: sheet-metal fabrication, assembly, burn-in, electrical testing and pre-delivery inspection for remote power generators, cabinets and modules.",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/about/quality.html",
+   "rel": "en/about/quality.html",
+   "lang": "en",
+   "type": "",
+   "title": "Quality Control & Testing | NH POWER DC Remote Power Supply",
+   "description": "Quality process for NH POWER remote power equipment: incoming inspection, assembly checks, insulation and withstand tests, load tests, burn-in and final inspection.",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/contact/",
+   "rel": "en/contact/",
+   "lang": "en",
+   "type": "",
+   "title": "Contact NH POWER – DC Remote Power Supply Engineering & Sales",
+   "description": "Contact Jinan Nenghua for remote power selection and quotation: phone 0531-68684888, mobile/WeChat +86 187 6644 6695, email 18766446695@163.com, or use the online inquiry form.",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/news/",
+   "rel": "en/news/",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply News & Technical Insights | NH POWER",
+   "description": "Technical articles, selection notes, installation guidance and project checklists for dc remote power supply systems, updated regularly by NH POWER engineers.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/news/voltage-drop/",
+   "rel": "en/news/voltage-drop/",
+   "lang": "en",
+   "type": "",
+   "title": "How to calculate voltage drop on a 400–1500 V  | NH POWER",
+   "description": "How to calculate voltage drop on a 400–1500 V DC feeder – practical guidance from NH POWER for dc remote power supply projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/news/rfq-checklist/",
+   "rel": "en/news/rfq-checklist/",
+   "lang": "en",
+   "type": "",
+   "title": "Five inputs every remote power RFQ should incl | NH POWER",
+   "description": "Five inputs every remote power RFQ should include – practical guidance from NH POWER for dc remote power supply projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/news/dc-vs-local-ac/",
+   "rel": "en/news/dc-vs-local-ac/",
+   "lang": "en",
+   "type": "",
+   "title": "DC remote power vs local AC connections for sc | NH POWER",
+   "description": "DC remote power vs local AC connections for scattered loads – practical guidance from NH POWER for dc remote power supply projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/news/ip65-vs-ip67/",
+   "rel": "en/news/ip65-vs-ip67/",
+   "lang": "en",
+   "type": "",
+   "title": "IP65 vs IP67: choosing outdoor enclosures and  | NH POWER",
+   "description": "IP65 vs IP67: choosing outdoor enclosures and modules – practical guidance from NH POWER for dc remote power supply projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/news/spd-and-earthing/",
+   "rel": "en/news/spd-and-earthing/",
+   "lang": "en",
+   "type": "",
+   "title": "Designing surge protection and earthing for lo | NH POWER",
+   "description": "Designing surge protection and earthing for long feeders – practical guidance from NH POWER for dc remote power supply projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/news/commissioning/",
+   "rel": "en/news/commissioning/",
+   "lang": "en",
+   "type": "",
+   "title": "A practical checklist for remote power commiss | NH POWER",
+   "description": "A practical checklist for remote power commissioning – practical guidance from NH POWER for dc remote power supply projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/privacy/",
+   "rel": "privacy/",
+   "lang": "zh",
+   "type": "",
+   "title": "隐私政策_能华机电",
+   "description": "济南能华机电设备有限公司网站隐私政策，说明询价信息与访问日志的处理方式。",
+   "priority": "0.3"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/privacy/",
+   "rel": "en/privacy/",
+   "lang": "en",
+   "type": "",
+   "title": "Privacy Policy | NH POWER",
+   "description": "How this website handles inquiry information and basic analytics data.",
+   "priority": "0.3"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/sitemap/",
+   "rel": "sitemap/",
+   "lang": "zh",
+   "type": "",
+   "title": "网站地图_能华机电",
+   "description": "网站全部页面索引。",
+   "priority": "0.4"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/en/sitemap/",
+   "rel": "en/sitemap/",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power Supply Site Map – All Pages | NH POWER",
+   "description": "Complete index of Chinese and English pages on this NH POWER remote power website.",
+   "priority": "0.4"
+  }
+ ]
+}

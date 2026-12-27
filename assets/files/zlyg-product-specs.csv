@@ -1,0 +1,12 @@
+﻿系列,产品名称,应用分类,额定功率/容量,输入,输出,效率,防护/环境,通讯,参考尺寸/重量,英文名
+ZGY-SG,远供电源系统电源发生器,局端发生设备,10 / 20 / 30 / 40 / 50 / 60 kW,AC 380 V，三相四线+PE，50 Hz,DC 400–1500 V 可调,≥94%（额定负载）,,RS485/Modbus RTU、干接点，可选 4G,800×600×2000 mm（30 kW）,Remote Feeding Power Generator
+ZGY-RM,模块化远供电源机架,局端发生设备,10 kW（5×2 kW 模块）,AC 220 V ±15%，50 Hz,DC 48 V（43–58 V 可调）,≥94%（额定负载）,-10–+50℃,CAN/RS485，干接点告警,482×600×176 mm（4U）,Modular Remote Power Rack
+ZGY-IT,隔离电源转换器,线路传输与隔离,5 / 10 / 15 / 20 / 30 kVA,AC 220 V ±10%，单相，50 Hz,AC 220 V ±1%，50 Hz,≥96%（额定负载）,IP54，-10–+45℃,,500×350×700 mm（10 kVA）,Isolation Power Converter
+ZGY-ITB,隔离转换器（户外双规格）,线路传输与隔离,3 / 5 / 10 / 15 / 20 / 30 / 50 kVA,AC 220 V 或 380 V，50 Hz,AC 220 V 或 380 V（可定制变换）,≥96%（额定负载）,IP55,,700×450×1000 mm（20 kVA 落地）,Outdoor Isolation Converter (Dual Enclosure)
+ZGY-ATS,终端智能电源转换柜,末端转换与配电,5 / 10 / 15 / 20 / 30 kVA,远供直流母线，DC 400–1500 V,AC 220 V ±2%，50 Hz；可选 DC 48 V,≥92%（额定负载）,IP54，-25–+55℃，≤95% RH（无凝露）,RS485/Modbus RTU、干接点，可选 4G,700×500×1200 mm（20 kVA，含脚轮）,Intelligent Terminal Power Conversion Cabinet
+ZGY-RT,远程供电系统远端机,末端转换与配电,1 / 3 / 5 / 8 / 10 kW,DC 400–1500 V（远供母线）,DC 48 V（43–58 V 可调）；可选 AC 220 V,≥90%（额定负载）,IP65,RS485/Modbus RTU、干接点，可选 4G,500×350×700 mm（5 kW）,Remote Feeding System Terminal
+ZGY-OC,智能室外远供电源柜,户外柜与电源模块,,AC 220/380 V ±15%，50 Hz；可选 DC 400–1500 V,DC 48 V、AC 220 V 或多路组合,≥93%（额定负载）,IP55（可选 IP65 加强型）,RS485/Modbus RTU，可选 4G/NB-IoT,900×600×1400 mm（15 kVA）,Smart Outdoor Remote Power Cabinet
+ZGY-OI,户外一体化远供电源柜,户外柜与电源模块,3 / 5 / 8 / 10 / 15 kW,DC 400–1500 V；可选 AC 220 V,DC 48 V 为主，可选 AC 220 V,≥92%（额定负载）,IP65,RS485/Modbus RTU，可选 4G,600×450×1000 mm（8 kW）,Integrated Outdoor Remote Power Cabinet
+ZGY-PD,综合智能配电远供柜,户外柜与电源模块,,AC 380 V，三相四线+PE，50 Hz,DC 48 V、AC 220 V 多路组合,,IP54（室内/户外罩棚）,RS485/Modbus RTU、Modbus TCP，可选 4G,800×600×2000 mm（50 kVA）,Integrated Intelligent Distribution & Remote Power Cabinet
+ZGY-M,铸铝防水远供电源模块,户外柜与电源模块,5 / 10 kW,DC 400–1500 V（远供母线）,DC 48 V（43–58 V 可调）,≥93%（额定负载）,IP67,CAN/RS485，可选干接点,约 18 kg（10 kW）,Cast-aluminium Waterproof Remote Power Module
+ZGY-ML,铝壳室外远供电源模块,户外柜与电源模块,3 / 5 kW,DC 400–1500 V（远供母线）,DC 48 V（43–58 V 可调）,≥93%（额定负载）,IP66,RS485/Modbus RTU，可选干接点,约 9 kg（5 kW）,Aluminium-housing Outdoor Remote Power Module

@@ -1,0 +1,79 @@
+name: Daily auto publish (10 articles)
+
+# 每日 00:20 UTC = 北京时间 08:20，由 GitHub 服务器执行，不依赖本机/云电脑/豆包
+on:
+  schedule:
+    - cron: '20 0 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '_build/daily.trigger'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-auto-zlyg
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install build dependencies
+        run: pip install --quiet pillow reportlab
+
+      - name: Generate 10 articles and rebuild site
+        run: |
+          DATE=$(TZ=Asia/Shanghai date +%F)
+          python3 _build/daily_gen.py --site zlyg --date "$DATE"
+          python3 _build/build.py --site zlyg
+
+      - name: Submit sitemap and full URL set to Bing and Google
+        run: |
+          python3 _build/search_submit.py --site zlyg
+
+      - name: Commit and push main
+        run: |
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "content(daily): $(TZ=Asia/Shanghai date +%F) auto publish" && git push; fi
+
+      - name: Deploy dist to gh-pages (GitHub Pages)
+        run: |
+          rm -rf dist && mkdir -p dist
+          rsync -a --exclude='.git' --exclude='dist' --exclude='_build' --exclude='.github' --exclude='.gitignore' --exclude='README.md' ./ dist/
+          echo "zlyg.nhpwr.com" > dist/CNAME
+          touch dist/.nojekyll
+          cd dist
+          git init -q -b gh-pages
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "deploy: $(TZ=Asia/Shanghai date '+%F %T')"
+          git push -f -q "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
+          echo "deployed $(git ls-files | wc -l) files to gh-pages"
+
+      - name: Push new URLs to IndexNow
+        env:
+          INDEXNOW_KEY: zlyg20261227nhpwrindexnow01
+          SITE_HOST: zlyg.nhpwr.com
+          BASE_URL: https://zlyg.nhpwr.com
+        run: |
+          DATE=$(TZ=Asia/Shanghai date +%F)
+          python3 _build/daily_publish.py --site zlyg --date "$DATE" | tee out.log
+          URLS=$(grep '^PUBLISHED=' out.log | head -1 | cut -d= -f2-)
+          python3 - "$DATE" "$URLS" <<'PY'
+          import json, sys, datetime
+          json.dump({'last_date': sys.argv[1], 'published': sys.argv[2].split(), 'run_at_utc': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'runner': 'github-actions'}, open('_build/last_run.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          PY
+          rm -f out.log

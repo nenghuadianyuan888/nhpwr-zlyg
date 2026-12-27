@@ -1,0 +1,42 @@
+{
+ "site": "DC Remote Power Supply",
+ "generated_at": "2026-12-27",
+ "faq": {
+  "zh": [
+   {
+    "q": "直流远供电源是什么？",
+    "a": "把市电在局端集中升压为 400–1500 V 直流，经电缆远距离输送，在末端降压为 DC 48 V / AC 220 V 的成套供电系统，适用于分散、取电困难或无人值守的点位。"
+   },
+   {
+    "q": "直流远供电源能供多远？",
+    "a": "与电缆截面、负载电流和允许压降有关。400–1500 V 方案通常覆盖 3–20 km；更远距离需提高送出电压或分回路计算。"
+   },
+   {
+    "q": "一套直流远供电源包含哪些设备？",
+    "a": "主要包括局端电源发生器（或模块化机架）、隔离电源转换器、远端机或终端智能电源转换柜，以及户外远供电源柜和防水电源模块。"
+   },
+   {
+    "q": "直流远供电源怎么选型？",
+    "a": "先给最远距离、总负载与同时率、末端电压和安装环境，再按压降公式核算线径与送出电压，最后匹配局端容量与末端设备。"
+   }
+  ],
+  "en": [
+   {
+    "q": "What is a DC remote power supply?",
+    "a": "It is an end-to-end system that steps mains up to a 400–1500 V DC bus at the head end, delivers it over cable, and steps it down to DC 48 V / AC 220 V at the load — for scattered, hard-to-power or unmanned sites."
+   },
+   {
+    "q": "How far can it supply power?",
+    "a": "It depends on cable size, load current and allowed voltage drop. A 400–1500 V system typically covers 3–20 km; longer spans need a higher bus voltage or separate circuits."
+   },
+   {
+    "q": "What equipment does a system include?",
+    "a": "A head-end generator (or modular rack), isolation converter, remote terminal or intelligent conversion cabinet, plus outdoor power cabinets and IP-rated modules."
+   },
+   {
+    "q": "How do I size a DC remote power supply?",
+    "a": "Start with the farthest distance, total coincident load, terminal voltage and installation environment. Check voltage drop and cable size, then select head-end capacity and terminal equipment."
+   }
+  ]
+ }
+}
