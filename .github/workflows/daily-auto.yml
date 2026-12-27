@@ -77,3 +77,11 @@ jobs:
           json.dump({'last_date': sys.argv[1], 'published': sys.argv[2].split(), 'run_at_utc': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'runner': 'github-actions'}, open('_build/last_run.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
           PY
           rm -f out.log
+
+      - name: Commit IndexNow push record
+        if: always()
+        run: |
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add _build/publish_log_zlyg.json _build/last_run.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "no push record"; else git commit -q -m "chore(indexnow): $(TZ=Asia/Shanghai date +%F) daily push record" && git pull --rebase -q origin main && git push -q origin HEAD:main; fi
