@@ -2,21 +2,31 @@
  "full_indexnow_at": "2026-12-27 11:18:38 +0800",
  "full_indexnow_count": 142,
  "last_run": {
-  "at": "2026-12-27 11:18:38 +0800",
+  "at": "2026-12-27 11:22:54 +0800",
   "site": "zlyg",
   "host": "zlyg.nhpwr.com",
-  "url_count": 142,
-  "indexnow_full": [
+  "url_count": 153,
+  "bing_sitemap_ping": [
    {
-    "endpoint": "https://api.indexnow.org/indexnow",
-    "status": 202,
-    "body": ""
+    "sitemap": "https://zlyg.nhpwr.com/sitemap.xml",
+    "status": 410
    },
    {
-    "endpoint": "https://www.bing.com/indexnow",
-    "status": 202,
-    "body": ""
+    "sitemap": "https://zlyg.nhpwr.com/sitemap-en.xml",
+    "status": 410
+   }
+  ],
+  "google_sitemap_ping": [
+   {
+    "sitemap": "https://zlyg.nhpwr.com/sitemap.xml",
+    "status": 404
+   },
+   {
+    "sitemap": "https://zlyg.nhpwr.com/sitemap-en.xml",
+    "status": 404
    }
   ]
- }
+ },
+ "bing_sitemap_ping_at": "2026-12-27 11:22:54 +0800",
+ "google_sitemap_ping_at": "2026-12-27 11:22:54 +0800"
 }

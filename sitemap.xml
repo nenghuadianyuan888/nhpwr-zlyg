@@ -361,6 +361,72 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zlyg.nhpwr.com/news/"/>
   </url>
   <url>
+    <loc>https://zlyg.nhpwr.com/news/page/2/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-10/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-09/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-08/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-07/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-06/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-05/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-04/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-03/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-02/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://zlyg.nhpwr.com/news/daily-20261227-01/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://zlyg.nhpwr.com/news/e08/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>

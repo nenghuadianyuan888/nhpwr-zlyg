@@ -8,7 +8,7 @@
   "en"
  ],
  "generated_at": "2026-12-27",
- "page_count": 142,
+ "page_count": 153,
  "sections": [
   "products",
   "solutions",
@@ -387,6 +387,105 @@
    "title": "新闻资讯_直流远供技术文章与行业动态-能华",
    "description": "直流远供技术文章与公司动态：原理、选型计算、安装调试、故障排查与场景应用案例，持续更新，帮助工程技术人员解决现场问题。",
    "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/page/2/",
+   "rel": "news/page/2/",
+   "lang": "zh",
+   "type": "",
+   "title": "新闻资讯 第 2 页_能华机电",
+   "description": "直流远供电源新闻资讯与技术文章第 2 页，选型方法、安装要点、标准规范与项目清单。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-10/",
+   "rel": "news/daily-20261227-10/",
+   "lang": "zh",
+   "type": "",
+   "title": "远距离供电系统：询价要提供哪些参数？6项资料清单_直流远供电源_能华",
+   "description": "远距离供电系统：围绕6km、2.75kW、16mm²铜芯典型工况，说明项目询价清单的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-09/",
+   "rel": "news/daily-20261227-09/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源非标定制：怎么远程监控？RS485、告警与重启配置_直流远供电源_能",
+   "description": "远供电源非标定制：围绕10km、2.5kW、16mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-08/",
+   "rel": "news/daily-20261227-08/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供设备质保：后期要扩容，主干线和回路怎么预留？_直流远供电源_能华",
+   "description": "远供设备质保：围绕9km、3.5kW、25mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-07/",
+   "rel": "news/daily-20261227-07/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供系统成本：拓扑怎么布？点对点、集中供多点与分段比较_直流远供电源_能华",
+   "description": "远供系统成本：围绕8km、3.25kW、25mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-06/",
+   "rel": "news/daily-20261227-06/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源验厂：防雷接地怎么做？SPD分级与IP等级选择_直流远供电源_能华",
+   "description": "远供电源验厂：围绕7km、3.0kW、16mm²铜芯典型工况，说明防雷接地与IP防护的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-05/",
+   "rel": "news/daily-20261227-05/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供设备采购：末端48V/220V怎么匹配？最低输入电压_直流远供电源_",
+   "description": "直流远供设备采购：围绕6km、2.75kW、16mm²铜芯典型工况，说明末端设备匹配的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-04/",
+   "rel": "news/daily-20261227-04/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源价格：电缆截面怎么选？10km回路核算示例_直流远供电源_能华",
+   "description": "直流远供电源价格：围绕10km、2.5kW、16mm²铜芯典型工况，说明电缆截面与敷设的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-03/",
+   "rel": "news/daily-20261227-03/",
+   "lang": "zh",
+   "type": "",
+   "title": "远供电源十大品牌：局端容量选多大？并机与N+1配置说明_直流远供电源_能华",
+   "description": "远供电源十大品牌：围绕9km、3.5kW、25mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-02/",
+   "rel": "news/daily-20261227-02/",
+   "lang": "zh",
+   "type": "",
+   "title": "直流远供电源厂家：负载怎么统计？同时率与20%余量的取法_直流远供电源_能华",
+   "description": "直流远供电源厂家：围绕8km、3.25kW、25mm²铜芯典型工况，说明负载统计与同时率的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://zlyg.nhpwr.com/news/daily-20261227-01/",
+   "rel": "news/daily-20261227-01/",
+   "lang": "zh",
+   "type": "",
+   "title": "无市电远距离供电：压降怎么算？以7km、3.0kW为例_直流远供电源_能华",
+   "description": "无市电远距离供电：围绕7km、3.0kW、16mm²铜芯典型工况，说明距离与压降核算的取值、计算与配置要点。",
+   "priority": "0.6"
   },
   {
    "url": "https://zlyg.nhpwr.com/news/e08/",
