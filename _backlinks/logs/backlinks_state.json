@@ -1,12 +1,47 @@
 {
-  "updated_at": "2026-12-27T12:07:28+08:00",
+  "updated_at": "2026-12-27T13:13:47+08:00",
   "last_run": {
-    "at": "2026-12-27T12:07:22+08:00",
+    "at": "2026-12-27T13:13:13+08:00",
     "processed": [
       {
-        "key": "meweblink",
-        "status": "published",
-        "detail": "listing verified"
+        "key": "bh_a2place_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_reliancedir_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_linkforce_info",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_seooptimizationdirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_rakcha_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_worldsiteindex_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_pr3plus_com",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
+      },
+      {
+        "key": "bh_thefreewebsitedirectory_co_uk",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
       }
     ]
   },
@@ -28,6 +63,419 @@
       "attempts": 1,
       "at": "2026-12-27T12:07:28+08:00",
       "name": "MeWebLink"
+    },
+    "chipjourney": {
+      "status": "submitted",
+      "http": 200,
+      "url": "https://chipjourney.com/directory/submit/?received=1",
+      "detail": "Submit Your Website for Free | ChipJourney Directory Skip to content Chip Journey Menu ☰ Directory Explore Our story Submit website ↗ ← Back to the directory SHARE A USEFUL WEBSITE Submit your website. For free. No membership, payment or mandatory badge placement. Every submissio",
+      "attempts": 1,
+      "at": "2026-12-27T13:01:23+08:00",
+      "name": "ChipJourney"
+    },
+    "zearches": {
+      "status": "awaiting_email",
+      "http": 200,
+      "url": "https://zearches.com/booking.php",
+      "detail": "已提交表单并发送邮箱验证码，Zearches 需在 booking.php 验证邮箱并选档期后才会发布；请查收 18766446695@163.com 邮件完成验证",
+      "attempts": 1,
+      "at": "2026-12-27T13:01:34+08:00",
+      "name": "Zearches"
+    },
+    "develif": {
+      "status": "failed",
+      "http": 422,
+      "detail": "Only the website's primary domain may be submitted.",
+      "attempts": 3,
+      "at": "2026-12-27T13:05:09+08:00",
+      "name": "DevElif"
+    },
+    "morefunz": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://morefunz.com/submit-url",
+      "detail": "未识别到成功提示: Error MoreFunz web directory Submit URL Search in directory Searching Arts Business Computers Games Health Home Kids and Teens News Recreation Reference Regional Science Shopping Society Sports Main Error Site Name is re",
+      "attempts": 3,
+      "at": "2026-12-27T13:05:13+08:00",
+      "name": "MoreFunz"
+    },
+    "linkwith": {
+      "status": "submitted",
+      "http": 200,
+      "url": "https://linkwith.us/submit-website",
+      "detail": "自动填表提交成功: Add Your Website — Free Directory Submission | LinkWith Skip to main content LinkWith Directory Articles About Add your site Home Add your site Add your website Free to submit, reviewed by a person, and published only if",
+      "attempts": 1,
+      "at": "2026-12-27T13:01:58+08:00",
+      "name": "LinkWith"
+    },
+    "gainweb": {
+      "status": "submitted",
+      "http": 200,
+      "url": "https://gainweb.org/submit.php",
+      "detail": "自动填表提交成功: Gain Web - Submit Links User: Password: Keep me logged in. Register | I forgot my password Login | Register Search: GO Submit Links Latest Submissions Top Hits Contact Gain Web » Submit Link Link submitted and awaiting a",
+      "attempts": 1,
+      "at": "2026-12-27T13:03:54+08:00",
+      "name": "GainWeb"
+    },
+    "dir_dir": {
+      "status": "submitted",
+      "http": 200,
+      "url": "https://d-i-r.com/submit.php",
+      "detail": "自动填表提交成功: D-I-R Web Directory - Submit a Website to D-I-R Web Directory User: Password: Keep me logged in. Register | I forgot my password Login | Register Search: GO Suggest Website New Websites in D-I-R Site Map Contact D-I-R We",
+      "attempts": 1,
+      "at": "2026-12-27T13:03:58+08:00",
+      "name": "D-I-R Directory"
+    },
+    "247webdirectory": {
+      "status": "submitted",
+      "http": 200,
+      "url": "https://www.247webdirectory.com/submit/confirm",
+      "detail": "自动填表提交成功: 247WebDirectory.com - Submission Received Skip to main content Search the directory Thank you for your submission Your website has been received and is pending review. Once approved it will appear in the relevant categor",
+      "attempts": 1,
+      "at": "2026-12-27T13:04:04+08:00",
+      "name": "247WebDirectory"
+    },
+    "qkeen": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://qkeen.com/add-free-classified-ad",
+      "detail": "提交后返回报错: Qkeen.com Free Listing Platform Blog About Us Log In Close × Free Listing Write For Us Platform Blog About Us Log In Add Your Classified Ad FREE Last updated on : December 27, 2026 04:30 AM IST By Team Member In last 6 h",
+      "attempts": 3,
+      "at": "2026-12-27T13:06:21+08:00",
+      "name": "Qkeen"
+    },
+    "suchnase": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://suchnase.de/cgi-bin/add.cgi",
+      "detail": "未识别到成功提示: suchnase.de - Webverzeichnis und Suchmaschine: Add a Resource Home Erweiterte Suche URL eintragen Eintrag ändern Neue Einträge TopListe Auskunft Annoncenmarkt News & Politik Software Werbung LinkPromotion FAQ Suchstatist",
+      "attempts": 3,
+      "at": "2026-12-27T13:06:24+08:00",
+      "name": "suchnase.de"
+    },
+    "seolisting": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2026-12-27T13:04:15+08:00",
+      "name": "SEOLISTING"
+    },
+    "katalog6f": {
+      "status": "failed",
+      "http": 200,
+      "url": "http://www-katalog.6f.sk/pridat_stranku/",
+      "detail": "未识别到成功提示: www-katalog.6f.sk Na FreeHostingu Endora bÄÅ¾Ã­ desÃ­tky tisÃ­c webÅ¯. PÅidejte se jeÅ¡tÄ dnes! VytvoÅit web zdarma Na FreeHostingu Endora bÄÅ¾Ã­ desÃ­tky tisÃ­c webÅ¯. PÅidejte se jeÅ¡tÄ dnes! VytvoÅit web zdarm",
+      "attempts": 3,
+      "at": "2026-12-27T13:06:28+08:00",
+      "name": "Katalog 6f"
+    },
+    "blogosphere": {
+      "status": "failed",
+      "http": 405,
+      "url": "https://text.blogosphere.app/submit",
+      "detail": "未识别到成功提示: ",
+      "attempts": 3,
+      "at": "2026-12-27T13:06:32+08:00",
+      "name": "Blogosphere"
+    },
+    "mwmbl": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:04:29+08:00",
+      "name": "Mwmbl"
+    },
+    "gofindyou": {
+      "status": "failed",
+      "http": 422,
+      "url": "https://www.go-findyou.de/eintrag-einreichen",
+      "detail": "未识别到成功提示: Website eintragen | Go-FindYou.de go- findyou .de Das Webverzeichnis für Deutschland Kategorien Alle Kategorien Die vollständige Übersicht mit allen Unterkategorien → Hauptkategorien Auskunft Auskünfte, Verzeichnisse und",
+      "attempts": 3,
+      "at": "2026-12-27T13:07:01+08:00",
+      "name": "Go-FindYou.de"
+    },
+    "freeseolink": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:05:59+08:00",
+      "name": "FreeSeoLink.org"
+    },
+    "lemon": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:07:11+08:00",
+      "name": "Lemon Directory"
+    },
+    "redlinker": {
+      "status": "failed",
+      "http": 200,
+      "url": "http://www.redlinker.com/submit.php",
+      "detail": "未识别到成功提示: Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise RedLinker - Free Seo Directory ~ Submit Link Search Sponsored links Listing Pricing Featured links - Recommended",
+      "attempts": 2,
+      "at": "2026-12-27T13:08:13+08:00",
+      "name": "Red Linker"
+    },
+    "alivelinks": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:07:22+08:00",
+      "name": "Alive Links"
+    },
+    "kizex": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:17+08:00",
+      "name": "Kizex"
+    },
+    "poordirectory": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:20+08:00",
+      "name": "Poor Directory"
+    },
+    "bluesparkle": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:26+08:00",
+      "name": "Blue Sparkle Directory"
+    },
+    "royaldirectory": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:29+08:00",
+      "name": "Royal Directory"
+    },
+    "sublimelink": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:35+08:00",
+      "name": "Sublime Link"
+    },
+    "bluebook": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:41+08:00",
+      "name": "BlueBook Directory"
+    },
+    "sitepromotion": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:47+08:00",
+      "name": "SitePromotionDirectory"
+    },
+    "greylinker": {
+      "status": "failed",
+      "http": 200,
+      "url": "http://www.greylinker.com/submit.php",
+      "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise Free Seo Link Directory ~ Submit Link Search Sponsored links Listing Pricing Featured links - Recommended -",
+      "attempts": 2,
+      "at": "2026-12-27T13:10:09+08:00",
+      "name": "Grey Linker"
+    },
+    "caida": {
+      "status": "submitted",
+      "http": 200,
+      "url": "https://caida.eu/submit.php",
+      "detail": "自动填表提交成功: Caida Web Directory - Submit Site Caida Web Directory / Submit Link Listing Types: Payments are ONE TIME payments , no reccuring fees and they are for priority review and better exposure(prime location). Featured Listing",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:55+08:00",
+      "name": "Caida"
+    },
+    "targetlink": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:08:59+08:00",
+      "name": "Target Link"
+    },
+    "uniquelisting": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:09:06+08:00",
+      "name": "Unique Listing"
+    },
+    "blackgreen": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:10:15+08:00",
+      "name": "Black Green Directory"
+    },
+    "directory9": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:10:19+08:00",
+      "name": "Directory 9"
+    },
+    "ultimatedir": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-27T13:10:23+08:00",
+      "name": "Ultimate Dir"
+    },
+    "prolink": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://www.prolinkdirectory.com/submit.php",
+      "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link Also submit to linkdirectory.com: Listing Type LIFETIME featured link",
+      "attempts": 2,
+      "at": "2026-12-27T13:12:02+08:00",
+      "name": "Pro Link Directory"
+    },
+    "trafficdirectory": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 2,
+      "at": "2026-12-27T13:12:05+08:00",
+      "name": "Traffic Directory"
+    },
+    "familydir": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:10:39+08:00",
+      "name": "Family Dir"
+    },
+    "yellowlinker": {
+      "status": "failed",
+      "http": 200,
+      "url": "http://www.yellowlinker.com/submit.php",
+      "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise YellowLinker - Free Link Directory ~ Submit Link Search Links Listing Pricing Featured links - Recommended ",
+      "attempts": 2,
+      "at": "2026-12-27T13:12:09+08:00",
+      "name": "Yellow Linker"
+    },
+    "redditdirectory": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:11:07+08:00",
+      "name": "Reddit Directory"
+    },
+    "activewebdir": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-27T13:11:11+08:00",
+      "name": "Active Web Dir"
+    },
+    "ilink": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-27T13:11:14+08:00",
+      "name": "iLink Directory"
+    },
+    "qualitylinks": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-27T13:11:17+08:00",
+      "name": "Quality Links Dir"
+    },
+    "elitedir": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:12:15+08:00",
+      "name": "Elite Dir"
+    },
+    "ayroo": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:12:19+08:00",
+      "name": "Ayroo"
+    },
+    "acedir": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:12:23+08:00",
+      "name": "Ace Dir"
+    },
+    "primelinks": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:12:27+08:00",
+      "name": "Prime Links Directory"
+    },
+    "apexdir": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-27T13:12:30+08:00",
+      "name": "Apex Dir"
+    },
+    "bh_a2place_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:15+08:00",
+      "name": "a2place.com"
+    },
+    "bh_reliancedir_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:17+08:00",
+      "name": "reliancedir.com"
+    },
+    "bh_linkforce_info": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:22+08:00",
+      "name": "linkforce.info"
+    },
+    "bh_seooptimizationdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:24+08:00",
+      "name": "seooptimizationdirectory.com"
+    },
+    "bh_rakcha_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:26+08:00",
+      "name": "rakcha.com"
+    },
+    "bh_worldsiteindex_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:31+08:00",
+      "name": "worldsiteindex.com"
+    },
+    "bh_pr3plus_com": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:43+08:00",
+      "name": "pr3plus.com"
+    },
+    "bh_thefreewebsitedirectory_co_uk": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-27T13:13:47+08:00",
+      "name": "thefreewebsitedirectory.co.uk"
     }
   }
 }
