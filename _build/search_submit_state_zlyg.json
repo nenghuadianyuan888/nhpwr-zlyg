@@ -1,0 +1,22 @@
+{
+ "full_indexnow_at": "2026-12-27 11:18:38 +0800",
+ "full_indexnow_count": 142,
+ "last_run": {
+  "at": "2026-12-27 11:18:38 +0800",
+  "site": "zlyg",
+  "host": "zlyg.nhpwr.com",
+  "url_count": 142,
+  "indexnow_full": [
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "status": 202,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "status": 202,
+    "body": ""
+   }
+  ]
+ }
+}
