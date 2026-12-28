@@ -1,0 +1,11 @@
+[backlinks] try bh_viesearch_com viesearch.com
+[backlinks] bh_viesearch_com {"status": "failed", "http": 429, "url": "https://viesearch.com/submit", "detail": "提交后返回报错: {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}", "attempts": 2, "at": "2026-12-28T16:49:37+08:00", "name": "viesearch.com"}
+[backlinks] try bh_bestdirectory4you_com bestdirectory4you.com
+[backlinks] bh_bestdirectory4you_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 2, "at": "2026-12-28T16:49:56+08:00", "name": "bestdirectory4you.com"}
+[backlinks] try bh_sitedirectory_biz sitedirectory.biz
+[backlinks] bh_sitedirectory_biz {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 2, "at": "2026-12-28T16:50:09+08:00", "name": "sitedirectory.biz"}
+[backlinks] try bh_linkate_net linkate.net
+[backlinks] bh_linkate_net {"status": "failed", "http": 200, "url": "https://linkate.net/", "detail": "未识别到成功提示: Digital Business Cards, NFC & WhatsApp Stores | Linkate كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل معنا AR Arabic English دخول ابدأ مجاناً كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل مع", "attempts": 2, "at": "2026-12-28T16:50:13+08:00", "name": "linkate.net"}
+[backlinks] try bh_afunnydir_com afunnydir.com
+[backlinks] bh_afunnydir_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 2, "at": "2026-12-28T16:50:15+08:00", "name": "afunnydir.com"}
+[backlinks] run finished: delivered=0 attempted=5 remaining=13
