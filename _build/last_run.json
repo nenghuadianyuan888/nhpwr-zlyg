@@ -1,18 +1,18 @@
 {
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "published": [
-  "https://zlyg.nhpwr.com/news/daily-20261229-10/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-09/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-08/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-07/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-06/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-05/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-04/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-03/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-02/",
-  "https://zlyg.nhpwr.com/news/daily-20261229-01/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-10/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-09/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-08/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-07/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-06/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-05/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-04/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-03/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-02/",
+  "https://zlyg.nhpwr.com/news/daily-20261230-01/",
   "https://zlyg.nhpwr.com/news/"
  ],
- "run_at_utc": "2026-12-29T07:13:16Z",
+ "run_at_utc": "2026-12-30T06:35:33Z",
  "runner": "github-actions"
 }
