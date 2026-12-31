@@ -795,6 +795,7 @@ LONG_DESC = FULL
 
 URL_RE = re.compile(r"(^|_|\[)(url|website|site|site_url|siteurl|website_url|websiteurl|web|link|links|linkurl|homepage)(_|\]|$)", re.I)
 TITLE_RE = re.compile(r"(^|_|\[)(title|sitename|site_title|site_name|name|name_of_site|company|business|firm|naam|titel|nom)(_|\]|$)", re.I)
+TITLE_HINT_RE = re.compile(r"(site|website|web|business|company|tool|brand)?\s*(name|title)|name of|your name|sitename", re.I)
 DESC_RE = re.compile(r"(desc|description|omschrijving|about|message|beschreibung|opis|tagline|summary|details)", re.I)
 EMAIL_RE = re.compile(r"(email|e-mail|mail)", re.I)
 CAPTCHA_RE = re.compile(r"cf-turnstile|g-recaptcha|h-captcha|recaptcha/api|are you human|not a robot|Just a moment\.\.\.|Enable JavaScript and cookies|__cf_chl|cf-chl-|challenge-form", re.I)
@@ -971,10 +972,22 @@ def try_generic(entry, timeout=25):
             val = EMAIL
         elif e.name == "textarea" or DESC_RE.search(nm):
             val = SHORT_DESC if len(SHORT_DESC) < 200 else LONG_DESC
-        elif TITLE_RE.search(nm) or TITLE_RE.search(e.get("id") or ""):
+        elif TITLE_RE.search(nm) or TITLE_RE.search(e.get("id") or "") or TITLE_HINT_RE.search(e.get("placeholder") or ""):
             val = TITLE
         if val is not None:
             data[nm] = val
+    # 兜底：仍无标题值时，取第一个未赋值的普通文本框当标题（排除电话/邮编/地址等明显非标题字段）
+    if not any(v == TITLE for v in data.values()):
+        for e in best.find_all(["input", "textarea"]):
+            nm = e.get("name")
+            typ = (e.get("type") or "text").lower()
+            if not nm or nm in data or e.name == "textarea" or typ not in ("text", "search", ""):
+                continue
+            tag = " ".join([nm, e.get("id") or "", e.get("placeholder") or ""])
+            if re.search(r"phone|tel|fax|zip|postal|city|street|address|country|state|code|number|pass|price|budget|date|time|year|captcha|answer", tag, re.I):
+                continue
+            data[nm] = TITLE
+            break
     for sel in cat_selects:
         v = select_choice(sel)
         if v is not None:
