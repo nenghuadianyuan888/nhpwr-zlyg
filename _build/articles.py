@@ -297,3 +297,40 @@ SITE_EXAMPLE.update({
     "ygdy": {"dist": 8, "load": 3, "volt": 750, "section": 70, "dev": "ZGY-SG 电源发生器 + ZGY-IT 隔离转换器 + ZGY-RT 远端机", "scene": "局端—线路—末端设备选型"},
     "ygdyg": {"dist": 8, "load": 3, "volt": 750, "section": 70, "dev": "ZGY-OC 室外远供电源柜 + ZGY-OI 一体化柜", "scene": "户外柜与成套配电"},
 })
+
+
+def make_kw_posts(site, kw_items, date_str, count=10, start_slug=1):
+    """由“扩词”条目生成当日文章：1 条扩词 = 1 篇，标题即长尾问句，正文角度（code）与标题问题一致。"""
+    ex = SITE_EXAMPLE[site["key"]]
+    y, m, d = [int(x) for x in date_str.split("-")]
+    dnum = date(y, m, d).timetuple().tm_yday
+    std = [16, 25, 35, 50, 70, 95, 120, 150, 185, 240]
+    cover_pool = [D.SCENE["cabinet"], D.SCENE["row"], D.SCENE["montage"], D.CUT["co-generator"], D.CUT["remote-terminal"], D.CUT["distribution-open"]]
+    posts = []
+    for i, it in enumerate(kw_items[:count]):
+        kw = it["kw"]
+        code = it.get("code") or "voltage"
+        angle, _code, params = next((a for a in DAILY_ANGLES if a[1] == code), DAILY_ANGLES[0])
+        # 每日数值变化，形成不同正文；按 ≤10% 压降自动匹配标准铜芯截面
+        dist = max(1, ex["dist"] + ((dnum + i) % 5) - 2)
+        load = max(0.5, round(ex["load"] + (((dnum * 2 + i) % 5) - 2) * 0.25, 2))
+        req = 0.0175 * 2 * dist * 1000 * (load * 1000 / ex["volt"]) / (0.1 * ex["volt"])
+        section = next((x for x in std if x >= req), std[-1])
+        post_ex = {"dist": dist, "load": load, "volt": ex["volt"], "section": section, "dev": ex["dev"], "scene": ex["scene"]}
+        title = it.get("title") or (kw + "？")
+        slug = f"daily-{date_str.replace('-', '')}-{start_slug + i:02d}"
+        cat_zh = it.get("cat_zh") or "选型计算"
+        outline = f"{params}；{kw}的现场条件与取值；{angle}的核对要点"
+        topic = {"id": slug, "title": title, "kw": kw, "cat": cat_zh, "outline": outline, "ptype": "扩词文章"}
+        body, faqs = article_body(topic, site, date_str + str(i), ex_override=post_ex)
+        excerpt = f"{kw}：围绕{dist}km、{load}kW、{section}mm²铜芯典型工况，说明{angle}的取值、计算与配置要点。"[:118]
+        posts.append({
+            "key": slug, "rel": f"news/{slug}/", "title": title, "kw": kw,
+            "cat": CAT_MAP.get(cat_zh, "application"), "cat_zh": cat_zh, "date": date_str,
+            "excerpt": excerpt, "body": body, "faqs": faqs, "desc": excerpt,
+            "seo_title": f"{title[:30]}_{site['short']}_能华"[:38],
+            "keywords": f"{kw},{site['short']},远距离供电,能华机电",
+            "cover": cover_pool[(dnum + i) % len(cover_pool)], "priority": 0.55,
+            "links": "", "read": "约 6 分钟", "daily": True, "kw_expand": True,
+        })
+    return posts
