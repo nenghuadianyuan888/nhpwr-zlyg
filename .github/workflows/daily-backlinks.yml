@@ -3,7 +3,7 @@ name: Daily auto backlinks (no-login directories)
 # 每天北京时间 09:40（UTC 01:40）自动向免登录目录站队列推进外链发布。
 # 队列：5 个专用提交器（TerraLink -> MeWebLink -> ChipJourney -> Zearches -> DevElif）
 #      + 扩展免登录目录站池（约 90 个，通用 HTTP 表单自动映射提交；无验证码/无登录的直接提交）。
-# 每天成功提交 --limit 个（默认 2 个）；skipped/failed 不占额度，单次最多尝试 max(6, limit*4) 个目标（每个目标 70 秒超时）。
+# 每天成功提交 --limit 个（默认 25 个）；skipped/failed 不占额度，单次最多尝试 max(6, limit*4) 个目标（每个目标 70 秒超时）。
 # 每个目录站对本站只提交一次；状态保存在 _backlinks/logs/backlinks_state.json 并提交回 main。
 # 队列全部跑完后，工作流每天仍会运行但安全空跑，不重复提交；后续在 _backlinks/backlinks.py 的 TARGETS 追加新目录站即自动进入队列。
 on:
@@ -17,7 +17,7 @@ on:
       limit:
         description: "本次最多成功提交几个目录站（0=全部待办）"
         required: false
-        default: "2"
+        default: "25"
       retry_failed:
         description: "是否重试此前失败的目录站"
         type: boolean
@@ -55,7 +55,7 @@ jobs:
 
       - name: Submit to no-login directory queue
         env:
-          LIMIT: ${{ github.event.inputs.limit || '2' }}
+          LIMIT: ${{ github.event.inputs.limit || '25' }}
           RETRY: ${{ github.event.inputs.retry_failed || 'false' }}
         run: |
           set -o pipefail
