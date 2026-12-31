@@ -31830,8 +31830,8 @@
    "rel": "en/",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply 400–1500 V | Head-End to Terminal | NH POWER",
-   "description": "DC remote power supply for scattered loads 3–20 km away: head-end generators, isolation converters, remote terminals and outdoor cabinets. Sizing guide, voltage-drop calculator and full model tables.",
+   "title": "DC Remote Power Supply 400–1500 V | NH POWER",
+   "description": "DC remote power supply for scattered loads 3–20 km away: head-end generators, isolation converters, remote terminals and outdoor cabinets.",
    "priority": "1.0"
   },
   {
@@ -31839,8 +31839,8 @@
    "rel": "en/products/",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply Products | Head-end, Line, Terminal & Outdoor Equipment | NH POWER",
-   "description": "Browse the dc remote power supply product range: head-end generators, modular racks, isolation converters, remote terminals, outdoor cabinets and IP-rated modules. Technical data and model tables on every page.",
+   "title": "DC Remote Power Supply Products | NH POWER",
+   "description": "Browse the dc remote power supply product range: head-end generators, modular racks, isolation converters, remote terminals, outdoor cabinets and IP-rated.",
    "priority": "0.95"
   },
   {
@@ -31848,8 +31848,8 @@
    "rel": "en/products/headend/",
    "lang": "en",
    "type": "",
-   "title": "Head-end Generation – DC Remote Power Supply Equipment | NH POWER",
-   "description": "Step-up generators and modular racks that turn mains or -48 V into a long-distance DC bus. Model tables, application notes and selection guidance from NH POWER.",
+   "title": "Head-end Generation | NH POWER",
+   "description": "Step-up generators and modular racks that turn mains or -48 V into a long-distance DC bus. Model tables, application notes and selection guidance from NH.",
    "priority": "0.85"
   },
   {
@@ -31857,8 +31857,8 @@
    "rel": "en/products/headend/power-generator.html",
    "lang": "en",
    "type": "",
-   "title": "Remote Feeding Power Generator ZGY-SG | DC Remote Power Supply | NH POWER",
-   "description": "Remote Feeding Power Generator (ZGY-SG): Head-end step-up and transmission: sends power to scattered loads 3–20 km away. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Remote Feeding Power Generator ZGY-SG | NH POWER",
+   "description": "Remote Feeding Power Generator (ZGY-SG): Head-end step-up and transmission: sends power to scattered loads 3–20 km away.",
    "priority": "0.9"
   },
   {
@@ -31866,8 +31866,8 @@
    "rel": "en/products/headend/modular-rack.html",
    "lang": "en",
    "type": "",
-   "title": "Modular Remote Power Rack ZGY-RM | DC Remote Power Supply | NH POWER",
-   "description": "Modular Remote Power Rack (ZGY-RM): 4U rack with hot-swappable modules for centralized DC 48 V in equipment rooms. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Modular Remote Power Rack ZGY-RM | NH POWER",
+   "description": "Modular Remote Power Rack (ZGY-RM): 4U rack with hot-swappable modules for centralized DC 48 V in equipment rooms.",
    "priority": "0.9"
   },
   {
@@ -31875,8 +31875,8 @@
    "rel": "en/products/transmission/",
    "lang": "en",
    "type": "",
-   "title": "Line Transmission & Isolation – DC Remote Power Supply Equipment | NH POWER",
-   "description": "Isolation converters and outdoor conversion cabinets that stabilise and isolate the long feeder. Model tables, application notes and selection guidance from NH POWER.",
+   "title": "Line Transmission & Isolation | NH POWER",
+   "description": "Isolation converters and outdoor conversion cabinets that stabilise and isolate the long feeder.",
    "priority": "0.85"
   },
   {
@@ -31884,8 +31884,8 @@
    "rel": "en/products/transmission/isolation-converter.html",
    "lang": "en",
    "type": "",
-   "title": "Isolation Power Converter ZGY-IT | DC Remote Power Supply | NH POWER",
-   "description": "Isolation Power Converter (ZGY-IT): 1:1 electrical isolation that suppresses earth potential differences and common-mode interference. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Isolation Power Converter ZGY-IT | NH POWER",
+   "description": "Isolation Power Converter (ZGY-IT): 1:1 electrical isolation that suppresses earth potential differences and common-mode interference.",
    "priority": "0.9"
   },
   {
@@ -31893,8 +31893,8 @@
    "rel": "en/products/transmission/outdoor-isolation-converter.html",
    "lang": "en",
    "type": "",
-   "title": "Outdoor Isolation Converter (Dual Enclosure) ZGY-ITB | DC Remote Power Supply | NH POWER",
-   "description": "Outdoor Isolation Converter (Dual Enclosure) (ZGY-ITB): Two outdoor enclosure sizes covering 3–50 kVA isolation and conversion. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Outdoor Isolation Converter (Dual Enclosure) ZGY-ITB | NH",
+   "description": "Outdoor Isolation Converter (Dual Enclosure) (ZGY-ITB): Two outdoor enclosure sizes covering 3–50 kVA isolation and conversion.",
    "priority": "0.9"
   },
   {
@@ -31902,8 +31902,8 @@
    "rel": "en/products/terminal/",
    "lang": "en",
    "type": "",
-   "title": "Terminal Conversion & Distribution – DC Remote Power Supply Equipment | NH POWER",
-   "description": "Remote terminals and intelligent conversion cabinets that deliver 48 V DC and 220 V AC at the load. Model tables, application notes and selection guidance from NH POWER.",
+   "title": "Terminal Conversion & Distribution | NH POWER",
+   "description": "Remote terminals and intelligent conversion cabinets that deliver 48 V DC and 220 V AC at the load.",
    "priority": "0.85"
   },
   {
@@ -31911,8 +31911,8 @@
    "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
    "lang": "en",
    "type": "",
-   "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | DC Remote Power Supply | NH POWER",
-   "description": "Intelligent Terminal Power Conversion Cabinet (ZGY-ATS): Converts the remote DC bus into 220 V AC and 48 V DC at the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | NH",
+   "description": "Intelligent Terminal Power Conversion Cabinet (ZGY-ATS): Converts the remote DC bus into 220 V AC and 48 V DC at the load.",
    "priority": "0.9"
   },
   {
@@ -31920,8 +31920,8 @@
    "rel": "en/products/terminal/remote-terminal.html",
    "lang": "en",
    "type": "",
-   "title": "Remote Feeding System Terminal ZGY-RT | DC Remote Power Supply | NH POWER",
-   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Remote Feeding System Terminal ZGY-RT | NH POWER",
+   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load.",
    "priority": "0.9"
   },
   {
@@ -31929,8 +31929,8 @@
    "rel": "en/products/outdoor/",
    "lang": "en",
    "type": "",
-   "title": "Outdoor Cabinets & Power Modules – DC Remote Power Supply Equipment | NH POWER",
-   "description": "IP-rated outdoor cabinets, integrated cabinets and pole/wall modules for harsh environments. Model tables, application notes and selection guidance from NH POWER.",
+   "title": "Outdoor Cabinets & Power Modules | NH POWER",
+   "description": "IP-rated outdoor cabinets, integrated cabinets and pole/wall modules for harsh environments.",
    "priority": "0.85"
   },
   {
@@ -31938,8 +31938,8 @@
    "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
    "lang": "en",
    "type": "",
-   "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | DC Remote Power Supply | NH POWER",
-   "description": "Smart Outdoor Remote Power Cabinet (ZGY-OC): Double-door outdoor cabinet integrating conversion, distribution and thermal control. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | NH POWER",
+   "description": "Smart Outdoor Remote Power Cabinet (ZGY-OC): Double-door outdoor cabinet integrating conversion, distribution and thermal control.",
    "priority": "0.9"
   },
   {
@@ -31947,8 +31947,8 @@
    "rel": "en/products/outdoor/integrated-outdoor-cabinet.html",
    "lang": "en",
    "type": "",
-   "title": "Integrated Outdoor Remote Power Cabinet ZGY-OI | DC Remote Power Supply | NH POWER",
-   "description": "Integrated Outdoor Remote Power Cabinet (ZGY-OI): Slim integrated cabinet for pole, wall or space-constrained sites. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Integrated Outdoor Remote Power Cabinet ZGY-OI | NH POWER",
+   "description": "Integrated Outdoor Remote Power Cabinet (ZGY-OI): Slim integrated cabinet for pole, wall or space-constrained sites.",
    "priority": "0.9"
   },
   {
@@ -31956,8 +31956,8 @@
    "rel": "en/products/outdoor/smart-distribution-cabinet.html",
    "lang": "en",
    "type": "",
-   "title": "Integrated Intelligent Distribution & Remote Power Cabinet ZGY-PD | DC Remote Power Supply | NH POWER",
-   "description": "Integrated Intelligent Distribution & Remote Power Cabinet (ZGY-PD): Combines remote power, distribution, metering, monitoring and protection in one cabinet. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Integrated Intelligent Distribution & Remote Power Cabinet",
+   "description": "Integrated Intelligent Distribution & Remote Power Cabinet (ZGY-PD): Combines remote power, distribution, metering, monitoring and protection in one.",
    "priority": "0.9"
   },
   {
@@ -31965,8 +31965,8 @@
    "rel": "en/products/outdoor/cast-aluminum-module.html",
    "lang": "en",
    "type": "",
-   "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | DC Remote Power Supply | NH POWER",
-   "description": "Cast-aluminium Waterproof Remote Power Module (ZGY-M): Die-cast aluminium, IP67, pole or wall mounted directly. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | NH",
+   "description": "Cast-aluminium Waterproof Remote Power Module (ZGY-M): Die-cast aluminium, IP67, pole or wall mounted directly.",
    "priority": "0.9"
   },
   {
@@ -31974,8 +31974,8 @@
    "rel": "en/products/outdoor/aluminum-module.html",
    "lang": "en",
    "type": "",
-   "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | DC Remote Power Supply | NH POWER",
-   "description": "Aluminium-housing Outdoor Remote Power Module (ZGY-ML): Aluminium profile, lightweight, for poles and tight spaces. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | NH",
+   "description": "Aluminium-housing Outdoor Remote Power Module (ZGY-ML): Aluminium profile, lightweight, for poles and tight spaces.",
    "priority": "0.9"
   },
   {
@@ -31984,7 +31984,7 @@
    "lang": "en",
    "type": "",
    "title": "DC Remote Power Supply Solutions by Application | NH POWER",
-   "description": "Application solutions for dc remote power supply: system architecture, equipment configuration, design points, FAQs and recommended products for each site type.",
+   "description": "Application solutions for dc remote power supply: system architecture, equipment configuration, design points, FAQs and recommended products for each site.",
    "priority": "0.9"
   },
   {
@@ -31992,8 +31992,8 @@
    "rel": "en/solutions/highway-etc.html",
    "lang": "en",
    "type": "",
-   "title": "Expressway ETC Gantry & Roadside Remote Power | DC Remote Power Supply Solution | NH POWER",
-   "description": "Expressway ETC Gantry & Roadside Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "title": "Expressway ETC Gantry & Roadside Remote Power | NH POWER",
+   "description": "Expressway ETC Gantry & Roadside Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist.",
    "priority": "0.88"
   },
   {
@@ -32001,8 +32001,8 @@
    "rel": "en/solutions/tunnel.html",
    "lang": "en",
    "type": "",
-   "title": "Tunnel & Utility Gallery Remote Power | DC Remote Power Supply Solution | NH POWER",
-   "description": "Tunnel & Utility Gallery Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "title": "Tunnel & Utility Gallery Remote Power | NH POWER",
+   "description": "Tunnel & Utility Gallery Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH.",
    "priority": "0.88"
   },
   {
@@ -32010,8 +32010,8 @@
    "rel": "en/solutions/video-surveillance.html",
    "lang": "en",
    "type": "",
-   "title": "Video Surveillance Front-end Remote Power | DC Remote Power Supply Solution | NH POWER",
-   "description": "Video Surveillance Front-end Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "title": "Video Surveillance Front-end Remote Power | NH POWER",
+   "description": "Video Surveillance Front-end Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from.",
    "priority": "0.88"
   },
   {
@@ -32019,8 +32019,8 @@
    "rel": "en/solutions/communication-base-station.html",
    "lang": "en",
    "type": "",
-   "title": "5G Base Station & Telecom Site Remote Power | DC Remote Power Supply Solution | NH POWER",
-   "description": "5G Base Station & Telecom Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "title": "5G Base Station & Telecom Site Remote Power | NH POWER",
+   "description": "5G Base Station & Telecom Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist.",
    "priority": "0.88"
   },
   {
@@ -32028,8 +32028,8 @@
    "rel": "en/solutions/port.html",
    "lang": "en",
    "type": "",
-   "title": "Port, Terminal & Yard Remote Power | DC Remote Power Supply Solution | NH POWER",
-   "description": "Port, Terminal & Yard Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "title": "Port, Terminal & Yard Remote Power | NH POWER",
+   "description": "Port, Terminal & Yard Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH.",
    "priority": "0.88"
   },
   {
@@ -32037,8 +32037,8 @@
    "rel": "en/solutions/island-border.html",
    "lang": "en",
    "type": "",
-   "title": "Island, Border & Off-grid Site Remote Power | DC Remote Power Supply Solution | NH POWER",
-   "description": "Island, Border & Off-grid Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "title": "Island, Border & Off-grid Site Remote Power | NH POWER",
+   "description": "Island, Border & Off-grid Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist.",
    "priority": "0.88"
   },
   {
@@ -32046,8 +32046,8 @@
    "rel": "en/selection/guide.html",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply Sizing Guide – Five Steps to Select a System | NH POWER",
-   "description": "Size a dc remote power supply system in five steps: farthest distance, coincident load, transmission voltage, cable size and voltage drop, then head-end and terminal equipment. Includes worked examples and a typical configuration table.",
+   "title": "DC Remote Power Supply Sizing Guide | NH POWER",
+   "description": "Size a dc remote power supply system in five steps: farthest distance, coincident load, transmission voltage, cable size and voltage drop, then head-end and.",
    "priority": "0.92"
   },
   {
@@ -32055,8 +32055,8 @@
    "rel": "en/selection/voltage-drop-calculation.html",
    "lang": "en",
    "type": "",
-   "title": "Remote Power Voltage Drop Calculator | DC Remote Power Supply | NH POWER",
-   "description": "Calculate line current, voltage drop, end-point voltage and line loss for a two-wire DC remote power feeder. Change distance, load, bus voltage and cable size to see the result instantly.",
+   "title": "Remote Power Voltage Drop Calculator | NH POWER",
+   "description": "Calculate line current, voltage drop, end-point voltage and line loss for a two-wire DC remote power feeder.",
    "priority": "0.9"
   },
   {
@@ -32064,8 +32064,8 @@
    "rel": "en/selection/dc-vs-ac.html",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power vs AC Remote Power vs Local Supply | DC Remote Power Supply | NH POWER",
-   "description": "Compare DC remote power, AC remote power and individual local connections on reach, conductor size, voltage drop, protection, maintenance and suitable applications for dc remote power supply projects.",
+   "title": "DC Remote Power vs AC Remote Power vs Local Supply | NH",
+   "description": "Compare DC remote power, AC remote power and individual local connections on reach, conductor size, voltage drop, protection, maintenance and suitable.",
    "priority": "0.85"
   },
   {
@@ -32073,8 +32073,8 @@
    "rel": "en/selection/working-principle.html",
    "lang": "en",
    "type": "",
-   "title": "How DC Remote Power Works – System Principle | DC Remote Power Supply | NH POWER",
-   "description": "Understand the head-end, DC feeder, isolation and terminal stages of a remote power system, plus chain and star topologies, earthing, insulation monitoring and protection.",
+   "title": "How DC Remote Power Works – System Principle | NH POWER",
+   "description": "Understand the head-end, DC feeder, isolation and terminal stages of a remote power system, plus chain and star topologies, earthing, insulation monitoring.",
    "priority": "0.82"
   },
   {
@@ -32082,8 +32082,8 @@
    "rel": "en/selection/faq.html",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply FAQ – Frequently Asked Questions | NH POWER",
-   "description": "Answers to common questions about dc remote power supply: distance limits, voltage drop, protection, outdoor IP ratings, redundancy, installation and quotation inputs.",
+   "title": "DC Remote Power Supply FAQ | NH POWER",
+   "description": "Answers to common questions about dc remote power supply: distance limits, voltage drop, protection, outdoor IP ratings, redundancy, installation and.",
    "priority": "0.8"
   },
   {
@@ -32091,8 +32091,8 @@
    "rel": "en/cases/",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply Project Reference Templates | NH POWER",
-   "description": "Reference layouts for dc remote power supply projects. Each case shows the site scope, load list, equipment configuration and lessons, ready to be replaced with verified project data before publication.",
+   "title": "DC Remote Power Supply Project Reference Templates | NH",
+   "description": "Reference layouts for dc remote power supply projects. Each case shows the site scope, load list, equipment configuration and lessons, ready to be replaced.",
    "priority": "0.75"
   },
   {
@@ -32100,8 +32100,8 @@
    "rel": "en/cases/highway-etc.html",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply Case Reference: Expressway ETC Gantry Remote Power | NH POWER",
-   "description": "Reference case layout for a dc remote power supply project: site challenges, load and distance, equipment configuration, commissioning notes and results. Example data is marked as a template.",
+   "title": "DC Remote Power Supply Case Reference: Expressway ETC Gantry",
+   "description": "Reference case layout for a dc remote power supply project: site challenges, load and distance, equipment configuration, commissioning notes and results.",
    "priority": "0.65"
   },
   {
@@ -32109,8 +32109,8 @@
    "rel": "en/cases/tunnel.html",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply Case Reference: Highway Tunnel Remote Power | NH POWER",
-   "description": "Reference case layout for a dc remote power supply project: site challenges, load and distance, equipment configuration, commissioning notes and results. Example data is marked as a template.",
+   "title": "DC Remote Power Supply Case Reference: Highway Tunnel Remote",
+   "description": "Reference case layout for a dc remote power supply project: site challenges, load and distance, equipment configuration, commissioning notes and results.",
    "priority": "0.65"
   },
   {
@@ -32118,7 +32118,7 @@
    "rel": "en/support/downloads.html",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply Technical Downloads – Selection Manuals & Datasheets | NH POWER",
+   "title": "DC Remote Power Supply Technical Downloads | NH POWER",
    "description": "Download the selection manual, product datasheet summary, inquiry checklist and site survey form for NH POWER remote power systems.",
    "priority": "0.7"
   },
@@ -32127,8 +32127,8 @@
    "rel": "en/support/installation.html",
    "lang": "en",
    "type": "",
-   "title": "DC Remote Power Supply Installation & Commissioning Guide | NH POWER",
-   "description": "Installation guide for remote power systems: routing and separation, cable termination, polarity checks, earthing, SPD, insulation tests, commissioning and handover records.",
+   "title": "DC Remote Power Supply Installation & Commissioning Guide",
+   "description": "Installation guide for remote power systems: routing and separation, cable termination, polarity checks, earthing, SPD, insulation tests, commissioning and.",
    "priority": "0.75"
   },
   {
@@ -32136,8 +32136,8 @@
    "rel": "en/support/inquiry-checklist.html",
    "lang": "en",
    "type": "",
-   "title": "Request a DC Remote Power Supply Quote – Six Inputs for a Fast Proposal | NH POWER",
-   "description": "Send six project inputs (farthest distance, total load, load voltage, number of points, installation environment and existing supply) and receive a configuration proposal within one business day.",
+   "title": "Request a DC Remote Power Supply Quote | NH POWER",
+   "description": "Send six project inputs (farthest distance, total load, load voltage, number of points, installation environment and existing supply) and receive a.",
    "priority": "0.85"
   },
   {
@@ -32145,8 +32145,8 @@
    "rel": "en/about/",
    "lang": "en",
    "type": "",
-   "title": "About NH POWER – DC Remote Power Supply Manufacturer | Jinan Nenghua",
-   "description": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. designs and manufactures dc remote power supply equipment in Jinan, China, from head-end generators to outdoor modules and cabinets.",
+   "title": "About NH POWER | Jinan Nenghua",
+   "description": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. designs and manufactures dc remote power supply equipment in Jinan, China, from head-end.",
    "priority": "0.7"
   },
   {
@@ -32154,8 +32154,8 @@
    "rel": "en/about/factory.html",
    "lang": "en",
    "type": "",
-   "title": "NH POWER Factory – Manufacturing & Testing | DC Remote Power Supply",
-   "description": "Inside the NH POWER factory: sheet-metal fabrication, assembly, burn-in, electrical testing and pre-delivery inspection for remote power generators, cabinets and modules.",
+   "title": "NH POWER Factory | DC Remote Power Supply",
+   "description": "Inside the NH POWER factory: sheet-metal fabrication, assembly, burn-in, electrical testing and pre-delivery inspection for remote power generators.",
    "priority": "0.7"
   },
   {
@@ -32164,7 +32164,7 @@
    "lang": "en",
    "type": "",
    "title": "Quality Control & Testing | NH POWER DC Remote Power Supply",
-   "description": "Quality process for NH POWER remote power equipment: incoming inspection, assembly checks, insulation and withstand tests, load tests, burn-in and final inspection.",
+   "description": "Quality process for NH POWER remote power equipment: incoming inspection, assembly checks, insulation and withstand tests, load tests, burn-in and final.",
    "priority": "0.7"
   },
   {
@@ -32172,8 +32172,8 @@
    "rel": "en/contact/",
    "lang": "en",
    "type": "",
-   "title": "Contact NH POWER – DC Remote Power Supply Engineering & Sales",
-   "description": "Contact Jinan Nenghua for remote power selection and quotation: phone 0531-68684888, mobile/WeChat +86 187 6644 6695, email 18766446695@163.com, or use the online inquiry form.",
+   "title": "Contact NH POWER",
+   "description": "Contact Jinan Nenghua for remote power selection and quotation: phone 0531-68684888, mobile/WeChat +86 187 6644 6695, email 18766446695@163.com, or use the.",
    "priority": "0.75"
   },
   {
@@ -32182,7 +32182,7 @@
    "lang": "en",
    "type": "",
    "title": "DC Remote Power Supply News & Technical Insights | NH POWER",
-   "description": "Technical articles, selection notes, installation guidance and project checklists for dc remote power supply systems, updated regularly by NH POWER engineers.",
+   "description": "Technical articles, selection notes, installation guidance and project checklists for dc remote power supply systems, updated regularly by NH POWER.",
    "priority": "0.85"
   },
   {
@@ -32190,7 +32190,7 @@
    "rel": "en/news/voltage-drop/",
    "lang": "en",
    "type": "",
-   "title": "How to calculate voltage drop on a 400–1500 V  | NH POWER",
+   "title": "How to calculate voltage drop on a 400–1500 V | NH POWER",
    "description": "How to calculate voltage drop on a 400–1500 V DC feeder – practical guidance from NH POWER for dc remote power supply projects.",
    "priority": "0.55"
   },
@@ -32199,7 +32199,7 @@
    "rel": "en/news/rfq-checklist/",
    "lang": "en",
    "type": "",
-   "title": "Five inputs every remote power RFQ should incl | NH POWER",
+   "title": "Five inputs every remote power RFQ should | NH POWER",
    "description": "Five inputs every remote power RFQ should include – practical guidance from NH POWER for dc remote power supply projects.",
    "priority": "0.55"
   },
@@ -32208,7 +32208,7 @@
    "rel": "en/news/dc-vs-local-ac/",
    "lang": "en",
    "type": "",
-   "title": "DC remote power vs local AC connections for sc | NH POWER",
+   "title": "DC remote power vs local AC connections for | NH POWER",
    "description": "DC remote power vs local AC connections for scattered loads – practical guidance from NH POWER for dc remote power supply projects.",
    "priority": "0.55"
   },
@@ -32217,7 +32217,7 @@
    "rel": "en/news/ip65-vs-ip67/",
    "lang": "en",
    "type": "",
-   "title": "IP65 vs IP67: choosing outdoor enclosures and  | NH POWER",
+   "title": "IP65 vs IP67: choosing outdoor enclosures and | NH POWER",
    "description": "IP65 vs IP67: choosing outdoor enclosures and modules – practical guidance from NH POWER for dc remote power supply projects.",
    "priority": "0.55"
   },
@@ -32226,7 +32226,7 @@
    "rel": "en/news/spd-and-earthing/",
    "lang": "en",
    "type": "",
-   "title": "Designing surge protection and earthing for lo | NH POWER",
+   "title": "Designing surge protection and earthing for | NH POWER",
    "description": "Designing surge protection and earthing for long feeders – practical guidance from NH POWER for dc remote power supply projects.",
    "priority": "0.55"
   },
@@ -32235,7 +32235,7 @@
    "rel": "en/news/commissioning/",
    "lang": "en",
    "type": "",
-   "title": "A practical checklist for remote power commiss | NH POWER",
+   "title": "A practical checklist for remote power | NH POWER",
    "description": "A practical checklist for remote power commissioning – practical guidance from NH POWER for dc remote power supply projects.",
    "priority": "0.55"
   },

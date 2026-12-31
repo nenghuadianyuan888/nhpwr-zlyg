@@ -173,8 +173,47 @@ def build_ctx(key):
     return site
 
 
+def _fit_en_title(t, limit=60):
+    """英文 SEO 标题控长：优先整段删中间段，其次去掉 “ – ” 副题，最后按词边界截断。"""
+    t = " ".join(str(t).split())
+    if len(t) <= limit:
+        return t
+    parts = [x.strip() for x in t.split(" | ")]
+    while len(parts) > 2 and len(" | ".join(parts)) > limit:
+        parts.pop(1)
+    t2 = " | ".join(parts)
+    if len(t2) > limit and " – " in t2:
+        head = t2.split(" – ", 1)[0]
+        tail = (" | " + parts[-1]) if (len(parts) > 1 and parts[-1] not in head) else ""
+        if len(head + tail) <= limit:
+            t2 = head + tail
+    if len(t2) > limit:
+        c = t2[:limit + 1].rsplit(" ", 1)[0]
+        t2 = c.rstrip(" |–-:,;·")
+    return t2
+
+
+def _fit_en_desc(d, limit=157):
+    """英文 meta description 控长到 157 字符内，尽量在句末/词边界收尾。"""
+    d = " ".join(str(d).split())
+    if len(d) <= limit:
+        return d
+    cut = d[:limit]
+    i = cut.rfind(". ")
+    if i >= 90:
+        return cut[:i + 1]
+    j = cut.rfind(" ")
+    return cut[:j].rstrip(" ,;:–-") + "."
+
+
 def en_title_desc(site, page, kind=None, extra=None):
-    """为英文镜像页生成标题/描述/关键词。"""
+    """英文镜像页标题/描述/关键词（统一经 _fit_en_title / _fit_en_desc 控长）。"""
+    t, d, k = _en_title_desc_raw(site, page, kind, extra)
+    return _fit_en_title(t), _fit_en_desc(d), k
+
+
+def _en_title_desc_raw(site, page, kind=None, extra=None):
+    """为英文镜像页生成标题/描述/关键词（原始文本，不控长）。"""
     rel = page["rel"]
     kind = kind or page["ptype"]
     short = site["short_en"]

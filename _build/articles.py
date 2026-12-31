@@ -294,7 +294,7 @@ def build_en_posts(site):
             "key": slug, "rel": f"en/news/{slug}/", "title": title, "date": (date(2026, 12, 24) - timedelta(days=i * 2)).isoformat(),
             "cat": "technical", "cat_zh": "Technical guide", "excerpt": f"A practical guide to {kw} for {site['short_en'].lower()} projects.",
             "desc": f"{title} – practical guidance from NH POWER for {site['short_en'].lower()} projects.",
-            "seo_title": f"{title[:46]} | NH POWER", "keywords": f"{kw}, {site['short_en']}, remote power",
+            "seo_title": f"{(title if len(title) <= 46 else title[:47].rsplit(' ', 1)[0].rstrip(' ,;:–-—')).strip()} | NH POWER", "keywords": f"{kw}, {site['short_en']}, remote power",
             "cover": [D.SCENE["cabinet"], D.CUT["co-generator"], D.CUT["remote-terminal"], D.SCENE["row"], D.CUT["distribution-open"], D.SCENE["montage"]][i],
             "body": body, "read": "5 min read", "priority": 0.55,
         })

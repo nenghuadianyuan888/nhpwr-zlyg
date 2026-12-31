@@ -211,7 +211,7 @@ def home_page(site, lang):
         contact_rows = f'''
           <li><b>Phone</b><a href="tel:{D.COMPANY['tel']}">{D.COMPANY['tel']}</a></li>
           <li><b>Mobile / WeChat</b><a href="tel:{D.COMPANY['mobile']}">{D.COMPANY['mobile_disp_en']}</a></li>
-          <li><b>Email</b><a href="mailto:{D.COMPANY['email']}">{D.COMPANY['email']}</a></li>
+          <li><b>Email</b><a href="mailto:{T.enc_mail(D.COMPANY['email'])}">{T.enc_mail(D.COMPANY['email'])}</a></li>
           <li><b>Address</b>{D.COMPANY['addr_en']}</li>'''
         form = inquiry_form(True, site)
         c_title = 'Contact NH POWER'
@@ -220,7 +220,7 @@ def home_page(site, lang):
         contact_rows = f'''
           <li><b>服务热线</b><a href="tel:{D.COMPANY['tel']}">{D.COMPANY['tel']}</a></li>
           <li><b>手机 / 微信</b><a href="tel:{D.COMPANY['mobile']}">{D.COMPANY['mobile_disp']}</a></li>
-          <li><b>邮箱</b><a href="mailto:{D.COMPANY['email']}">{D.COMPANY['email']}</a></li>
+          <li><b>邮箱</b><a href="mailto:{T.enc_mail(D.COMPANY['email'])}">{T.enc_mail(D.COMPANY['email'])}</a></li>
           <li><b>地址</b>{D.COMPANY['addr']}</li>'''
         form = inquiry_form(False, site)
         c_title = '联系我们'
@@ -241,9 +241,9 @@ def home_page(site, lang):
 
     if en:
         org_extra = {
-            "@context": "https://schema.org", "@type": "WebPage", "name": site["home_en_title"], "url": site["base_url"] + "/en/",
+            "@context": "https://schema.org", "@type": "WebPage", "name": common._fit_en_title(site["home_en_title"]), "url": site["base_url"] + "/en/",
             "isPartOf": {"@id": site["base_url"] + "/#website"}, "about": {"@id": site["base_url"] + "/#organization"},
-            "description": site["home_en_desc"], "inLanguage": "en",
+            "description": common._fit_en_desc(site["home_en_desc"]), "inLanguage": "en",
         }
     else:
         org_extra = {
@@ -251,7 +251,7 @@ def home_page(site, lang):
             "isPartOf": {"@id": site["base_url"] + "/#website"}, "about": {"@id": site["base_url"] + "/#organization"},
             "description": zh["desc"], "inLanguage": "zh-CN",
         }
-    return make_page(site, zh, lang, title=site["home_en_title"] if en else None, desc=site["home_en_desc"] if en else None,
+    return make_page(site, zh, lang, title=common._fit_en_title(site["home_en_title"]) if en else None, desc=common._fit_en_desc(site["home_en_desc"]) if en else None,
                      keywords=("DC remote power, remote power supply, " + site["short_en"].lower() + ", NH POWER, Jinan Nenghua") if en else None,
                      content=hero + products_sec + about_sec + scenes_sec + news_sec + contact_sec, banner=None,
                      schema=[org_extra], priority="1.0", changefreq="daily", og_image="assets/img/og-cover.jpg")
@@ -763,7 +763,7 @@ def contact_page(site, zh, lang):
     form_target = "en/support/inquiry-checklist.html" if en else "support/inquiry-checklist.html"
     info_cards = T.cards_grid([
         T.icon_card("phone", "Phone / WeChat" if en else "电话 / 微信", f'{D.COMPANY["tel"]} · {D.COMPANY["mobile_disp_en"] if en else D.COMPANY["mobile_disp"]}<br>WhatsApp: {D.COMPANY["whatsapp"]}', None, lang=lang, accent=True),
-        T.icon_card("mail", "Email" if en else "邮箱", f'<a href="mailto:{D.COMPANY["email"]}">{D.COMPANY["email"]}</a><br>{"Send drawings, point lists or inquiry lists." if en else "可发送点位表、系统图与询价清单。"}', None, lang=lang),
+        T.icon_card("mail", "Email" if en else "邮箱", f'<a href="mailto:{T.enc_mail(D.COMPANY["email"])}">{T.enc_mail(D.COMPANY["email"])}</a><br>{"Send drawings, point lists or inquiry lists." if en else "可发送点位表、系统图与询价清单。"}', None, lang=lang),
         T.icon_card("pin", "Address" if en else "地址", D.COMPANY["addr_en"] if en else D.COMPANY["addr"], None, lang=lang),
         T.icon_card("clock", "Working hours" if en else "工作时间", D.COMPANY["hours_en"] if en else D.COMPANY["hours"], None, lang=lang),
     ], 4)

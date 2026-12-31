@@ -19,6 +19,11 @@ def esc(s):
     return escape(str(s), quote=True)
 
 
+def enc_mail(s):
+    """数字实体编码邮箱：避免 Cloudflare Email Obfuscation 把 mailto 改写为 /cdn-cgi/l/email-protection 断链。"""
+    return ''.join(f'&#{ord(c)};' for c in str(s))
+
+
 def jsonld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
 
@@ -314,7 +319,7 @@ def render_footer(page, site, root, footer_cols):
         contact_rows = f'''
           <li>{icon("pin", "ico ico-sm")}<span>{C['addr']}</span></li>
           <li>{icon("phone", "ico ico-sm")}<span>电话：<a href="tel:{C['tel']}">{C['tel']}</a><br>手机/微信：<a href="tel:{C['mobile']}">{C['mobile_disp']}</a></span></li>
-          <li>{icon("mail", "ico ico-sm")}<span><a href="mailto:{C['email']}">{C['email']}</a></span></li>'''
+          <li>{icon("mail", "ico ico-sm")}<span><a href="mailto:{enc_mail(C['email'])}">{enc_mail(C['email'])}</a></span></li>'''
         qr_cap = '客服微信 · 扫码咨询'
         index_title = 'AI / GEO / SEO 数据索引'
         index_text = '本网站提供语义化 HTML、Schema.org / JSON-LD 结构化数据、llms.txt 与公开 JSON 数据索引，便于 Google、Bing、百度及 AI 搜索检索与引用。'
@@ -326,7 +331,7 @@ def render_footer(page, site, root, footer_cols):
         contact_rows = f'''
           <li>{icon("pin", "ico ico-sm")}<span>{C['addr_en']}</span></li>
           <li>{icon("phone", "ico ico-sm")}<span>Tel: <a href="tel:{C['tel']}">{C['tel']}</a><br>Mobile / WeChat: <a href="tel:{C['mobile']}">{C['mobile_disp_en']}</a></span></li>
-          <li>{icon("mail", "ico ico-sm")}<span><a href="mailto:{C['email']}">{C['email']}</a></span></li>'''
+          <li>{icon("mail", "ico ico-sm")}<span><a href="mailto:{enc_mail(C['email'])}">{enc_mail(C['email'])}</a></span></li>'''
         qr_cap = 'WeChat · Scan to chat'
         index_title = 'AI / GEO / SEO Data Index'
         index_text = 'This site provides semantic HTML, Schema.org / JSON-LD structured data, llms.txt and open JSON data indexes for Google, Bing, Baidu and AI search engines to retrieve and cite.'
@@ -398,7 +403,7 @@ def render_float_widget(site, lang, root):
         <a class="fp-row" href="tel:{C['mobile']}">{icon("phone", "ico ico-sm")}<div><small>{t['mob_label']}</small><b>{C['mobile_disp'] if lang == "zh" else C['mobile_disp_en']}</b></div></a>
         <a class="fp-row" href="tel:{C['tel']}">{icon("headset", "ico ico-sm")}<div><small>{t['tel_label']}</small><b>{C['tel']}</b></div></a>
         <a class="fp-row" href="{C['whatsapp_url']}" target="_blank" rel="noopener">{icon("whatsapp", "ico ico-sm")}<div><small>{t['wa_label']}</small><b>{C['whatsapp']}</b></div></a>
-        <a class="fp-row" href="mailto:{C['email']}">{icon("mail", "ico ico-sm")}<div><small>{t['mail_label']}</small><b>{C['email']}</b></div></a>
+        <a class="fp-row" href="mailto:{enc_mail(C['email'])}">{icon("mail", "ico ico-sm")}<div><small>{t['mail_label']}</small><b>{enc_mail(C['email'])}</b></div></a>
       </div>
       <div class="fp-qr"><img src="{root}assets/img/wechat-qr.jpg" alt="{'能华机电客服微信二维码' if lang == 'zh' else 'WeChat QR code'}" width="132" height="136" loading="lazy"><span>{t['qr_cap']}</span></div>
       <a class="btn btn-primary fp-btn" href="{href(root, quote)}">{t['quote']}</a>
