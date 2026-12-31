@@ -1,6 +1,6 @@
 {
- "full_indexnow_at": "2026-12-27 11:18:38 +0800",
- "full_indexnow_count": 142,
+ "full_indexnow_at": "2026-12-31 21:10:04 +0800",
+ "full_indexnow_count": 3583,
  "last_run": {
   "at": "2026-12-31 21:02:30 +0800",
   "site": "zlyg",
@@ -28,5 +28,31 @@
   ]
  },
  "bing_sitemap_ping_at": "2026-12-31 21:02:30 +0800",
- "google_sitemap_ping_at": "2026-12-31 21:02:30 +0800"
+ "google_sitemap_ping_at": "2026-12-31 21:02:30 +0800",
+ "last_indexnow_full": {
+  "at": "2026-12-31 21:10:04 +0800",
+  "site": "zlyg",
+  "host": "zlyg.nhpwr.com",
+  "url_count": 3583,
+  "results": [
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "http": 200,
+    "body": "",
+    "url_count": 3583
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "http": 200,
+    "body": "",
+    "url_count": 3583
+   },
+   {
+    "endpoint": "https://yandex.com/indexnow",
+    "http": 202,
+    "body": "{\n  \"success\":true\n}",
+    "url_count": 3583
+   }
+  ]
+ }
 }
