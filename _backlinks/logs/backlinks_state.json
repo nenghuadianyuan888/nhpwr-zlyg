@@ -1,78 +1,8 @@
 {
-  "updated_at": "2027-01-01T00:32:17+08:00",
+  "updated_at": "2027-01-01T00:50:24+08:00",
   "last_run": {
-    "at": "2027-01-01T00:29:36+08:00",
+    "at": "2027-01-01T00:49:24+08:00",
     "processed": [
-      {
-        "key": "n2_stunlist_com",
-        "status": "failed",
-        "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n2_techtools_cz",
-        "status": "failed",
-        "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx"
-      },
-      {
-        "key": "n2_thedevtoolsdir_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — Developer Tools Directory TheDevToolsDir Categories Pricing Blog Get a DR58 link Categories Pricing Blog Get a DR58 link Submit "
-      },
-      {
-        "key": "n2_thedevtoolslist_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — Developer Tools by Workflow Stage TheDevToolsList Categories Pricing Blog Get a DR50 link Categories Pricing Blog Get a DR50 lin"
-      },
-      {
-        "key": "n2_themicrosaasdir_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — Micro-SaaS Directory TheMicroSaaSDir Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submit Your P"
-      },
-      {
-        "key": "n2_thesaasdir_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — SaaS & AI Product Directory TheSaaSDir Categories Pricing Blog Get a DR73 link Categories Pricing Blog Get a DR73 link Submit Yo"
-      },
-      {
-        "key": "n2_tooldirs_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Tool | ToolDirs ToolDirs Search Categories Explore Submit Checking session… Checking session… Submit Your Tool to Our Directory Add your t"
-      },
-      {
-        "key": "n2_toolhunting_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit an AI tool | Toolhunting ✦ Your next workflow starts with the right tool. Start exploring ✳ Toolhunting Discover tools Categories Skills Journa"
-      },
-      {
-        "key": "n2_totallyfreetools_com",
-        "status": "failed",
-        "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n2_vanetools_com",
-        "status": "failed",
-        "detail": "提交后返回报错: Submit a Tool | VaneTools VaneTools .com Categories Resources ▾ AI Apps MCP Prompts Agent Skills Plugins Workflows Learning MCP Server Rankings Blog ⌕ "
-      },
-      {
-        "key": "n2_vibealternatives_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit a Project | Vibe Alternatives Vibe Alternatives Alternatives Categories About Toggle theme Log in Submit a project For makers and discoverers H"
-      },
-      {
-        "key": "n3_agentsearchengine_app",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit your AI agent — Agent Search Engine Skip to content Agent Search Engine . Explore By task Explore AI tools Filter by task, access, setup and co"
-      },
-      {
-        "key": "n3_aiagents_directory",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submission Successful | AiAgents.Directory Can't find the right AI agent? Need a custom AI agent? We build custom ones. Book Free Call AiAgents.Direct"
-      },
-      {
-        "key": "n3_aicpb_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
       {
         "key": "n3_aidirectory_com",
         "status": "failed",
@@ -84,49 +14,9 @@
         "detail": "未识别到成功提示: Submit a tool — AIMarketly Skip to content Live New tools this week Submit Home AI Tools Skills MCP Prompts Agents Workflows Models Deals Search tools"
       },
       {
-        "key": "n3_ainave_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_ainavhub_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n3_aipikr_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Formspree Thanks! The form was submitted successfully. Go back You are using"
-      },
-      {
         "key": "n3_aisotools_com",
         "status": "failed",
         "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n3_aitoolbee_com",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "n3_aitoolsfree_today",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit Your AI Tool for Free | AI Tools Free Today AI Tools Free .today Browse tools FOR INDIE MAKERS & AI TEAMS List your AI tool for free. No accoun"
-      },
-      {
-        "key": "n3_aitoolsup_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_bestai_in",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit a Tool | BestAI.in Skip to content bestai Tools Best of Compare Free AI Prompts Industries AI jobs News India prices Search ⌘K Submit tool Home"
-      },
-      {
-        "key": "n3_boringinnovations_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
       },
       {
         "key": "n3_creatortoolly_com",
@@ -139,49 +29,9 @@
         "detail": "未识别到成功提示: {\"ok\":true}"
       },
       {
-        "key": "n3_deekoyaai_in",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit Your AI Tool | DEEKOYA AI Skip to content Home होम AI Tools एआई टूल्स Categories श्रेणियाँ News समाचार Research Papers शोध पत्र Models मॉडल Blo"
-      },
-      {
         "key": "n3_discoverai_tools",
         "status": "failed",
         "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n3_favors_dev",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_findtools_ai",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Formspree Thanks! The form was submitted successfully. Go back You are using"
-      },
-      {
-        "key": "n3_getlatka_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_gotoolie_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n3_greatapps_net",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_hypestar_org",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_ilirhunt_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
       },
       {
         "key": "n3_launchaitools_io",
@@ -209,24 +59,9 @@
         "detail": "未识别到成功提示: Free AI Tools & Prompts | MyFreeAISource MyFreeAISource home Search MyFreeAISource ⌕ ☰ Home AI Tools Categories Free Prompts Start Here AI News Submit"
       },
       {
-        "key": "n3_nanolaunch_online",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
         "key": "n3_nextbigproduct_com",
         "status": "failed",
         "detail": "提交后返回报错: Launch & Promotion Pricing | Next Big Product Browse Products Main Categories Trending Categories Trending Categories AI Generative Art Startup communi"
-      },
-      {
-        "key": "n3_once_tools",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_penguinstartup_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit Your Startup | Penguin Startup Penguin Startup Browse Sectors New today About Submit your startup ☰ Browse Sectors New today About Submit your "
       },
       {
         "key": "n3_powerfulwebsites_io",
@@ -239,19 +74,9 @@
         "detail": "未识别到成功提示:"
       },
       {
-        "key": "n3_saastweaks_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
         "key": "n3_seodatapulse_com",
         "status": "failed",
         "detail": "提交后返回报错: Submit your website or project for free | SEODataPulse AI Directory Directory Playbooks Recipes Pulse Comparisons Alternatives Compare Submit a project"
-      },
-      {
-        "key": "n3_startupstash_com",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
       },
       {
         "key": "n3_stckfndr_com",
@@ -259,54 +84,64 @@
         "detail": "未识别到成功提示: Submit Your AI Tool to the European Directory | stckfndr stck fndr Categories New Tools Blog Compare Pricing GDPR Guide Submit a Tool Submit your AI t"
       },
       {
-        "key": "n3_swipetolaunch_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n3_theaitill_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: {\"message\":\"Thanks, we have your submission.\"}"
-      },
-      {
-        "key": "n3_thebestaitool_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submission Received — The Best AI Tool The Best AI Tool Best by task Phone Answering Appointment Booking Video Ads & Creator AI Workflow Automation De"
-      },
-      {
         "key": "n3_toolai_io",
         "status": "failed",
         "detail": "未识别到成功提示: Submit Tool - ToolAI.io AI Tools Free Tools AI Models GitHub Projects Categories Ranking AI News Submit Submit Tool Publish Article English EN English"
       },
       {
-        "key": "n3_toolcurio_com",
+        "key": "d_9sites_net",
         "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
+        "detail": "未能映射标题字段"
       },
       {
-        "key": "n3_tooldirectoryai_com",
+        "key": "d_activesearchresults_com",
+        "status": "skipped",
+        "detail": "未能映射标题字段"
+      },
+      {
+        "key": "d_aitoolmix_com",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
+      },
+      {
+        "key": "d_avivadirectory_com",
         "status": "submitted",
-        "detail": "自动填表提交成功: Submit Your AI Tool for Free | Tool Directory AI Skip to content Tool Directory AI Home Categories Articles Blogs Pricing Submit a tool Sign in Home C"
+        "detail": "自动填表提交成功: Directory | Add Url or Add Site to Submit to Aviva Web Directory Aviva Directory Submission Guidelines: 1. NO REFUNDS ARE GIVEN. The fee is primarily "
       },
       {
-        "key": "n3_toolhunt_io",
+        "key": "d_bloghints_com",
         "status": "skipped",
         "detail": "未能映射标题字段"
       },
       {
-        "key": "n3_utilo_io",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
+        "key": "d_futureaitoolbox_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: AI Submit Tool - Future AI Toolbox Skip to content Future AI Toolbox Home About us AI Articles AI Guides AI Money-Earning Tactics AI News & Updates AI"
       },
       {
-        "key": "n3_yo_directory",
+        "key": "d_joeant_com",
         "status": "skipped",
         "detail": "未能映射标题字段"
       },
       {
-        "key": "n3_zoipi_com",
+        "key": "d_promoteindex_com",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "d_thecompanyindex_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "d_thedevtoolsindex_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: Submit Your Product — Developer Tools by Language TheDevToolsIndex Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submi"
+      },
+      {
+        "key": "d_vouchdex_com",
+        "status": "skipped",
+        "detail": "未能映射标题字段"
       }
     ]
   },
@@ -2719,8 +2554,8 @@
       "http": 200,
       "url": "https://aidirectory.com/submit",
       "detail": "未识别到成功提示: Submit a Tool – AIDIRECTORY AI Tools Compare Alternatives Discounts Blog News Submit Write Review Top Categories Audio & Video Productivity Marketing Development Photography & Imaging AI Infrastructure View All Top Tags ",
-      "attempts": 1,
-      "at": "2027-01-01T00:30:31+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:24+08:00",
       "name": "aidirectory.com"
     },
     "n3_aimarketly_com": {
@@ -2728,8 +2563,8 @@
       "http": 200,
       "url": "https://www.aimarketly.com/submit",
       "detail": "未识别到成功提示: Submit a tool — AIMarketly Skip to content Live New tools this week Submit Home AI Tools Skills MCP Prompts Agents Workflows Models Deals Search tools... ⌘K Submit Home / Submit Submit your tool Don't let competitors own",
-      "attempts": 1,
-      "at": "2027-01-01T00:30:33+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:26+08:00",
       "name": "aimarketly.com"
     },
     "n3_ainave_com": {
@@ -2760,8 +2595,8 @@
       "http": 405,
       "url": "https://aisotools.com/submit",
       "detail": "未识别到成功提示: ",
-      "attempts": 1,
-      "at": "2027-01-01T00:30:41+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:28+08:00",
       "name": "aisotools.com"
     },
     "n3_aitoolbee_com": {
@@ -2808,8 +2643,8 @@
       "http": 200,
       "url": "https://creatortoolly.com/submit-tool-form/",
       "detail": "提交后返回报错: Submit Tool Form - Skip to content AI Tools AI Tools Explore AI Tools AI Tool Finder Find tools for your project AI Tools Directory Browse all AI tools AI Video Tools Video generation and editing AI Image Tools Images an",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:02+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:31+08:00",
       "name": "creatortoolly.com"
     },
     "n3_curatetheinternet_com": {
@@ -2817,8 +2652,8 @@
       "http": 200,
       "url": "https://curatetheinternet.com/api/submit",
       "detail": "未识别到成功提示: {\"ok\":true}",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:03+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:32+08:00",
       "name": "curatetheinternet.com"
     },
     "n3_deekoyaai_in": {
@@ -2835,8 +2670,8 @@
       "http": 405,
       "url": "https://discoverai.tools/submit-a-tool",
       "detail": "未识别到成功提示: ",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:09+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:34+08:00",
       "name": "discoverai.tools"
     },
     "n3_favors_dev": {
@@ -2895,8 +2730,8 @@
       "http": 200,
       "url": "https://launchaitools.io/submit",
       "detail": "未识别到成功提示: Submit Your AI Tool | Launch AI Tools.io Skip to content Launch AI Tools.io Listings Pricing Blog Free SEO Audit Resources AI Directories AI Tools About Us Contact 🌐 en Submit your tool Login 🌐 en ? Submission Submit You",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:25+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:37+08:00",
       "name": "launchaitools.io"
     },
     "n3_makeroo_app": {
@@ -2904,8 +2739,8 @@
       "http": 200,
       "url": "https://makeroo.app/submit",
       "detail": "未识别到成功提示: List your product — Makeroo Skip to content Makeroo Browse Submit Newsletter List your product Free to list. An AI check reads your site and verifies the listing. Doubtful ones go to a person. You can watch the result li",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:28+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:39+08:00",
       "name": "makeroo.app"
     },
     "n3_microsaasexamples_com": {
@@ -2913,8 +2748,8 @@
       "http": 200,
       "url": "https://www.microsaasexamples.com/api/submit",
       "detail": "未识别到成功提示: {\"ok\":true}",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:29+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:41+08:00",
       "name": "microsaasexamples.com"
     },
     "n3_minylist_com": {
@@ -2922,8 +2757,8 @@
       "http": 400,
       "url": "https://minylist.com/api/submit",
       "detail": "未识别到成功提示: {\"ok\":false,\"error\":\"Bad request\"}",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:32+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:43+08:00",
       "name": "minylist.com"
     },
     "n3_myfreeaisource_com": {
@@ -2931,8 +2766,8 @@
       "http": 200,
       "url": "https://myfreeaisource.com/submit-ai-tool/",
       "detail": "未识别到成功提示: Free AI Tools & Prompts | MyFreeAISource MyFreeAISource home Search MyFreeAISource ⌕ ☰ Home AI Tools Categories Free Prompts Start Here AI News Submit Tool Home / Submit a Tool Submit a Tool Submit a new AI tool Suggest ",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:35+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:46+08:00",
       "name": "myfreeaisource.com"
     },
     "n3_nanolaunch_online": {
@@ -2947,8 +2782,8 @@
       "http": 200,
       "url": "https://nextbigproduct.com/pricing?listing=1",
       "detail": "提交后返回报错: Launch & Promotion Pricing | Next Big Product Browse Products Main Categories Trending Categories Trending Categories AI Generative Art Startup communities Health & Fitness Social & Community Stock Trading Platforms AI A",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:40+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:49+08:00",
       "name": "nextbigproduct.com"
     },
     "n3_once_tools": {
@@ -2972,8 +2807,8 @@
       "http": 200,
       "url": "https://powerfulwebsites.io/submit",
       "detail": "未识别到成功提示: Launch your website | Powerful Websites powerfulwebsites.io Home About Login Launch your website Launch your website Add your site, see how your listing will look, then pick a plan. Your website Your email We email you w",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:46+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:51+08:00",
       "name": "powerfulwebsites.io"
     },
     "n3_saassoftware_org": {
@@ -2981,8 +2816,8 @@
       "http": 405,
       "url": "https://saassoftware.org/submit/",
       "detail": "未识别到成功提示: ",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:48+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:52+08:00",
       "name": "saassoftware.org"
     },
     "n3_saastweaks_com": {
@@ -2997,8 +2832,8 @@
       "http": 200,
       "url": "https://seodatapulse.com/submit/",
       "detail": "提交后返回报错: Submit your website or project for free | SEODataPulse AI Directory Directory Playbooks Recipes Pulse Comparisons Alternatives Compare Submit a project Join the directory Share what you’re building. Submit your website, ",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:53+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:55+08:00",
       "name": "seodatapulse.com"
     },
     "n3_startupstash_com": {
@@ -3013,8 +2848,8 @@
       "http": 200,
       "url": "https://stckfndr.com/submit",
       "detail": "未识别到成功提示: Submit Your AI Tool to the European Directory | stckfndr stck fndr Categories New Tools Blog Compare Pricing GDPR Guide Submit a Tool Submit your AI tool Get listed in front of European businesses actively looking for co",
-      "attempts": 1,
-      "at": "2027-01-01T00:31:56+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:56+08:00",
       "name": "stckfndr.com"
     },
     "n3_swipetolaunch_com": {
@@ -3047,8 +2882,8 @@
       "http": 200,
       "url": "https://www.toolai.io/submit/tool",
       "detail": "未识别到成功提示: Submit Tool - ToolAI.io AI Tools Free Tools AI Models GitHub Projects Categories Ranking AI News Submit Submit Tool Publish Article English EN English 中文 Français 日本語 한국어 Español Português (Brasil) Deutsch Bahasa Indones",
-      "attempts": 1,
-      "at": "2027-01-01T00:32:05+08:00",
+      "attempts": 2,
+      "at": "2027-01-01T00:49:59+08:00",
       "name": "toolai.io"
     },
     "n3_toolcurio_com": {
@@ -3094,6 +2929,89 @@
       "attempts": 1,
       "at": "2027-01-01T00:32:17+08:00",
       "name": "zoipi.com"
+    },
+    "d_9sites_net": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:01+08:00",
+      "name": "9sites.net"
+    },
+    "d_activesearchresults_com": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:03+08:00",
+      "name": "activesearchresults.com"
+    },
+    "d_aitoolmix_com": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:05+08:00",
+      "name": "aitoolmix.com"
+    },
+    "d_avivadirectory_com": {
+      "status": "submitted",
+      "http": 200,
+      "url": "https://www.avivadirectory.com/submit.php",
+      "detail": "自动填表提交成功: Directory | Add Url or Add Site to Submit to Aviva Web Directory Aviva Directory Submission Guidelines: 1. NO REFUNDS ARE GIVEN. The fee is primarily for the time and effort for an editor to do a genuine evaluation of yo",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:07+08:00",
+      "name": "avivadirectory.com"
+    },
+    "d_bloghints_com": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:09+08:00",
+      "name": "bloghints.com"
+    },
+    "d_futureaitoolbox_com": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://futureaitoolbox.com/new-tool-form/",
+      "detail": "未识别到成功提示: AI Submit Tool - Future AI Toolbox Skip to content Future AI Toolbox Home About us AI Articles AI Guides AI Money-Earning Tactics AI News & Updates AI Tools AI Submit Tool Future AI Toolbox Main Menu About us Adsense Dis",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:11+08:00",
+      "name": "futureaitoolbox.com"
+    },
+    "d_joeant_com": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:15+08:00",
+      "name": "joeant.com"
+    },
+    "d_promoteindex_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:17+08:00",
+      "name": "promoteindex.com"
+    },
+    "d_thecompanyindex_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:19+08:00",
+      "name": "thecompanyindex.com"
+    },
+    "d_thedevtoolsindex_com": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://thedevtoolsindex.com/submit/",
+      "detail": "未识别到成功提示: Submit Your Product — Developer Tools by Language TheDevToolsIndex Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submit Your Product Get listed with a dofollow backlink. No account needed.",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:22+08:00",
+      "name": "thedevtoolsindex.com"
+    },
+    "d_vouchdex_com": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2027-01-01T00:50:24+08:00",
+      "name": "vouchdex.com"
     }
   }
 }
