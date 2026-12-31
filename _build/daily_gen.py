@@ -51,17 +51,21 @@ def main():
     for x in site["posts"]:
         titles.add(x.get("title", ""))
     raw = site["plan"]["topics"]
-    # 自动扩词：取当天扩词池（不足自动补齐），扩词条数够就直接按扩词生成文章；
+    # 自动扩词：取当天扩词池（不足自动补齐），按扩词生成文章；当天文章已存在则直接跳过（幂等）；
     # 扩词池耗尽（异常/无种子词）时回退到规划表选题的老逻辑。
     kw_items = []
-    try:
-        kw_items = keyword_expand.ensure(key, date_str, args.count)
-    except Exception as e:
-        print("KW_EXPAND_FALLBACK:", e)
-    if kw_items:
-        candidates = articles.make_kw_posts(site, kw_items, date_str, args.count)
+    today_existing = [x for x in existing if x.get("date") == date_str]
+    if today_existing:
+        candidates = []
     else:
-        candidates = articles.make_daily_posts(site, raw, date_str, args.count)
+        try:
+            kw_items = keyword_expand.ensure(key, date_str, args.count)
+        except Exception as e:
+            print("KW_EXPAND_FALLBACK:", e)
+        if kw_items:
+            candidates = articles.make_kw_posts(site, kw_items, date_str, args.count)
+        else:
+            candidates = articles.make_daily_posts(site, raw, date_str, args.count)
     added = []
     for i, post in enumerate(candidates):
         k = post["key"]

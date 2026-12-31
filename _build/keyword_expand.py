@@ -110,7 +110,14 @@ def _used_strings(key, pool):
 
 
 def ensure(key, date_str, count=10):
-    """确保 date_str 当天有 count 个扩词（不足则自动补齐），返回当天的扩词条目列表。"""
+    """确保 date_str 当天有 count 个扩词（不足则自动补齐），返回当天的扩词条目列表。
+    若当天文章已经生成过（posts_extra 里已有该日期），返回 []，避免产生用不上的词。"""
+    try:
+        extra = json.load(open(os.path.join(HERE, f"posts_extra_{key}.json"), encoding="utf-8"))
+        if any(p.get("date") == date_str for p in extra):
+            return []
+    except Exception:
+        pass
     pool = load_pool(key)
     today = [x for x in pool if x.get("date") == date_str]
     need = count - len(today)
