@@ -1,8 +1,143 @@
 {
-  "updated_at": "2026-12-31T22:22:17+08:00",
+  "updated_at": "2026-12-31T22:29:49+08:00",
   "last_run": {
-    "at": "2026-12-31T22:18:50+08:00",
+    "at": "2026-12-31T22:24:24+08:00",
     "processed": [
+      {
+        "key": "develif",
+        "status": "failed",
+        "detail": "Only the website's primary domain may be submitted."
+      },
+      {
+        "key": "morefunz",
+        "status": "failed",
+        "detail": "未识别到成功提示: Error MoreFunz web directory Submit URL Search in directory Searching Arts Business Computers Games Health Home Kids and Teens News Recreation Referen"
+      },
+      {
+        "key": "qkeen",
+        "status": "failed",
+        "detail": "提交后返回报错: Qkeen.com Free Listing Platform Blog About Us Log In Close × Free Listing Write For Us Platform Blog About Us Log In Add Your Classified Ad FREE Last u"
+      },
+      {
+        "key": "suchnase",
+        "status": "failed",
+        "detail": "GET HTTP 503 / 空响应"
+      },
+      {
+        "key": "katalog6f",
+        "status": "failed",
+        "detail": "未识别到成功提示: www-katalog.6f.sk Na FreeHostingu Endora bÄÅ¾Ã­ desÃ­tky tisÃ­c webÅ¯. PÅidejte se jeÅ¡tÄ dnes! VytvoÅit web zdarma Na FreeHostingu Endora bÄÅ¾Ã­"
+      },
+      {
+        "key": "blogosphere",
+        "status": "failed",
+        "detail": "未识别到成功提示:"
+      },
+      {
+        "key": "gofindyou",
+        "status": "failed",
+        "detail": "未识别到成功提示: Website eintragen | Go-FindYou.de go- findyou .de Das Webverzeichnis für Deutschland Kategorien Alle Kategorien Die vollständige Übersicht mit allen U"
+      },
+      {
+        "key": "redlinker",
+        "status": "failed",
+        "detail": "未识别到成功提示: Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise RedLinker - Free Seo Directory ~ Submit Li"
+      },
+      {
+        "key": "greylinker",
+        "status": "failed",
+        "detail": "未识别到成功提示: upstream connect error or disconnect/reset before headers. reset reason: connection termination"
+      },
+      {
+        "key": "prolink",
+        "status": "failed",
+        "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link"
+      },
+      {
+        "key": "yellowlinker",
+        "status": "failed",
+        "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise YellowLinker - Free Link Directory ~ "
+      },
+      {
+        "key": "bh_linkate_net",
+        "status": "failed",
+        "detail": "未识别到成功提示: Digital Business Cards, NFC & WhatsApp Stores | Linkate كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل معنا AR Arabic English دخول ابدأ "
+      },
+      {
+        "key": "n_brownbook_net",
+        "status": "failed",
+        "detail": "未识别到成功提示: Just a moment..."
+      },
+      {
+        "key": "n_directoryhunt_org",
+        "status": "failed",
+        "detail": "未识别到成功提示:"
+      },
+      {
+        "key": "n_directory_project_bs_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: Launch your product on BSDirectory | BSDirectory Skip to content bs ↗ BSDirectory . home Launches Products Categories Pricing Guides Product Hunt alte"
+      },
+      {
+        "key": "n_hub_dailyzaps_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: {\"message\":\"The request signature we calculated does not match the signature you provided. Check your AWS Secret Access Key and signing method. Consul"
+      },
+      {
+        "key": "n_backlinks_toolboxesai_com",
+        "status": "failed",
+        "detail": "未识别到成功提示:"
+      },
+      {
+        "key": "n_listicle_fulinlabs_com",
+        "status": "failed",
+        "detail": "提交后返回报错: Method not allowed"
+      },
+      {
+        "key": "n_hau_xyz",
+        "status": "failed",
+        "detail": "提交后返回报错: Submit an AI model, agent skill or MCP server · Hau AI Skip to content Hau AI AI directory Home Products Directory Categories Affiliates Tools Games Lo"
+      },
+      {
+        "key": "n_hotaibuild_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: Sign in · hotaibuild hotaibuild Directory Categories Get featured PAID About Quiet Money Directory Categories Get featured PAID About Quiet Money Sign"
+      },
+      {
+        "key": "n_hx_std_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: Floor Not Found | Product Tower P Product Tower TOOL DIRECTORY Useful tools, one floor at a time Search products Search View all results → Home Join T"
+      },
+      {
+        "key": "n_waildworld_com",
+        "status": "failed",
+        "detail": "提交后返回报错: Tools Tools About About Blog Blog Free tools Free tools All categories All categories AI Tools by Categories View all categories 3D Art Audio Business "
+      },
+      {
+        "key": "n_youmightnotneed_co",
+        "status": "failed",
+        "detail": "未识别到成功提示: Submit your tool – YouMightNotNeed YouMightNotNeed Alternatives Open source Free Categories Advertise Submit Alternatives Open-source Free Categories "
+      },
+      {
+        "key": "n_clubspite_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: Tell your story | Club Spite Skip to content CLUB SPITE The Wall Built Articles ← The Spite Wall THE SPITE WALL Tell your story What happened? No acco"
+      },
+      {
+        "key": "n_tooltrove_net",
+        "status": "failed",
+        "detail": "POST 失败: No connection adapters were found for \"javascript:throw new Error('React form unexpectedly submitted.')\""
+      },
+      {
+        "key": "n_simplifyaitools_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: Page not found - Simplify AI Tools Sponsored by Byond Boundrys Consulting - Empowering Ideas, Delivering Results → New Year Sale Up to 60% off List yo"
+      },
+      {
+        "key": "n_findtoolz_com",
+        "status": "failed",
+        "detail": "未识别到成功提示: Submit Your AI Tool | Free Listing Request | FindToolz Skip to content Explore Tools AI Categories Compare AI Tools Free Tools Submit a Tool Explore T"
+      },
       {
         "key": "n2_agentscouthq_com",
         "status": "failed",
@@ -26,7 +161,7 @@
       {
         "key": "n2_aidreamhub_com",
         "status": "failed",
-        "detail": "未识别到成功提示: Submit Your AI Tool - AI Dreamhub AI Dreamhub Home Startups Submit Rank AI Project Revenue Ranking AI Tools Categories Prompts AI Agents Skills Englis"
+        "detail": "GET HTTP 503 / 空响应"
       },
       {
         "key": "n2_aiindigo_com",
@@ -40,8 +175,8 @@
       },
       {
         "key": "n2_appfinder_tech",
-        "status": "failed",
-        "detail": "GET HTTP 403 / 空响应"
+        "status": "skipped",
+        "detail": "未能映射标题字段"
       },
       {
         "key": "n2_bestaiagents_org",
@@ -99,74 +234,19 @@
         "detail": "未识别到成功提示: Submit your AI tool at Infrabase.ai Search tools, model prices and guides Search Search 564 tools, models and guides / ↑ ↓ move ↵ open esc close AI La"
       },
       {
-        "key": "n2_intelligencefor_me",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit a Tool - AI Tools Directory Intelligence For Me Categories LLMs & Chatbots Image Generation Code Assistants Audio & Music Video Generation AI A"
-      },
-      {
         "key": "n2_intelligenttools_co",
         "status": "failed",
-        "detail": "GET HTTP 429 / 空响应"
-      },
-      {
-        "key": "n2_kis_tools",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n2_launchator_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_launchbear_co",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
+        "detail": "GET 失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "key": "n2_launchedink_com",
         "status": "failed",
-        "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n2_launchef_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_launchlog_ai",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n2_launchmori_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_launchscaler_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_launchsignal_ai",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submitted — LaunchSignal LaunchSignal Browse Submit API Submit You're in the queue. We review every submission. Once approved, your listing appears on"
+        "detail": "未识别到成功提示: Page not found — LaunchedInk Skip to content The Sleeve Sleeve members The Flash Book The story Pricing List your business A WRONG TURN. A GOOD STORY."
       },
       {
         "key": "n2_launchtory_com",
         "status": "failed",
         "detail": "未识别到成功提示: Submit Your AI Tool | Launchtory We could not accept that submission. Please try again later. Close Launchtory Menu Projects Categories ▾ Writing & Pu"
-      },
-      {
-        "key": "n2_linkstartai_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n2_madewithreactjs_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
       },
       {
         "key": "n2_makesuccessonline_com",
@@ -179,44 +259,9 @@
         "detail": "未识别到成功提示:"
       },
       {
-        "key": "n2_masteraifinder_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit Your AI Tool for Free: Get Listed in 24 Hours Launch offer: Free AI website listing is active — Submit your tool now Home All Tools Hosting Dea"
-      },
-      {
-        "key": "n2_momsdirectory_net",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "n2_mozolist_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
         "key": "n2_must_tools",
         "status": "failed",
         "detail": "未识别到成功提示: Submit Your AI Tool | must.tools All ( 65 ) Search Explore Discounts Affiliates Submit Categories Artificial intelligence Directory Image Generation &"
-      },
-      {
-        "key": "n2_navtools_ai",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_neuronfeed_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_nicklaunches_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_nothumansearch_ai",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
       },
       {
         "key": "n2_one9founders_com",
@@ -229,49 +274,9 @@
         "detail": "未识别到成功提示: Submit your product | PeerBear Peer Bear For the makers shipping in public and the people who find them first. Explore Trending Categories Reviews Pri"
       },
       {
-        "key": "n2_peerpush_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n2_perfectstack_ai",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
         "key": "n2_pithmark_com",
         "status": "failed",
         "detail": "未识别到成功提示: Submit a tool or correction | Pithmark Skip to content Pith mark Tools Tech Categories Businesses Alternatives Journal Submit a tool Saved tools Submi"
-      },
-      {
-        "key": "n2_postlaunchkit_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_postyourbuildideas_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_projectpedia_net",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit Tool - Skip to content Projectpedia Home Workflows Tools Workshops WS Prompts Prompts used in live workshops Gallery Photos and highlights from"
-      },
-      {
-        "key": "n2_quotaengine_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_rankedlaunch_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_rankinpublic_xyz",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
       },
       {
         "key": "n2_reviewai_net",
@@ -279,54 +284,9 @@
         "detail": "未识别到成功提示: {\"ok\":true}"
       },
       {
-        "key": "n2_reviewramble_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_saasdeals_io",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_saaslineup_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit Your Product — SaaS Directory by Business Function SaaSLineup Categories Pricing Blog Get a DR68 link Categories Pricing Blog Get a DR68 link S"
-      },
-      {
-        "key": "n2_saasrow_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_saasrow_pwa_pit_world",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
         "key": "n2_saatlas_com",
         "status": "failed",
         "detail": "未识别到成功提示: List your SaaS on Saatlas â free with the badge Skip to content Current expedition Enter the next expedition Saatlas Catalogue Graveyard Barometer E"
-      },
-      {
-        "key": "n2_scrappystartups_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_scrolllaunch_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_shippibility_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_shipscroll_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
       },
       {
         "key": "n2_smartbiztools_io",
@@ -334,159 +294,14 @@
         "detail": "提交后返回报错: ﻿ Missing required fields Please complete all required fields and confirmations."
       },
       {
-        "key": "n2_smollaunch_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
         "key": "n2_somarkit_com",
         "status": "failed",
         "detail": "未识别到成功提示:"
       },
       {
-        "key": "n2_stackboo_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_startupalternatives_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
         "key": "n2_startupstools_com",
         "status": "failed",
         "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n2_stunlist_com",
-        "status": "failed",
-        "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n2_techtools_cz",
-        "status": "failed",
-        "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx"
-      },
-      {
-        "key": "n2_thedevtoolsdir_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — Developer Tools Directory TheDevToolsDir Categories Pricing Blog Get a DR58 link Categories Pricing Blog Get a DR58 link Submit "
-      },
-      {
-        "key": "n2_thedevtoolslist_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — Developer Tools by Workflow Stage TheDevToolsList Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product "
-      },
-      {
-        "key": "n2_thefreetoolsdirectory_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "n2_thefreshbake_com",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "n2_themicrosaasdir_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — Micro-SaaS Directory TheMicroSaaSDir Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submit Your P"
-      },
-      {
-        "key": "n2_thesaasdir_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — SaaS & AI Product Directory TheSaaSDir Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submit Your"
-      },
-      {
-        "key": "n2_thetooldirectory_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit a Tool - The Tool Directory T The Tool Directory Discover Categories Guides Community List for Free Free growth review Feature a tool Sign in S"
-      },
-      {
-        "key": "n2_tooldirs_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Tool | ToolDirs ToolDirs Search Categories Explore Submit Checking session… Checking session… Submit Your Tool to Our Directory Add your t"
-      },
-      {
-        "key": "n2_toolfinder_co",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_toolgrep_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_toolhunting_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit an AI tool | Toolhunting ✦ Your next workflow starts with the right tool. Start exploring ✳ Toolhunting Discover tools Categories Skills Journa"
-      },
-      {
-        "key": "n2_toolifynav_com",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "n2_toolsandagents_com",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "n2_toolsift_ai",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_toolvault_launchyard_app",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit Your AI Tool — ToolVault ToolVault Browse Tools + Submit a Tool Submit Your AI Tool Add your AI tool to ToolVault free. Reach thousands of prof"
-      },
-      {
-        "key": "n2_topaitools4u_site",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_totallyfreetools_com",
-        "status": "failed",
-        "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "n2_unlimitedai_tools",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
-      },
-      {
-        "key": "n2_utseven_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Submit AI Tool â Get Listed on UT7 AI Tools Index (11,638+ Tools) Home About Experience Expertise AI Solutions Projects AI Tools Roadmaps Connect Le"
-      },
-      {
-        "key": "n2_vanetools_com",
-        "status": "failed",
-        "detail": "提交后返回报错: Submit a Tool | VaneTools VaneTools .com Categories Resources ▾ AI Apps MCP Prompts Agent Skills Plugins Workflows Learning MCP Server Rankings Blog ⌕ "
-      },
-      {
-        "key": "n2_verifiedtools_info",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "n2_vibealternatives_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit a Project | Vibe Alternatives Vibe Alternatives Alternatives Categories About Toggle theme Log in Submit a project For makers and discoverers H"
-      },
-      {
-        "key": "n2_youaremyai_com",
-        "status": "submitted",
-        "detail": "自动填表提交成功: For publishers and tool owners: the rate card | You Are My AI Skip to main content You Are My AI Registry Tools 18,213 Agents 430 Jobs MCP servers Ski"
-      },
-      {
-        "key": "n2_zorahunt_com",
-        "status": "skipped",
-        "detail": "未能映射标题字段"
       }
     ]
   },
@@ -533,8 +348,8 @@
       "status": "failed",
       "http": 422,
       "detail": "Only the website's primary domain may be submitted.",
-      "attempts": 3,
-      "at": "2026-12-27T13:05:09+08:00",
+      "attempts": 4,
+      "at": "2026-12-31T22:24:26+08:00",
       "name": "DevElif"
     },
     "morefunz": {
@@ -542,8 +357,8 @@
       "http": 200,
       "url": "https://morefunz.com/submit-url",
       "detail": "未识别到成功提示: Error MoreFunz web directory Submit URL Search in directory Searching Arts Business Computers Games Health Home Kids and Teens News Recreation Reference Regional Science Shopping Society Sports Main Error Site Name is re",
-      "attempts": 3,
-      "at": "2026-12-27T13:05:13+08:00",
+      "attempts": 4,
+      "at": "2026-12-31T22:24:30+08:00",
       "name": "MoreFunz"
     },
     "linkwith": {
@@ -586,18 +401,17 @@
       "status": "failed",
       "http": 200,
       "url": "https://qkeen.com/add-free-classified-ad",
-      "detail": "提交后返回报错: Qkeen.com Free Listing Platform Blog About Us Log In Close × Free Listing Write For Us Platform Blog About Us Log In Add Your Classified Ad FREE Last updated on : December 27, 2026 04:30 AM IST By Team Member In last 6 h",
-      "attempts": 3,
-      "at": "2026-12-27T13:06:21+08:00",
+      "detail": "提交后返回报错: Qkeen.com Free Listing Platform Blog About Us Log In Close × Free Listing Write For Us Platform Blog About Us Log In Add Your Classified Ad FREE Last updated on : December 31, 2026 01:48 PM IST By Team Member In last 6 h",
+      "attempts": 4,
+      "at": "2026-12-31T22:24:36+08:00",
       "name": "Qkeen"
     },
     "suchnase": {
       "status": "failed",
-      "http": 200,
-      "url": "https://suchnase.de/cgi-bin/add.cgi",
-      "detail": "未识别到成功提示: suchnase.de - Webverzeichnis und Suchmaschine: Add a Resource Home Erweiterte Suche URL eintragen Eintrag ändern Neue Einträge TopListe Auskunft Annoncenmarkt News & Politik Software Werbung LinkPromotion FAQ Suchstatist",
-      "attempts": 3,
-      "at": "2026-12-27T13:06:24+08:00",
+      "http": 503,
+      "detail": "GET HTTP 503 / 空响应",
+      "attempts": 4,
+      "at": "2026-12-31T22:24:40+08:00",
       "name": "suchnase.de"
     },
     "seolisting": {
@@ -612,8 +426,8 @@
       "http": 200,
       "url": "http://www-katalog.6f.sk/pridat_stranku/",
       "detail": "未识别到成功提示: www-katalog.6f.sk Na FreeHostingu Endora bÄÅ¾Ã­ desÃ­tky tisÃ­c webÅ¯. PÅidejte se jeÅ¡tÄ dnes! VytvoÅit web zdarma Na FreeHostingu Endora bÄÅ¾Ã­ desÃ­tky tisÃ­c webÅ¯. PÅidejte se jeÅ¡tÄ dnes! VytvoÅit web zdarm",
-      "attempts": 3,
-      "at": "2026-12-27T13:06:28+08:00",
+      "attempts": 4,
+      "at": "2026-12-31T22:24:48+08:00",
       "name": "Katalog 6f"
     },
     "blogosphere": {
@@ -621,8 +435,8 @@
       "http": 405,
       "url": "https://text.blogosphere.app/submit",
       "detail": "未识别到成功提示: ",
-      "attempts": 3,
-      "at": "2026-12-27T13:06:32+08:00",
+      "attempts": 4,
+      "at": "2026-12-31T22:24:52+08:00",
       "name": "Blogosphere"
     },
     "mwmbl": {
@@ -637,8 +451,8 @@
       "http": 422,
       "url": "https://www.go-findyou.de/eintrag-einreichen",
       "detail": "未识别到成功提示: Website eintragen | Go-FindYou.de go- findyou .de Das Webverzeichnis für Deutschland Kategorien Alle Kategorien Die vollständige Übersicht mit allen Unterkategorien → Hauptkategorien Auskunft Auskünfte, Verzeichnisse und",
-      "attempts": 3,
-      "at": "2026-12-27T13:07:01+08:00",
+      "attempts": 4,
+      "at": "2026-12-31T22:25:28+08:00",
       "name": "Go-FindYou.de"
     },
     "freeseolink": {
@@ -660,8 +474,8 @@
       "http": 200,
       "url": "http://www.redlinker.com/submit.php",
       "detail": "未识别到成功提示: Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise RedLinker - Free Seo Directory ~ Submit Link Search Sponsored links Listing Pricing Featured links - Recommended",
-      "attempts": 2,
-      "at": "2026-12-27T13:08:13+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:25:38+08:00",
       "name": "Red Linker"
     },
     "alivelinks": {
@@ -722,11 +536,11 @@
     },
     "greylinker": {
       "status": "failed",
-      "http": 200,
+      "http": 503,
       "url": "http://www.greylinker.com/submit.php",
-      "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise Free Seo Link Directory ~ Submit Link Search Sponsored links Listing Pricing Featured links - Recommended -",
-      "attempts": 2,
-      "at": "2026-12-27T13:10:09+08:00",
+      "detail": "未识别到成功提示: upstream connect error or disconnect/reset before headers. reset reason: connection termination",
+      "attempts": 3,
+      "at": "2026-12-31T22:25:43+08:00",
       "name": "Grey Linker"
     },
     "caida": {
@@ -778,8 +592,8 @@
       "http": 200,
       "url": "https://www.prolinkdirectory.com/submit.php",
       "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link Also submit to linkdirectory.com: Listing Type LIFETIME featured link",
-      "attempts": 2,
-      "at": "2026-12-27T13:12:02+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:25:47+08:00",
       "name": "Pro Link Directory"
     },
     "trafficdirectory": {
@@ -801,8 +615,8 @@
       "http": 200,
       "url": "http://www.yellowlinker.com/submit.php",
       "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise YellowLinker - Free Link Directory ~ Submit Link Search Links Listing Pricing Featured links - Recommended ",
-      "attempts": 2,
-      "at": "2026-12-27T13:12:09+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:25:57+08:00",
       "name": "Yellow Linker"
     },
     "redditdirectory": {
@@ -1106,8 +920,8 @@
       "http": 200,
       "url": "https://linkate.net/",
       "detail": "未识别到成功提示: Digital Business Cards, NFC & WhatsApp Stores | Linkate كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل معنا AR Arabic English دخول ابدأ مجاناً كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل مع",
-      "attempts": 2,
-      "at": "2026-12-28T16:50:13+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:04+08:00",
       "name": "linkate.net"
     },
     "bh_gimpsy_com": {
@@ -1220,8 +1034,8 @@
       "http": 403,
       "url": "https://www.brownbook.net/add-business",
       "detail": "未识别到成功提示: Just a moment...",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:24+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:07+08:00",
       "name": "brownbook.net"
     },
     "n_freeprwebdirectory_com": {
@@ -1278,8 +1092,8 @@
       "http": 405,
       "url": "https://directoryhunt.org/submit/",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:26+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:09+08:00",
       "name": "directoryhunt.org"
     },
     "n_directory_project_bs_com": {
@@ -1287,8 +1101,8 @@
       "http": 200,
       "url": "https://directory.project-bs.com/submit",
       "detail": "未识别到成功提示: Launch your product on BSDirectory | BSDirectory Skip to content bs ↗ BSDirectory . home Launches Products Categories Pricing Guides Product Hunt alternatives Sign in Submit your product ↗ BSDirectory Choose your launch ",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:29+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:13+08:00",
       "name": "directory.project-bs.com"
     },
     "n_opendirs_com": {
@@ -1361,8 +1175,8 @@
       "http": 403,
       "url": "https://hub.dailyzaps.com/api/submissions",
       "detail": "未识别到成功提示: {\"message\":\"The request signature we calculated does not match the signature you provided. Check your AWS Secret Access Key and signing method. Consult the service documentation for details.\"}",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:31+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:18+08:00",
       "name": "hub.dailyzaps.com"
     },
     "n_toolindex_net": {
@@ -1377,8 +1191,8 @@
       "http": 405,
       "url": "https://backlinks.toolboxesai.com/submit",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:33+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:21+08:00",
       "name": "backlinks.toolboxesai.com"
     },
     "n_listicle_fulinlabs_com": {
@@ -1386,8 +1200,8 @@
       "http": 405,
       "url": "https://listicle.fulinlabs.com/submit",
       "detail": "提交后返回报错: Method not allowed",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:35+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:25+08:00",
       "name": "listicle.fulinlabs.com"
     },
     "n_weverlabs_com": {
@@ -1403,9 +1217,9 @@
       "status": "failed",
       "http": 200,
       "url": "https://hau.xyz/directory/submit",
-      "detail": "未识别到成功提示: Submit an AI model, agent skill or MCP server · Hau AI Skip to content Hau AI AI directory Home Products Directory Categories Affiliates Tools Games Log in Home / Directory / Submit Free directory listing Add an AI model",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:39+08:00",
+      "detail": "提交后返回报错: Submit an AI model, agent skill or MCP server · Hau AI Skip to content Hau AI AI directory Home Products Directory Categories Affiliates Tools Games Log in Home / Directory / Submit Free directory listing Add an AI model",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:32+08:00",
       "name": "hau.xyz"
     },
     "n_hotaibuild_com": {
@@ -1413,8 +1227,8 @@
       "http": 200,
       "url": "https://hotaibuild.com/login?next=/submit",
       "detail": "未识别到成功提示: Sign in · hotaibuild hotaibuild Directory Categories Get featured PAID About Quiet Money Directory Categories Get featured PAID About Quiet Money Sign in Sign in Submit your app hotaibuild The list your product wants to ",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:41+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:35+08:00",
       "name": "hotaibuild.com"
     },
     "n_hx_std_com": {
@@ -1422,8 +1236,8 @@
       "http": 404,
       "url": "https://hx-std.com/submit",
       "detail": "未识别到成功提示: Floor Not Found | Product Tower P Product Tower TOOL DIRECTORY Useful tools, one floor at a time Search products Search View all results → Home Join Tower 404 YOU'VE REACHED AN UNLISTED FLOOR 404 · FLOOR NOT FOUND This f",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:43+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:39+08:00",
       "name": "hx-std.com"
     },
     "n_whopushedthis_com": {
@@ -1461,8 +1275,8 @@
       "http": 200,
       "url": "https://waildworld.com/",
       "detail": "提交后返回报错: Tools Tools About About Blog Blog Free tools Free tools All categories All categories AI Tools by Categories View all categories 3D Art Audio Business Chatbots Code Crypto Design Education Finance Food Fun Gaming Kids He",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:47+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:45+08:00",
       "name": "waildworld.com"
     },
     "n_woodander_com": {
@@ -1477,8 +1291,8 @@
       "http": 200,
       "url": "https://youmightnotneed.co/submit",
       "detail": "未识别到成功提示: Submit your tool – YouMightNotNeed YouMightNotNeed Alternatives Open source Free Categories Advertise Submit Alternatives Open-source Free Categories Advertise About Ad Advertise with us · Reach an audience of profession",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:49+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:51+08:00",
       "name": "youmightnotneed.co"
     },
     "n_tools_launchllama_co": {
@@ -1537,8 +1351,8 @@
       "http": 200,
       "url": "https://clubspite.com/submit",
       "detail": "未识别到成功提示: Tell your story | Club Spite Skip to content CLUB SPITE The Wall Built Articles ← The Spite Wall THE SPITE WALL Tell your story What happened? No account needed. Your story stays private until a person reviews it. Start ",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:51+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:55+08:00",
       "name": "clubspite.com"
     },
     "n_soraveo_org": {
@@ -1553,8 +1367,8 @@
     "n_tooltrove_net": {
       "status": "failed",
       "detail": "POST 失败: No connection adapters were found for \"javascript:throw new Error('React form unexpectedly submitted.')\"",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:53+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:26:59+08:00",
       "name": "tooltrove.net"
     },
     "n_toolmaticai_com": {
@@ -1580,8 +1394,8 @@
       "http": 404,
       "url": "https://simplifyaitools.com/submit-tool/#st-plans",
       "detail": "未识别到成功提示: Page not found - Simplify AI Tools Sponsored by Byond Boundrys Consulting - Empowering Ideas, Delivering Results → New Year Sale Up to 60% off List your AI tool: Basic 15% off Standard 25% off Premium 60% off Ends 20 Jan",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:56+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:06+08:00",
       "name": "simplifyaitools.com"
     },
     "n_findtoolz_com": {
@@ -1589,8 +1403,8 @@
       "http": 200,
       "url": "https://findtoolz.com/submit-tool/",
       "detail": "未识别到成功提示: Submit Your AI Tool | Free Listing Request | FindToolz Skip to content Explore Tools AI Categories Compare AI Tools Free Tools Submit a Tool Explore Tools AI Categories Compare AI Tools Free Tools Submit a Tool Submit Yo",
-      "attempts": 2,
-      "at": "2026-12-31T21:55:58+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:10+08:00",
       "name": "findtoolz.com"
     },
     "n2_startupbase_io": {
@@ -1624,8 +1438,8 @@
     "n2_agentscouthq_com": {
       "status": "failed",
       "detail": "POST 失败: No connection adapters were found for 'javascript:void(0)'",
-      "attempts": 2,
-      "at": "2026-12-31T22:18:50+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:17+08:00",
       "name": "agentscouthq.com"
     },
     "n2_agentskb_com": {
@@ -1649,8 +1463,8 @@
       "http": 200,
       "url": "https://agentwork.tools/submit",
       "detail": "未识别到成功提示: Submit Your AI Tool | AgentWork.Tools AgentWork.Tools Search Explore Backlinks Prompts Blog Submit Sign In Sign In Get Your Tool Discovered Whether you've built an AI image generator, video creation tool, chatbot, or any",
-      "attempts": 2,
-      "at": "2026-12-31T22:18:52+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:23+08:00",
       "name": "agentwork.tools"
     },
     "n2_agman_app": {
@@ -1672,8 +1486,8 @@
       "http": 405,
       "url": "https://www.aiagentsinfo.com/submit",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T22:18:54+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:26+08:00",
       "name": "aiagentsinfo.com"
     },
     "n2_aiagentslive_com": {
@@ -1690,8 +1504,8 @@
       "http": 200,
       "url": "https://aibirdview.com/submit",
       "detail": "提交后返回报错: Submit a tool | AI BirdView AI BirdView Browse Categories Blog About Search tools ⌘K Sign in Submit a tool Submit your tool Put your AI in front of the people who'll use it. Free review usually within 30 days , or launch",
-      "attempts": 2,
-      "at": "2026-12-31T22:18:56+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:30+08:00",
       "name": "aibirdview.com"
     },
     "n2_aibookmarks_net": {
@@ -1719,11 +1533,10 @@
     },
     "n2_aidreamhub_com": {
       "status": "failed",
-      "http": 200,
-      "url": "https://aidreamhub.com/submit",
-      "detail": "未识别到成功提示: Submit Your AI Tool - AI Dreamhub AI Dreamhub Home Startups Submit Rank AI Project Revenue Ranking AI Tools Categories Prompts AI Agents Skills English Submit Your AI Tool Share your AI creation with our growing communit",
-      "attempts": 2,
-      "at": "2026-12-31T22:18:58+08:00",
+      "http": 503,
+      "detail": "GET HTTP 503 / 空响应",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:36+08:00",
       "name": "aidreamhub.com"
     },
     "n2_aifinderhub_site": {
@@ -1740,8 +1553,8 @@
       "http": 200,
       "url": "https://aiindigo.com/submit",
       "detail": "未识别到成功提示: Submit an AI Tool | AI Indigo Skip to content Ecosystem: AI Indigo Terrace FutureTools BTCFi AI Agent Deploy Pause motion We use cookies for analytics and ads, to see which pages help and to keep AI Indigo free. Privacy ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:00+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:39+08:00",
       "name": "aiindigo.com"
     },
     "n2_aimyflow_com": {
@@ -1860,8 +1673,8 @@
       "http": 405,
       "url": "https://aixlist.com/submit",
       "detail": "提交后返回报错: Method not allowed",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:01+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:45+08:00",
       "name": "aixlist.com"
     },
     "n2_allaitools_app": {
@@ -1895,11 +1708,10 @@
       "name": "altimateguide.com"
     },
     "n2_appfinder_tech": {
-      "status": "failed",
-      "http": 403,
-      "detail": "GET HTTP 403 / 空响应",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:03+08:00",
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:49+08:00",
       "name": "appfinder.tech"
     },
     "n2_appgeolist_com": {
@@ -1963,8 +1775,8 @@
       "http": 405,
       "url": "https://bestaiagents.org/submit/",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:05+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:53+08:00",
       "name": "bestaiagents.org"
     },
     "n2_bufferapps_com": {
@@ -1995,8 +1807,8 @@
       "http": 405,
       "url": "https://bytaskai.com/submit/",
       "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx/1.24.0 (Ubuntu)",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:07+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:27:57+08:00",
       "name": "bytaskai.com"
     },
     "n2_canopystack_dev": {
@@ -2020,8 +1832,8 @@
       "http": 405,
       "url": "https://costbench.com/vendors/submit/",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:08+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:02+08:00",
       "name": "costbench.com"
     },
     "n2_ctrlalt_cc": {
@@ -2098,8 +1910,8 @@
       "http": 200,
       "url": "https://dynamite-ai.com/submit",
       "detail": "未识别到成功提示: Submit your AI tool | Dynamite AI Dynamite AI Home Featured Categories Tools Blog Badge DR 32 Domain Rating (DR) Domain Rating measures the strength of a website's backlink profile on a scale from 0 to 100 — a higher sco",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:10+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:05+08:00",
       "name": "dynamite-ai.com"
     },
     "n2_epictools_dev": {
@@ -2116,8 +1928,8 @@
       "http": 405,
       "url": "https://every-ai.com/submit",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:12+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:12+08:00",
       "name": "every-ai.com"
     },
     "n2_fairtoolboard_com": {
@@ -2125,8 +1937,8 @@
       "http": 405,
       "url": "https://fairtoolboard.com/",
       "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx/1.24.0 (Ubuntu)",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:14+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:20+08:00",
       "name": "fairtoolboard.com"
     },
     "n2_findaidir_com": {
@@ -2134,8 +1946,8 @@
       "http": 405,
       "url": "https://findaidir.com/submit-tool",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:16+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:24+08:00",
       "name": "findaidir.com"
     },
     "n2_findaifor_me": {
@@ -2164,8 +1976,8 @@
       "http": 405,
       "url": "https://freeinstead.app/submit/",
       "detail": "未识别到成功提示: ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:17+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:27+08:00",
       "name": "freeinstead.app"
     },
     "n2_ftify_com": {
@@ -2210,8 +2022,8 @@
       "http": 200,
       "url": "https://index.dodopayments.com/submit",
       "detail": "提交后返回报错: Add a free listing – Index / Index Browse Alternatives Deals Dodo Payments Search… Command ⌘ K Sign in Submit Browse Latest tools Open Source Categories Industries Technologies Payment Stacks Monetization Tags Alternativ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:21+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:32+08:00",
       "name": "index.dodopayments.com"
     },
     "n2_indiefounder_me": {
@@ -2233,8 +2045,8 @@
       "http": 200,
       "url": "https://indielineup.com/submit/",
       "detail": "未识别到成功提示: Submit Your Product — Indie Product Directory IndieLineup Categories Pricing Blog Get a DR66 link Categories Pricing Blog Get a DR66 link Submit Your Product Get listed with a dofollow backlink. No account needed. Leave ",
-      "attempts": 2,
-      "at": "2026-12-31T22:19:23+08:00",
+      "attempts": 3,
+      "at": "2026-12-31T22:28:35+08:00",
       "name": "indielineup.com"
     },
     "n2_indieship_app": {
@@ -2256,8 +2068,8 @@
       "http": 200,
       "url": "https://infrabase.ai/submit",
       "detail": "未识别到成功提示: Submit your AI tool at Infrabase.ai Search tools, model prices and guides Search Search 564 tools, models and guides / ↑ ↓ move ↵ open esc close AI Landscape European AI Compare Models Blog Search Submit Home AI Landscap",
-      "attempts": 1,
-      "at": "2026-12-31T22:19:25+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:28:39+08:00",
       "name": "infrabase.ai"
     },
     "n2_intelligencefor_me": {
@@ -2271,10 +2083,9 @@
     },
     "n2_intelligenttools_co": {
       "status": "failed",
-      "http": 429,
-      "detail": "GET HTTP 429 / 空响应",
-      "attempts": 1,
-      "at": "2026-12-31T22:19:28+08:00",
+      "detail": "GET 失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "attempts": 2,
+      "at": "2026-12-31T22:28:47+08:00",
       "name": "intelligenttools.co"
     },
     "n2_kis_tools": {
@@ -2302,9 +2113,9 @@
       "status": "failed",
       "http": 404,
       "url": "https://launchedink.com/submit/?plan=free",
-      "detail": "未识别到成功提示: ",
-      "attempts": 1,
-      "at": "2026-12-31T22:19:36+08:00",
+      "detail": "未识别到成功提示: Page not found — LaunchedInk Skip to content The Sleeve Sleeve members The Flash Book The story Pricing List your business A WRONG TURN. A GOOD STORY. This page isn’t in the book. Back to the beginning The Sleeve Sleeve ",
+      "attempts": 2,
+      "at": "2026-12-31T22:28:50+08:00",
       "name": "launchedink.com"
     },
     "n2_launchef_com": {
@@ -2349,8 +2160,8 @@
       "http": 200,
       "url": "https://launchtory.com/projects/new",
       "detail": "未识别到成功提示: Submit Your AI Tool | Launchtory We could not accept that submission. Please try again later. Close Launchtory Menu Projects Categories ▾ Writing & Publishing Marketing & Sales Video & Audio Developer Tools Design & Imag",
-      "attempts": 1,
-      "at": "2026-12-31T22:19:49+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:28:54+08:00",
       "name": "launchtory.com"
     },
     "n2_linkstartai_com": {
@@ -2372,8 +2183,8 @@
       "http": 200,
       "url": "https://makesuccessonline.com/submit-your-agency/?submitted=1#submit-form",
       "detail": "提交后返回报错: Submit Your Agency Skip to content MakeSuccessOnline Menu Agencies Agency directory Browse and filter every agency we track Best Agencies Ranked by service, industry and city Submit your agency Get a free directory profi",
-      "attempts": 1,
-      "at": "2026-12-31T22:19:56+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:00+08:00",
       "name": "makesuccessonline.com"
     },
     "n2_marsx_dev": {
@@ -2381,8 +2192,8 @@
       "http": 405,
       "url": "https://marsx.dev/submit/",
       "detail": "未识别到成功提示: ",
-      "attempts": 1,
-      "at": "2026-12-31T22:19:58+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:02+08:00",
       "name": "marsx.dev"
     },
     "n2_masteraifinder_com": {
@@ -2413,8 +2224,8 @@
       "http": 200,
       "url": "https://must.tools/submit",
       "detail": "未识别到成功提示: Submit Your AI Tool | must.tools All ( 65 ) Search Explore Discounts Affiliates Submit Categories Artificial intelligence Directory Image Generation & Editing Video Chatbots Writing Audio Boilerplates Design Content Crea",
-      "attempts": 1,
-      "at": "2026-12-31T22:20:07+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:06+08:00",
       "name": "must.tools"
     },
     "n2_navtools_ai": {
@@ -2450,8 +2261,8 @@
       "http": 200,
       "url": "https://www.one9founders.com/submit",
       "detail": "未识别到成功提示: Submit an AI Tool - Add to Directory | One9Founders Explore Discover Solutions AI Services Our Products Submit a tool Search the catalog ⌘K $ / ₹ Sign up free Login Submit an AI Tool Help fellow founders discover amazing",
-      "attempts": 1,
-      "at": "2026-12-31T22:20:18+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:12+08:00",
       "name": "one9founders.com"
     },
     "n2_peerbear_io": {
@@ -2459,8 +2270,8 @@
       "http": 200,
       "url": "https://peerbear.io/submit",
       "detail": "未识别到成功提示: Submit your product | PeerBear Peer Bear For the makers shipping in public and the people who find them first. Explore Trending Categories Reviews Pricing Advertise Company About FAQ Contact Say hello hello@peerbear.io T",
-      "attempts": 1,
-      "at": "2026-12-31T22:20:20+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:17+08:00",
       "name": "peerbear.io"
     },
     "n2_peerpush_com": {
@@ -2482,8 +2293,8 @@
       "http": 200,
       "url": "https://pithmark.com/submit?error=rejected",
       "detail": "未识别到成功提示: Submit a tool or correction | Pithmark Skip to content Pith mark Tools Tech Categories Businesses Alternatives Journal Submit a tool Saved tools Submit a tool Suggest a product or a correction. Every submission enters mo",
-      "attempts": 1,
-      "at": "2026-12-31T22:20:25+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:20+08:00",
       "name": "pithmark.com"
     },
     "n2_postlaunchkit_com": {
@@ -2535,8 +2346,8 @@
       "http": 200,
       "url": "https://reviewai.net/api/submit.php",
       "detail": "未识别到成功提示: {\"ok\":true}",
-      "attempts": 1,
-      "at": "2026-12-31T22:20:41+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:26+08:00",
       "name": "reviewai.net"
     },
     "n2_reviewramble_com": {
@@ -2581,8 +2392,8 @@
       "http": 200,
       "url": "https://saatlas.com/en/submit/?sent=1",
       "detail": "未识别到成功提示: List your SaaS on Saatlas â free with the badge Skip to content Current expedition Enter the next expedition Saatlas Catalogue Graveyard Barometer Expeditions Journal List a SaaS EN English FranÃ§ais Deutsch EspaÃ±ol I",
-      "attempts": 1,
-      "at": "2026-12-31T22:20:55+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:31+08:00",
       "name": "saatlas.com"
     },
     "n2_scrappystartups_com": {
@@ -2618,8 +2429,8 @@
       "http": 400,
       "url": "https://smartbiztools.io/wp-admin/admin-post.php",
       "detail": "提交后返回报错: ﻿ Missing required fields Please complete all required fields and confirmations.",
-      "attempts": 1,
-      "at": "2026-12-31T22:21:06+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:38+08:00",
       "name": "smartbiztools.io"
     },
     "n2_smollaunch_com": {
@@ -2634,8 +2445,8 @@
       "http": 204,
       "url": "https://somarkit.com/submit",
       "detail": "未识别到成功提示: ",
-      "attempts": 1,
-      "at": "2026-12-31T22:21:10+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:43+08:00",
       "name": "somarkit.com"
     },
     "n2_stackboo_com": {
@@ -2657,8 +2468,8 @@
       "http": 405,
       "url": "https://startupstools.com/submit/",
       "detail": "未识别到成功提示: ",
-      "attempts": 1,
-      "at": "2026-12-31T22:21:17+08:00",
+      "attempts": 2,
+      "at": "2026-12-31T22:29:49+08:00",
       "name": "startupstools.com"
     },
     "n2_stunlist_com": {
