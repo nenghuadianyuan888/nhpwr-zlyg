@@ -1,201 +1,195 @@
-[backlinks] try n_brownbook_net brownbook.net
-[backlinks] n_brownbook_net {"status": "failed", "http": 403, "url": "https://www.brownbook.net/add-business", "detail": "未识别到成功提示: Just a moment...", "attempts": 2, "at": "2026-12-31T21:55:24+08:00", "name": "brownbook.net"}
-[backlinks] try n_directoryhunt_org directoryhunt.org
-[backlinks] n_directoryhunt_org {"status": "failed", "http": 405, "url": "https://directoryhunt.org/submit/", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T21:55:26+08:00", "name": "directoryhunt.org"}
-[backlinks] try n_directory_project_bs_com directory.project-bs.com
-[backlinks] n_directory_project_bs_com {"status": "failed", "http": 200, "url": "https://directory.project-bs.com/submit", "detail": "未识别到成功提示: Launch your product on BSDirectory | BSDirectory Skip to content bs ↗ BSDirectory . home Launches Products Categories Pricing Guides Product Hunt alternatives Sign in Submit your product ↗ BSDirectory Choose your launch ", "attempts": 2, "at": "2026-12-31T21:55:29+08:00", "name": "directory.project-bs.com"}
-[backlinks] try n_hub_dailyzaps_com hub.dailyzaps.com
-[backlinks] n_hub_dailyzaps_com {"status": "failed", "http": 403, "url": "https://hub.dailyzaps.com/api/submissions", "detail": "未识别到成功提示: {\"message\":\"The request signature we calculated does not match the signature you provided. Check your AWS Secret Access Key and signing method. Consult the service documentation for details.\"}", "attempts": 2, "at": "2026-12-31T21:55:31+08:00", "name": "hub.dailyzaps.com"}
-[backlinks] try n_backlinks_toolboxesai_com backlinks.toolboxesai.com
-[backlinks] n_backlinks_toolboxesai_com {"status": "failed", "http": 405, "url": "https://backlinks.toolboxesai.com/submit", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T21:55:33+08:00", "name": "backlinks.toolboxesai.com"}
-[backlinks] try n_listicle_fulinlabs_com listicle.fulinlabs.com
-[backlinks] n_listicle_fulinlabs_com {"status": "failed", "http": 405, "url": "https://listicle.fulinlabs.com/submit", "detail": "提交后返回报错: Method not allowed", "attempts": 2, "at": "2026-12-31T21:55:35+08:00", "name": "listicle.fulinlabs.com"}
-[backlinks] try n_hau_xyz hau.xyz
-[backlinks] n_hau_xyz {"status": "failed", "http": 200, "url": "https://hau.xyz/directory/submit", "detail": "未识别到成功提示: Submit an AI model, agent skill or MCP server · Hau AI Skip to content Hau AI AI directory Home Products Directory Categories Affiliates Tools Games Log in Home / Directory / Submit Free directory listing Add an AI model", "attempts": 2, "at": "2026-12-31T21:55:39+08:00", "name": "hau.xyz"}
-[backlinks] try n_hotaibuild_com hotaibuild.com
-[backlinks] n_hotaibuild_com {"status": "failed", "http": 200, "url": "https://hotaibuild.com/login?next=/submit", "detail": "未识别到成功提示: Sign in · hotaibuild hotaibuild Directory Categories Get featured PAID About Quiet Money Directory Categories Get featured PAID About Quiet Money Sign in Sign in Submit your app hotaibuild The list your product wants to ", "attempts": 2, "at": "2026-12-31T21:55:41+08:00", "name": "hotaibuild.com"}
-[backlinks] try n_hx_std_com hx-std.com
-[backlinks] n_hx_std_com {"status": "failed", "http": 404, "url": "https://hx-std.com/submit", "detail": "未识别到成功提示: Floor Not Found | Product Tower P Product Tower TOOL DIRECTORY Useful tools, one floor at a time Search products Search View all results → Home Join Tower 404 YOU'VE REACHED AN UNLISTED FLOOR 404 · FLOOR NOT FOUND This f", "attempts": 2, "at": "2026-12-31T21:55:43+08:00", "name": "hx-std.com"}
-[backlinks] try n_waildworld_com waildworld.com
-[backlinks] n_waildworld_com {"status": "failed", "http": 200, "url": "https://waildworld.com/", "detail": "提交后返回报错: Tools Tools About About Blog Blog Free tools Free tools All categories All categories AI Tools by Categories View all categories 3D Art Audio Business Chatbots Code Crypto Design Education Finance Food Fun Gaming Kids He", "attempts": 2, "at": "2026-12-31T21:55:47+08:00", "name": "waildworld.com"}
-[backlinks] try n_youmightnotneed_co youmightnotneed.co
-[backlinks] n_youmightnotneed_co {"status": "failed", "http": 200, "url": "https://youmightnotneed.co/submit", "detail": "未识别到成功提示: Submit your tool – YouMightNotNeed YouMightNotNeed Alternatives Open source Free Categories Advertise Submit Alternatives Open-source Free Categories Advertise About Ad Advertise with us · Reach an audience of profession", "attempts": 2, "at": "2026-12-31T21:55:49+08:00", "name": "youmightnotneed.co"}
-[backlinks] try n_clubspite_com clubspite.com
-[backlinks] n_clubspite_com {"status": "failed", "http": 200, "url": "https://clubspite.com/submit", "detail": "未识别到成功提示: Tell your story | Club Spite Skip to content CLUB SPITE The Wall Built Articles ← The Spite Wall THE SPITE WALL Tell your story What happened? No account needed. Your story stays private until a person reviews it. Start ", "attempts": 2, "at": "2026-12-31T21:55:51+08:00", "name": "clubspite.com"}
-[backlinks] try n_tooltrove_net tooltrove.net
-[backlinks] n_tooltrove_net {"status": "failed", "detail": "POST 失败: No connection adapters were found for \"javascript:throw new Error('React form unexpectedly submitted.')\"", "attempts": 2, "at": "2026-12-31T21:55:53+08:00", "name": "tooltrove.net"}
-[backlinks] try n_simplifyaitools_com simplifyaitools.com
-[backlinks] n_simplifyaitools_com {"status": "failed", "http": 404, "url": "https://simplifyaitools.com/submit-tool/#st-plans", "detail": "未识别到成功提示: Page not found - Simplify AI Tools Sponsored by Byond Boundrys Consulting - Empowering Ideas, Delivering Results → New Year Sale Up to 60% off List your AI tool: Basic 15% off Standard 25% off Premium 60% off Ends 20 Jan", "attempts": 2, "at": "2026-12-31T21:55:56+08:00", "name": "simplifyaitools.com"}
-[backlinks] try n_findtoolz_com findtoolz.com
-[backlinks] n_findtoolz_com {"status": "failed", "http": 200, "url": "https://findtoolz.com/submit-tool/", "detail": "未识别到成功提示: Submit Your AI Tool | Free Listing Request | FindToolz Skip to content Explore Tools AI Categories Compare AI Tools Free Tools Submit a Tool Explore Tools AI Categories Compare AI Tools Free Tools Submit a Tool Submit Yo", "attempts": 2, "at": "2026-12-31T21:55:58+08:00", "name": "findtoolz.com"}
-[backlinks] try n2_startupbase_io startupbase.io
-[backlinks] n2_startupbase_io {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:56:00+08:00", "name": "startupbase.io"}
-[backlinks] try n2_101aitools_com 101aitools.com
-[backlinks] n2_101aitools_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:03+08:00", "name": "101aitools.com"}
-[backlinks] try n2_affirmostools_com affirmostools.com
-[backlinks] n2_affirmostools_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:05+08:00", "name": "affirmostools.com"}
-[backlinks] try n2_agents_net agents.net
-[backlinks] n2_agents_net {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:06+08:00", "name": "agents.net"}
 [backlinks] try n2_agentscouthq_com agentscouthq.com
-[backlinks] n2_agentscouthq_com {"status": "failed", "detail": "POST 失败: No connection adapters were found for 'javascript:void(0)'", "attempts": 1, "at": "2026-12-31T21:56:08+08:00", "name": "agentscouthq.com"}
-[backlinks] try n2_agentskb_com agentskb.com
-[backlinks] n2_agentskb_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:10+08:00", "name": "agentskb.com"}
-[backlinks] try n2_agentstackd_com agentstackd.com
-[backlinks] n2_agentstackd_com {"status": "submitted", "http": 200, "url": "https://agentstackd.com/submit/thanks/", "detail": "自动填表提交成功: Thanks for your submission | AgentStackd AgentStackd Categories Filter Top 3 Best for Stacks Guides About Follow Submit a tool Categories Filter Top 3 Best for Stacks Guides About Thanks, we got it. We review every submi", "attempts": 1, "at": "2026-12-31T21:56:14+08:00", "name": "agentstackd.com"}
+[backlinks] n2_agentscouthq_com {"status": "failed", "detail": "POST 失败: No connection adapters were found for 'javascript:void(0)'", "attempts": 2, "at": "2026-12-31T22:18:50+08:00", "name": "agentscouthq.com"}
 [backlinks] try n2_agentwork_tools agentwork.tools
-[backlinks] n2_agentwork_tools {"status": "failed", "http": 200, "url": "https://agentwork.tools/submit", "detail": "未识别到成功提示: Submit Your AI Tool | AgentWork.Tools AgentWork.Tools Search Explore Backlinks Prompts Blog Submit Sign In Sign In Get Your Tool Discovered Whether you've built an AI image generator, video creation tool, chatbot, or any", "attempts": 1, "at": "2026-12-31T21:56:16+08:00", "name": "agentwork.tools"}
-[backlinks] try n2_agman_app agman.app
-[backlinks] n2_agman_app {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:20+08:00", "name": "agman.app"}
-[backlinks] try n2_ai_powered_com ai-powered.com
-[backlinks] n2_ai_powered_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:56:21+08:00", "name": "ai-powered.com"}
+[backlinks] n2_agentwork_tools {"status": "failed", "http": 200, "url": "https://agentwork.tools/submit", "detail": "未识别到成功提示: Submit Your AI Tool | AgentWork.Tools AgentWork.Tools Search Explore Backlinks Prompts Blog Submit Sign In Sign In Get Your Tool Discovered Whether you've built an AI image generator, video creation tool, chatbot, or any", "attempts": 2, "at": "2026-12-31T22:18:52+08:00", "name": "agentwork.tools"}
 [backlinks] try n2_aiagentsinfo_com aiagentsinfo.com
-[backlinks] n2_aiagentsinfo_com {"status": "failed", "http": 405, "url": "https://www.aiagentsinfo.com/submit", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:56:23+08:00", "name": "aiagentsinfo.com"}
-[backlinks] try n2_aiagentslive_com aiagentslive.com
-[backlinks] n2_aiagentslive_com {"status": "submitted", "http": 200, "url": "https://aiagentslive.com/agents/submit/1?locale=en-US", "detail": "自动填表提交成功: Submit your AI Agent: Step 1 | AI Agents Live Speed up your business with AI workflows, talk to us today AI Agents Live Open main menu AI Agents Feed Blog News Sign In Submit an AI Agent Enter the 6-digit code we sent to", "attempts": 1, "at": "2026-12-31T21:56:26+08:00", "name": "aiagentslive.com"}
+[backlinks] n2_aiagentsinfo_com {"status": "failed", "http": 405, "url": "https://www.aiagentsinfo.com/submit", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T22:18:54+08:00", "name": "aiagentsinfo.com"}
 [backlinks] try n2_aibirdview_com aibirdview.com
-[backlinks] n2_aibirdview_com {"status": "failed", "http": 200, "url": "https://aibirdview.com/submit", "detail": "提交后返回报错: Submit a tool | AI BirdView AI BirdView Browse Categories Blog About Search tools ⌘K Sign in Submit a tool Submit your tool Put your AI in front of the people who'll use it. Free review usually within 30 days , or launch", "attempts": 1, "at": "2026-12-31T21:56:28+08:00", "name": "aibirdview.com"}
-[backlinks] try n2_aibookmarks_net aibookmarks.net
-[backlinks] n2_aibookmarks_net {"status": "submitted", "http": 200, "url": "https://aibookmarks.net/contact?sent=1", "detail": "自动填表提交成功: Contact AI Bookmarks Skip to content AI Bookmarks Popular All popular tools Build an app Make money with AI Automate work Categories ★ Popular Tools 15 tools ❖ Free Tools 16 tools ✍ Writing & Copywriting 23 tools ◈ Image", "attempts": 1, "at": "2026-12-31T21:56:32+08:00", "name": "aibookmarks.net"}
-[backlinks] try n2_aiboom_tools aiboom.tools
-[backlinks] n2_aiboom_tools {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:34+08:00", "name": "aiboom.tools"}
-[backlinks] try n2_aibrew_io aibrew.io
-[backlinks] n2_aibrew_io {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:56:36+08:00", "name": "aibrew.io"}
+[backlinks] n2_aibirdview_com {"status": "failed", "http": 200, "url": "https://aibirdview.com/submit", "detail": "提交后返回报错: Submit a tool | AI BirdView AI BirdView Browse Categories Blog About Search tools ⌘K Sign in Submit a tool Submit your tool Put your AI in front of the people who'll use it. Free review usually within 30 days , or launch", "attempts": 2, "at": "2026-12-31T22:18:56+08:00", "name": "aibirdview.com"}
 [backlinks] try n2_aidreamhub_com aidreamhub.com
-[backlinks] n2_aidreamhub_com {"status": "failed", "http": 200, "url": "https://aidreamhub.com/submit", "detail": "未识别到成功提示: Submit Your AI Tool - AI Dreamhub AI Dreamhub Home Startups Submit Rank AI Project Revenue Ranking AI Tools Categories Prompts AI Agents Skills English Submit Your AI Tool Share your AI creation with our growing communit", "attempts": 1, "at": "2026-12-31T21:56:38+08:00", "name": "aidreamhub.com"}
-[backlinks] try n2_aifinderhub_site aifinderhub.site
-[backlinks] n2_aifinderhub_site {"status": "submitted", "http": 200, "url": "https://aifinderhub.site/suggest", "detail": "自动填表提交成功: Suggest a tool | AI Finder Hub Skip to main content AI Finder Hub Free AI tools AI tool directory Compare Guides Find a tool Menu Home / Suggest a tool Suggest Suggest a tool Send the name and the official link of a free", "attempts": 1, "at": "2026-12-31T21:56:40+08:00", "name": "aifinderhub.site"}
+[backlinks] n2_aidreamhub_com {"status": "failed", "http": 200, "url": "https://aidreamhub.com/submit", "detail": "未识别到成功提示: Submit Your AI Tool - AI Dreamhub AI Dreamhub Home Startups Submit Rank AI Project Revenue Ranking AI Tools Categories Prompts AI Agents Skills English Submit Your AI Tool Share your AI creation with our growing communit", "attempts": 2, "at": "2026-12-31T22:18:58+08:00", "name": "aidreamhub.com"}
 [backlinks] try n2_aiindigo_com aiindigo.com
-[backlinks] n2_aiindigo_com {"status": "failed", "http": 200, "url": "https://aiindigo.com/submit", "detail": "未识别到成功提示: Submit an AI Tool | AI Indigo Skip to content Ecosystem: AI Indigo Terrace FutureTools BTCFi AI Agent Deploy Pause motion We use cookies for analytics and ads, to see which pages help and to keep AI Indigo free. Privacy ", "attempts": 1, "at": "2026-12-31T21:56:42+08:00", "name": "aiindigo.com"}
-[backlinks] try n2_aimyflow_com aimyflow.com
-[backlinks] n2_aimyflow_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:44+08:00", "name": "aimyflow.com"}
-[backlinks] try n2_airightfit_com airightfit.com
-[backlinks] n2_airightfit_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:56:46+08:00", "name": "airightfit.com"}
-[backlinks] try n2_aistudymaster_com aistudymaster.com
-[backlinks] n2_aistudymaster_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:56:47+08:00", "name": "aistudymaster.com"}
-[backlinks] try n2_aitoolfinder_org aitoolfinder.org
-[backlinks] n2_aitoolfinder_org {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:49+08:00", "name": "aitoolfinder.org"}
-[backlinks] try n2_aitoolindex_io aitoolindex.io
-[backlinks] n2_aitoolindex_io {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:56:51+08:00", "name": "aitoolindex.io"}
-[backlinks] try n2_aitoolpier_com aitoolpier.com
-[backlinks] n2_aitoolpier_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:56:53+08:00", "name": "aitoolpier.com"}
-[backlinks] try n2_aitoolpodium_com aitoolpodium.com
-[backlinks] n2_aitoolpodium_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:56:55+08:00", "name": "aitoolpodium.com"}
-[backlinks] try n2_aitoolsboard_com aitoolsboard.com
-[backlinks] n2_aitoolsboard_com {"status": "submitted", "http": 200, "url": "https://aitoolsboard.com/submit", "detail": "自动填表提交成功: Submit Your AI Tool - AI Tools Directory AI Tools Board Discover 500+ Best AI Tools for Business, Productivity & Creativity HOME | CATEGORIES | BLOG | SORA CODES | SUBMIT A TOOL | ⭐ PLANS | SIGN IN / JOIN FREE Search Bro", "attempts": 1, "at": "2026-12-31T21:56:57+08:00", "name": "aitoolsboard.com"}
-[backlinks] try n2_aitoolscapital_com aitoolscapital.com
-[backlinks] n2_aitoolscapital_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:56:59+08:00", "name": "aitoolscapital.com"}
-[backlinks] try n2_aitoolsfinderpro_com aitoolsfinderpro.com
-[backlinks] n2_aitoolsfinderpro_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:00+08:00", "name": "aitoolsfinderpro.com"}
-[backlinks] try n2_aitoolsnext_com aitoolsnext.com
-[backlinks] n2_aitoolsnext_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:57:05+08:00", "name": "aitoolsnext.com"}
-[backlinks] try n2_aitoolsportal_org aitoolsportal.org
-[backlinks] n2_aitoolsportal_org {"status": "submitted", "http": 200, "url": "https://aitoolsportal.org/submit-tool/", "detail": "自动填表提交成功: Submit Tool - AI Tools Portal Home AI Tools Submit Advertise Submit an AI Tool Know an amazing AI tool that should be listed? Submit it below for free and we'll review it for inclusion in our directory. Visual Identity U", "attempts": 1, "at": "2026-12-31T21:57:07+08:00", "name": "aitoolsportal.org"}
-[backlinks] try n2_aitooltrek_com aitooltrek.com
-[backlinks] n2_aitooltrek_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:09+08:00", "name": "aitooltrek.com"}
-[backlinks] try n2_aitrove_ai aitrove.ai
-[backlinks] n2_aitrove_ai {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:11+08:00", "name": "aitrove.ai"}
-[backlinks] try n2_aiuseflow_com aiuseflow.com
-[backlinks] n2_aiuseflow_com {"status": "submitted", "http": 200, "url": "https://aiuseflow.com/?lead=sent#ai-solutions-business", "detail": "自动填表提交成功: AIUseFlow — AI Tools, Coding Agents & App Builders AI Use Flow Rankings All tools Categories Free tools Trending Blog Compare Portfolio More Free AI listings Free tools · use on homepage New this week Recommendations Tut", "attempts": 1, "at": "2026-12-31T21:57:13+08:00", "name": "aiuseflow.com"}
+[backlinks] n2_aiindigo_com {"status": "failed", "http": 200, "url": "https://aiindigo.com/submit", "detail": "未识别到成功提示: Submit an AI Tool | AI Indigo Skip to content Ecosystem: AI Indigo Terrace FutureTools BTCFi AI Agent Deploy Pause motion We use cookies for analytics and ads, to see which pages help and to keep AI Indigo free. Privacy ", "attempts": 2, "at": "2026-12-31T22:19:00+08:00", "name": "aiindigo.com"}
 [backlinks] try n2_aixlist_com aixlist.com
-[backlinks] n2_aixlist_com {"status": "failed", "http": 405, "url": "https://aixlist.com/submit", "detail": "提交后返回报错: Method not allowed", "attempts": 1, "at": "2026-12-31T21:57:16+08:00", "name": "aixlist.com"}
-[backlinks] try n2_allaitools_app allaitools.app
-[backlinks] n2_allaitools_app {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:57:17+08:00", "name": "allaitools.app"}
-[backlinks] try n2_allinai_tools allinai.tools
-[backlinks] n2_allinai_tools {"status": "submitted", "http": 200, "url": "https://allinai.tools/ai-tool-submit", "detail": "自动填表提交成功: Submit AI Tools - All in AI Tools All in AI Tools AI Tools AI Chatbot Tools AI Writing Tools AI Image Generator AI Video Generator AI Audio Generator AI Code Generator AI Design Generator AI Voice Generation AI Marketing", "attempts": 1, "at": "2026-12-31T21:57:35+08:00", "name": "allinai.tools"}
-[backlinks] try n2_alphashot_com alphashot.com
-[backlinks] n2_alphashot_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:57:37+08:00", "name": "alphashot.com"}
-[backlinks] try n2_altimateguide_com altimateguide.com
-[backlinks] n2_altimateguide_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:39+08:00", "name": "altimateguide.com"}
+[backlinks] n2_aixlist_com {"status": "failed", "http": 405, "url": "https://aixlist.com/submit", "detail": "提交后返回报错: Method not allowed", "attempts": 2, "at": "2026-12-31T22:19:01+08:00", "name": "aixlist.com"}
 [backlinks] try n2_appfinder_tech appfinder.tech
-[backlinks] n2_appfinder_tech {"status": "failed", "http": 403, "detail": "GET HTTP 403 / 空响应", "attempts": 1, "at": "2026-12-31T21:57:41+08:00", "name": "appfinder.tech"}
-[backlinks] try n2_appgeolist_com appgeolist.com
-[backlinks] n2_appgeolist_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:57:43+08:00", "name": "appgeolist.com"}
-[backlinks] try n2_applensy_com applensy.com
-[backlinks] n2_applensy_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:45+08:00", "name": "applensy.com"}
-[backlinks] try n2_apprater_net apprater.net
-[backlinks] n2_apprater_net {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:48+08:00", "name": "apprater.net"}
-[backlinks] try n2_approved_tools approved.tools
-[backlinks] n2_approved_tools {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:50+08:00", "name": "approved.tools"}
-[backlinks] try n2_appstackbuilder_com appstackbuilder.com
-[backlinks] n2_appstackbuilder_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:51+08:00", "name": "appstackbuilder.com"}
-[backlinks] try n2_asiolaunch_com asiolaunch.com
-[backlinks] n2_asiolaunch_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:53+08:00", "name": "asiolaunch.com"}
-[backlinks] try n2_atno_io atno.io
-[backlinks] n2_atno_io {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:55+08:00", "name": "atno.io"}
-[backlinks] try n2_b2saas_com b2saas.com
-[backlinks] n2_b2saas_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:57:58+08:00", "name": "b2saas.com"}
+[backlinks] n2_appfinder_tech {"status": "failed", "http": 403, "detail": "GET HTTP 403 / 空响应", "attempts": 2, "at": "2026-12-31T22:19:03+08:00", "name": "appfinder.tech"}
 [backlinks] try n2_bestaiagents_org bestaiagents.org
-[backlinks] n2_bestaiagents_org {"status": "failed", "http": 405, "url": "https://bestaiagents.org/submit/", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:57:59+08:00", "name": "bestaiagents.org"}
-[backlinks] try n2_bufferapps_com bufferapps.com
-[backlinks] n2_bufferapps_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:58:01+08:00", "name": "bufferapps.com"}
-[backlinks] try n2_buscano_com buscano.com
-[backlinks] n2_buscano_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:04+08:00", "name": "buscano.com"}
-[backlinks] try n2_businesstoolvault_com businesstoolvault.com
-[backlinks] n2_businesstoolvault_com {"status": "submitted", "http": 200, "url": "https://www.businesstoolvault.com/submit/?sent=1#submit-result", "detail": "自动填表提交成功: Submit Your Business Tool for Review | Business Tool Vault Skip to content Business Tool Vault Categories All tools Free tools Blog About Search tools Submit a tool Menu Home Submit a tool For makers Submit a tool for re", "attempts": 1, "at": "2026-12-31T21:58:06+08:00", "name": "businesstoolvault.com"}
+[backlinks] n2_bestaiagents_org {"status": "failed", "http": 405, "url": "https://bestaiagents.org/submit/", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T22:19:05+08:00", "name": "bestaiagents.org"}
 [backlinks] try n2_bytaskai_com bytaskai.com
-[backlinks] n2_bytaskai_com {"status": "failed", "http": 405, "url": "https://bytaskai.com/submit/", "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx/1.24.0 (Ubuntu)", "attempts": 1, "at": "2026-12-31T21:58:08+08:00", "name": "bytaskai.com"}
-[backlinks] try n2_canopystack_dev canopystack.dev
-[backlinks] n2_canopystack_dev {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:10+08:00", "name": "canopystack.dev"}
-[backlinks] try n2_checked_tools checked.tools
-[backlinks] n2_checked_tools {"status": "submitted", "http": 200, "url": "https://checked.tools/submit", "detail": "自动填表提交成功: Checked Categories How we check Pricing Submit a tool For tool makers Submit a tool We list AI tools of every kind. Before a listing goes live we read your own website and record the starting price and free plan from it,", "attempts": 1, "at": "2026-12-31T21:58:12+08:00", "name": "checked.tools"}
+[backlinks] n2_bytaskai_com {"status": "failed", "http": 405, "url": "https://bytaskai.com/submit/", "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx/1.24.0 (Ubuntu)", "attempts": 2, "at": "2026-12-31T22:19:07+08:00", "name": "bytaskai.com"}
 [backlinks] try n2_costbench_com costbench.com
-[backlinks] n2_costbench_com {"status": "failed", "http": 405, "url": "https://costbench.com/vendors/submit/", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:58:14+08:00", "name": "costbench.com"}
-[backlinks] try n2_ctrlalt_cc ctrlalt.cc
-[backlinks] n2_ctrlalt_cc {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:16+08:00", "name": "ctrlalt.cc"}
-[backlinks] try n2_debvy_com debvy.com
-[backlinks] n2_debvy_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:18+08:00", "name": "debvy.com"}
-[backlinks] try n2_deeplaunch_io deeplaunch.io
-[backlinks] n2_deeplaunch_io {"status": "submitted", "http": 200, "url": "https://deeplaunch.io/submit", "detail": "自动填表提交成功: Submit Your AI Tool | DeepLaunch.io DeepLaunch.io Submit Backlinks Submit Directory Featured Deals NEW Skills Pricing Community Blogs Image Prompts Sign In Sign In Get Your Tool Discovered Whether you've built an AI imag", "attempts": 1, "at": "2026-12-31T21:58:21+08:00", "name": "deeplaunch.io"}
-[backlinks] try n2_delv_tools delv.tools
-[backlinks] n2_delv_tools {"status": "submitted", "http": 200, "url": "https://delv.tools/submit", "detail": "自动填表提交成功: Submit a Tool: Get Listed | Delv Pulse Tools Agents MCP Skills Stacks Compare Best Picks Safety Activity What's Missing Utilities Free Utilities Long Reads For Makers Submit a Tool K Submit a Tool Submit a Tool What are ", "attempts": 1, "at": "2026-12-31T21:58:23+08:00", "name": "delv.tools"}
-[backlinks] try n2_devpages_io devpages.io
-[backlinks] n2_devpages_io {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:25+08:00", "name": "devpages.io"}
-[backlinks] try n2_devstools_co devstools.co
-[backlinks] n2_devstools_co {"status": "submitted", "http": 200, "url": "https://devstools.co/submit-tool?sent=1", "detail": "自动填表提交成功: Submit a Developer Tool to DevsTools Skip to content Devs Tools Tools Categories IDEs & Code Editors 6 tools AI Coding Tools 4 tools Mobile App Development 5 tools Extensions & Plugins 5 tools DevOps Tools 6 tools API & ", "attempts": 1, "at": "2026-12-31T21:58:28+08:00", "name": "devstools.co"}
-[backlinks] try n2_digitalcreatorai_com digitalcreatorai.com
-[backlinks] n2_digitalcreatorai_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:58:29+08:00", "name": "digitalcreatorai.com"}
-[backlinks] try n2_discoverthetools_com discoverthetools.com
-[backlinks] n2_discoverthetools_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:31+08:00", "name": "discoverthetools.com"}
-[backlinks] try n2_doforai_tools doforai.tools
-[backlinks] n2_doforai_tools {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:33+08:00", "name": "doforai.tools"}
+[backlinks] n2_costbench_com {"status": "failed", "http": 405, "url": "https://costbench.com/vendors/submit/", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T22:19:08+08:00", "name": "costbench.com"}
 [backlinks] try n2_dynamite_ai_com dynamite-ai.com
-[backlinks] n2_dynamite_ai_com {"status": "failed", "http": 200, "url": "https://dynamite-ai.com/submit", "detail": "未识别到成功提示: Submit your AI tool | Dynamite AI Dynamite AI Home Featured Categories Tools Blog Badge DR 32 Domain Rating (DR) Domain Rating measures the strength of a website's backlink profile on a scale from 0 to 100 — a higher sco", "attempts": 1, "at": "2026-12-31T21:58:35+08:00", "name": "dynamite-ai.com"}
-[backlinks] try n2_epictools_dev epictools.dev
-[backlinks] n2_epictools_dev {"status": "submitted", "http": 200, "url": "https://epictools.dev/", "detail": "自动填表提交成功: EpicTools – Best Software & AI Tools Directory (2026) EpicTools Discover Black Friday 2026 Categories AI Tools Developer Tools Productivity Design & Media SEO & Marketing Business Finance Education & Books Health & Fitne", "attempts": 1, "at": "2026-12-31T21:58:40+08:00", "name": "epictools.dev"}
+[backlinks] n2_dynamite_ai_com {"status": "failed", "http": 200, "url": "https://dynamite-ai.com/submit", "detail": "未识别到成功提示: Submit your AI tool | Dynamite AI Dynamite AI Home Featured Categories Tools Blog Badge DR 32 Domain Rating (DR) Domain Rating measures the strength of a website's backlink profile on a scale from 0 to 100 — a higher sco", "attempts": 2, "at": "2026-12-31T22:19:10+08:00", "name": "dynamite-ai.com"}
 [backlinks] try n2_every_ai_com every-ai.com
-[backlinks] n2_every_ai_com {"status": "failed", "http": 405, "url": "https://every-ai.com/submit", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:58:42+08:00", "name": "every-ai.com"}
+[backlinks] n2_every_ai_com {"status": "failed", "http": 405, "url": "https://every-ai.com/submit", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T22:19:12+08:00", "name": "every-ai.com"}
 [backlinks] try n2_fairtoolboard_com fairtoolboard.com
-[backlinks] n2_fairtoolboard_com {"status": "failed", "http": 405, "url": "https://fairtoolboard.com/", "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx/1.24.0 (Ubuntu)", "attempts": 1, "at": "2026-12-31T21:58:44+08:00", "name": "fairtoolboard.com"}
+[backlinks] n2_fairtoolboard_com {"status": "failed", "http": 405, "url": "https://fairtoolboard.com/", "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx/1.24.0 (Ubuntu)", "attempts": 2, "at": "2026-12-31T22:19:14+08:00", "name": "fairtoolboard.com"}
 [backlinks] try n2_findaidir_com findaidir.com
-[backlinks] n2_findaidir_com {"status": "failed", "http": 405, "url": "https://findaidir.com/submit-tool", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:58:46+08:00", "name": "findaidir.com"}
-[backlinks] try n2_findaifor_me findaifor.me
-[backlinks] n2_findaifor_me {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:48+08:00", "name": "findaifor.me"}
-[backlinks] try n2_foundrlist_com foundrlist.com
-[backlinks] n2_foundrlist_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:50+08:00", "name": "foundrlist.com"}
-[backlinks] try n2_freeai_me freeai.me
-[backlinks] n2_freeai_me {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:52+08:00", "name": "freeai.me"}
+[backlinks] n2_findaidir_com {"status": "failed", "http": 405, "url": "https://findaidir.com/submit-tool", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T22:19:16+08:00", "name": "findaidir.com"}
 [backlinks] try n2_freeinstead_app freeinstead.app
-[backlinks] n2_freeinstead_app {"status": "failed", "http": 405, "url": "https://freeinstead.app/submit/", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:58:54+08:00", "name": "freeinstead.app"}
-[backlinks] try n2_ftify_com ftify.com
-[backlinks] n2_ftify_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:56+08:00", "name": "ftify.com"}
-[backlinks] try n2_getprojectradar_com getprojectradar.com
-[backlinks] n2_getprojectradar_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:58:57+08:00", "name": "getprojectradar.com"}
-[backlinks] try n2_goze_tools goze.tools
-[backlinks] n2_goze_tools {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:58:59+08:00", "name": "goze.tools"}
-[backlinks] try n2_hawkstartup_com hawkstartup.com
-[backlinks] n2_hawkstartup_com {"status": "submitted", "http": 200, "url": "https://hawkstartup.com/submit/thanks/", "detail": "自动填表提交成功: Thanks for your submission | Hawk Startup Hawk Startup Startups Submit Submitted Thanks, we got it. Your submission is saved. Listings go live once they are paid for. Hawk Startup A DR 53 directory of new startups, produ", "attempts": 1, "at": "2026-12-31T21:59:01+08:00", "name": "hawkstartup.com"}
-[backlinks] try n2_hereismysaas_com hereismysaas.com
-[backlinks] n2_hereismysaas_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:59:04+08:00", "name": "hereismysaas.com"}
+[backlinks] n2_freeinstead_app {"status": "failed", "http": 405, "url": "https://freeinstead.app/submit/", "detail": "未识别到成功提示: ", "attempts": 2, "at": "2026-12-31T22:19:17+08:00", "name": "freeinstead.app"}
 [backlinks] try n2_index_dodopayments_com index.dodopayments.com
-[backlinks] n2_index_dodopayments_com {"status": "failed", "http": 200, "url": "https://index.dodopayments.com/submit", "detail": "提交后返回报错: Add a free listing – Index / Index Browse Alternatives Deals Dodo Payments Search… Command ⌘ K Sign in Submit Browse Latest tools Open Source Categories Industries Technologies Payment Stacks Monetization Tags Alternativ", "attempts": 1, "at": "2026-12-31T21:59:07+08:00", "name": "index.dodopayments.com"}
-[backlinks] try n2_indiefounder_me indiefounder.me
-[backlinks] n2_indiefounder_me {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:59:09+08:00", "name": "indiefounder.me"}
-[backlinks] try n2_indielaunch_dev indielaunch.dev
-[backlinks] n2_indielaunch_dev {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:59:11+08:00", "name": "indielaunch.dev"}
+[backlinks] n2_index_dodopayments_com {"status": "failed", "http": 200, "url": "https://index.dodopayments.com/submit", "detail": "提交后返回报错: Add a free listing – Index / Index Browse Alternatives Deals Dodo Payments Search… Command ⌘ K Sign in Submit Browse Latest tools Open Source Categories Industries Technologies Payment Stacks Monetization Tags Alternativ", "attempts": 2, "at": "2026-12-31T22:19:21+08:00", "name": "index.dodopayments.com"}
 [backlinks] try n2_indielineup_com indielineup.com
-[backlinks] n2_indielineup_com {"status": "failed", "http": 200, "url": "https://indielineup.com/submit/", "detail": "未识别到成功提示: Submit Your Product — Indie Product Directory IndieLineup Categories Pricing Blog Get a DR66 link Categories Pricing Blog Get a DR66 link Submit Your Product Get listed with a dofollow backlink. No account needed. Leave ", "attempts": 1, "at": "2026-12-31T21:59:13+08:00", "name": "indielineup.com"}
-[backlinks] try n2_indieship_app indieship.app
-[backlinks] n2_indieship_app {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:59:16+08:00", "name": "indieship.app"}
-[backlinks] try n2_indiesignal_club indiesignal.club
-[backlinks] n2_indiesignal_club {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:59:19+08:00", "name": "indiesignal.club"}
-[backlinks] run finished: delivered=15 attempted=100 remaining=124
+[backlinks] n2_indielineup_com {"status": "failed", "http": 200, "url": "https://indielineup.com/submit/", "detail": "未识别到成功提示: Submit Your Product — Indie Product Directory IndieLineup Categories Pricing Blog Get a DR66 link Categories Pricing Blog Get a DR66 link Submit Your Product Get listed with a dofollow backlink. No account needed. Leave ", "attempts": 2, "at": "2026-12-31T22:19:23+08:00", "name": "indielineup.com"}
+[backlinks] try n2_infrabase_ai infrabase.ai
+[backlinks] n2_infrabase_ai {"status": "failed", "http": 200, "url": "https://infrabase.ai/submit", "detail": "未识别到成功提示: Submit your AI tool at Infrabase.ai Search tools, model prices and guides Search Search 564 tools, models and guides / ↑ ↓ move ↵ open esc close AI Landscape European AI Compare Models Blog Search Submit Home AI Landscap", "attempts": 1, "at": "2026-12-31T22:19:25+08:00", "name": "infrabase.ai"}
+[backlinks] try n2_intelligencefor_me intelligencefor.me
+[backlinks] n2_intelligencefor_me {"status": "submitted", "http": 200, "url": "https://www.intelligencefor.me/submit?success=true", "detail": "自动填表提交成功: Submit a Tool - AI Tools Directory Intelligence For Me Categories LLMs & Chatbots Image Generation Code Assistants Audio & Music Video Generation AI Agents Blog Submit Tool Submit an AI Tool Share an AI tool or service w", "attempts": 1, "at": "2026-12-31T22:19:27+08:00", "name": "intelligencefor.me"}
+[backlinks] try n2_intelligenttools_co intelligenttools.co
+[backlinks] n2_intelligenttools_co {"status": "failed", "http": 429, "detail": "GET HTTP 429 / 空响应", "attempts": 1, "at": "2026-12-31T22:19:28+08:00", "name": "intelligenttools.co"}
+[backlinks] try n2_kis_tools kis.tools
+[backlinks] n2_kis_tools {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:19:30+08:00", "name": "kis.tools"}
+[backlinks] try n2_launchator_com launchator.com
+[backlinks] n2_launchator_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:19:32+08:00", "name": "launchator.com"}
+[backlinks] try n2_launchbear_co launchbear.co
+[backlinks] n2_launchbear_co {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:19:34+08:00", "name": "launchbear.co"}
+[backlinks] try n2_launchedink_com launchedink.com
+[backlinks] n2_launchedink_com {"status": "failed", "http": 404, "url": "https://launchedink.com/submit/?plan=free", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T22:19:36+08:00", "name": "launchedink.com"}
+[backlinks] try n2_launchef_com launchef.com
+[backlinks] n2_launchef_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:19:38+08:00", "name": "launchef.com"}
+[backlinks] try n2_launchlog_ai launchlog.ai
+[backlinks] n2_launchlog_ai {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:19:40+08:00", "name": "launchlog.ai"}
+[backlinks] try n2_launchmori_com launchmori.com
+[backlinks] n2_launchmori_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:19:43+08:00", "name": "launchmori.com"}
+[backlinks] try n2_launchscaler_com launchscaler.com
+[backlinks] n2_launchscaler_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:19:44+08:00", "name": "launchscaler.com"}
+[backlinks] try n2_launchsignal_ai launchsignal.ai
+[backlinks] n2_launchsignal_ai {"status": "submitted", "http": 200, "url": "https://launchsignal.ai/submit?ok=1", "detail": "自动填表提交成功: Submitted — LaunchSignal LaunchSignal Browse Submit API Submit You're in the queue. We review every submission. Once approved, your listing appears on the browse page and gets a stable URL. What happens next Review. We r", "attempts": 1, "at": "2026-12-31T22:19:47+08:00", "name": "launchsignal.ai"}
+[backlinks] try n2_launchtory_com launchtory.com
+[backlinks] n2_launchtory_com {"status": "failed", "http": 200, "url": "https://launchtory.com/projects/new", "detail": "未识别到成功提示: Submit Your AI Tool | Launchtory We could not accept that submission. Please try again later. Close Launchtory Menu Projects Categories ▾ Writing & Publishing Marketing & Sales Video & Audio Developer Tools Design & Imag", "attempts": 1, "at": "2026-12-31T22:19:49+08:00", "name": "launchtory.com"}
+[backlinks] try n2_linkstartai_com linkstartai.com
+[backlinks] n2_linkstartai_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:19:51+08:00", "name": "linkstartai.com"}
+[backlinks] try n2_madewithreactjs_com madewithreactjs.com
+[backlinks] n2_madewithreactjs_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:19:54+08:00", "name": "madewithreactjs.com"}
+[backlinks] try n2_makesuccessonline_com makesuccessonline.com
+[backlinks] n2_makesuccessonline_com {"status": "failed", "http": 200, "url": "https://makesuccessonline.com/submit-your-agency/?submitted=1#submit-form", "detail": "提交后返回报错: Submit Your Agency Skip to content MakeSuccessOnline Menu Agencies Agency directory Browse and filter every agency we track Best Agencies Ranked by service, industry and city Submit your agency Get a free directory profi", "attempts": 1, "at": "2026-12-31T22:19:56+08:00", "name": "makesuccessonline.com"}
+[backlinks] try n2_marsx_dev marsx.dev
+[backlinks] n2_marsx_dev {"status": "failed", "http": 405, "url": "https://marsx.dev/submit/", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T22:19:58+08:00", "name": "marsx.dev"}
+[backlinks] try n2_masteraifinder_com masteraifinder.com
+[backlinks] n2_masteraifinder_com {"status": "submitted", "http": 200, "url": "https://masteraifinder.com/submit.php", "detail": "自动填表提交成功: Submit Your AI Tool for Free: Get Listed in 24 Hours Launch offer: Free AI website listing is active — Submit your tool now Home All Tools Hosting Deals Leaderboard Compare Categories Blogs Submit Free Login Submit Tool ", "attempts": 1, "at": "2026-12-31T22:20:00+08:00", "name": "masteraifinder.com"}
+[backlinks] try n2_momsdirectory_net momsdirectory.net
+[backlinks] n2_momsdirectory_net {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T22:20:03+08:00", "name": "momsdirectory.net"}
+[backlinks] try n2_mozolist_com mozolist.com
+[backlinks] n2_mozolist_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:05+08:00", "name": "mozolist.com"}
+[backlinks] try n2_must_tools must.tools
+[backlinks] n2_must_tools {"status": "failed", "http": 200, "url": "https://must.tools/submit", "detail": "未识别到成功提示: Submit Your AI Tool | must.tools All ( 65 ) Search Explore Discounts Affiliates Submit Categories Artificial intelligence Directory Image Generation & Editing Video Chatbots Writing Audio Boilerplates Design Content Crea", "attempts": 1, "at": "2026-12-31T22:20:07+08:00", "name": "must.tools"}
+[backlinks] try n2_navtools_ai navtools.ai
+[backlinks] n2_navtools_ai {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:09+08:00", "name": "navtools.ai"}
+[backlinks] try n2_neuronfeed_com neuronfeed.com
+[backlinks] n2_neuronfeed_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:12+08:00", "name": "neuronfeed.com"}
+[backlinks] try n2_nicklaunches_com nicklaunches.com
+[backlinks] n2_nicklaunches_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:14+08:00", "name": "nicklaunches.com"}
+[backlinks] try n2_nothumansearch_ai nothumansearch.ai
+[backlinks] n2_nothumansearch_ai {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:20:16+08:00", "name": "nothumansearch.ai"}
+[backlinks] try n2_one9founders_com one9founders.com
+[backlinks] n2_one9founders_com {"status": "failed", "http": 200, "url": "https://www.one9founders.com/submit", "detail": "未识别到成功提示: Submit an AI Tool - Add to Directory | One9Founders Explore Discover Solutions AI Services Our Products Submit a tool Search the catalog ⌘K $ / ₹ Sign up free Login Submit an AI Tool Help fellow founders discover amazing", "attempts": 1, "at": "2026-12-31T22:20:18+08:00", "name": "one9founders.com"}
+[backlinks] try n2_peerbear_io peerbear.io
+[backlinks] n2_peerbear_io {"status": "failed", "http": 200, "url": "https://peerbear.io/submit", "detail": "未识别到成功提示: Submit your product | PeerBear Peer Bear For the makers shipping in public and the people who find them first. Explore Trending Categories Reviews Pricing Advertise Company About FAQ Contact Say hello hello@peerbear.io T", "attempts": 1, "at": "2026-12-31T22:20:20+08:00", "name": "peerbear.io"}
+[backlinks] try n2_peerpush_com peerpush.com
+[backlinks] n2_peerpush_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:20:21+08:00", "name": "peerpush.com"}
+[backlinks] try n2_perfectstack_ai perfectstack.ai
+[backlinks] n2_perfectstack_ai {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:23+08:00", "name": "perfectstack.ai"}
+[backlinks] try n2_pithmark_com pithmark.com
+[backlinks] n2_pithmark_com {"status": "failed", "http": 200, "url": "https://pithmark.com/submit?error=rejected", "detail": "未识别到成功提示: Submit a tool or correction | Pithmark Skip to content Pith mark Tools Tech Categories Businesses Alternatives Journal Submit a tool Saved tools Submit a tool Suggest a product or a correction. Every submission enters mo", "attempts": 1, "at": "2026-12-31T22:20:25+08:00", "name": "pithmark.com"}
+[backlinks] try n2_postlaunchkit_com postlaunchkit.com
+[backlinks] n2_postlaunchkit_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:27+08:00", "name": "postlaunchkit.com"}
+[backlinks] try n2_postyourbuildideas_com postyourbuildideas.com
+[backlinks] n2_postyourbuildideas_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:29+08:00", "name": "postyourbuildideas.com"}
+[backlinks] try n2_projectpedia_net projectpedia.net
+[backlinks] n2_projectpedia_net {"status": "submitted", "http": 200, "url": "https://projectpedia.net/submit-tool/", "detail": "自动填表提交成功: Submit Tool - Skip to content Projectpedia Home Workflows Tools Workshops WS Prompts Prompts used in live workshops Gallery Photos and highlights from sessions More Prompts Ready-to-use AI prompt library Courses Structur", "attempts": 1, "at": "2026-12-31T22:20:32+08:00", "name": "projectpedia.net"}
+[backlinks] try n2_quotaengine_com quotaengine.com
+[backlinks] n2_quotaengine_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:34+08:00", "name": "quotaengine.com"}
+[backlinks] try n2_rankedlaunch_com rankedlaunch.com
+[backlinks] n2_rankedlaunch_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:36+08:00", "name": "rankedlaunch.com"}
+[backlinks] try n2_rankinpublic_xyz rankinpublic.xyz
+[backlinks] n2_rankinpublic_xyz {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:39+08:00", "name": "rankinpublic.xyz"}
+[backlinks] try n2_reviewai_net reviewai.net
+[backlinks] n2_reviewai_net {"status": "failed", "http": 200, "url": "https://reviewai.net/api/submit.php", "detail": "未识别到成功提示: {\"ok\":true}", "attempts": 1, "at": "2026-12-31T22:20:41+08:00", "name": "reviewai.net"}
+[backlinks] try n2_reviewramble_com reviewramble.com
+[backlinks] n2_reviewramble_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:43+08:00", "name": "reviewramble.com"}
+[backlinks] try n2_saasdeals_io saasdeals.io
+[backlinks] n2_saasdeals_io {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:44+08:00", "name": "saasdeals.io"}
+[backlinks] try n2_saaslineup_com saaslineup.com
+[backlinks] n2_saaslineup_com {"status": "submitted", "http": 200, "url": "https://saaslineup.com/submit/", "detail": "自动填表提交成功: Submit Your Product — SaaS Directory by Business Function SaaSLineup Categories Pricing Blog Get a DR68 link Categories Pricing Blog Get a DR68 link Submit Your Product Get listed with a dofollow backlink. No account nee", "attempts": 1, "at": "2026-12-31T22:20:46+08:00", "name": "saaslineup.com"}
+[backlinks] try n2_saasrow_com saasrow.com
+[backlinks] n2_saasrow_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:50+08:00", "name": "saasrow.com"}
+[backlinks] try n2_saasrow_pwa_pit_world saasrow.pwa.pit.world
+[backlinks] n2_saasrow_pwa_pit_world {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:53+08:00", "name": "saasrow.pwa.pit.world"}
+[backlinks] try n2_saatlas_com saatlas.com
+[backlinks] n2_saatlas_com {"status": "failed", "http": 200, "url": "https://saatlas.com/en/submit/?sent=1", "detail": "未识别到成功提示: List your SaaS on Saatlas â free with the badge Skip to content Current expedition Enter the next expedition Saatlas Catalogue Graveyard Barometer Expeditions Journal List a SaaS EN English FranÃ§ais Deutsch EspaÃ±ol I", "attempts": 1, "at": "2026-12-31T22:20:55+08:00", "name": "saatlas.com"}
+[backlinks] try n2_scrappystartups_com scrappystartups.com
+[backlinks] n2_scrappystartups_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:57+08:00", "name": "scrappystartups.com"}
+[backlinks] try n2_scrolllaunch_com scrolllaunch.com
+[backlinks] n2_scrolllaunch_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:20:59+08:00", "name": "scrolllaunch.com"}
+[backlinks] try n2_shippibility_com shippibility.com
+[backlinks] n2_shippibility_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:02+08:00", "name": "shippibility.com"}
+[backlinks] try n2_shipscroll_com shipscroll.com
+[backlinks] n2_shipscroll_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:21:04+08:00", "name": "shipscroll.com"}
+[backlinks] try n2_smartbiztools_io smartbiztools.io
+[backlinks] n2_smartbiztools_io {"status": "failed", "http": 400, "url": "https://smartbiztools.io/wp-admin/admin-post.php", "detail": "提交后返回报错: ﻿ Missing required fields Please complete all required fields and confirmations.", "attempts": 1, "at": "2026-12-31T22:21:06+08:00", "name": "smartbiztools.io"}
+[backlinks] try n2_smollaunch_com smollaunch.com
+[backlinks] n2_smollaunch_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:08+08:00", "name": "smollaunch.com"}
+[backlinks] try n2_somarkit_com somarkit.com
+[backlinks] n2_somarkit_com {"status": "failed", "http": 204, "url": "https://somarkit.com/submit", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T22:21:10+08:00", "name": "somarkit.com"}
+[backlinks] try n2_stackboo_com stackboo.com
+[backlinks] n2_stackboo_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:13+08:00", "name": "stackboo.com"}
+[backlinks] try n2_startupalternatives_com startupalternatives.com
+[backlinks] n2_startupalternatives_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:21:15+08:00", "name": "startupalternatives.com"}
+[backlinks] try n2_startupstools_com startupstools.com
+[backlinks] n2_startupstools_com {"status": "failed", "http": 405, "url": "https://startupstools.com/submit/", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T22:21:17+08:00", "name": "startupstools.com"}
+[backlinks] try n2_stunlist_com stunlist.com
+[backlinks] n2_stunlist_com {"status": "failed", "http": 405, "url": "https://stunlist.com/submit", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T22:21:18+08:00", "name": "stunlist.com"}
+[backlinks] try n2_techtools_cz techtools.cz
+[backlinks] n2_techtools_cz {"status": "failed", "http": 405, "url": "https://techtools.cz/tools/launchpad/", "detail": "提交后返回报错: 405 Not Allowed 405 Not Allowed nginx", "attempts": 1, "at": "2026-12-31T22:21:21+08:00", "name": "techtools.cz"}
+[backlinks] try n2_thedevtoolsdir_com thedevtoolsdir.com
+[backlinks] n2_thedevtoolsdir_com {"status": "failed", "http": 200, "url": "https://thedevtoolsdir.com/submit/", "detail": "未识别到成功提示: Submit Your Product — Developer Tools Directory TheDevToolsDir Categories Pricing Blog Get a DR58 link Categories Pricing Blog Get a DR58 link Submit Your Product Get listed with a dofollow backlink. No account needed. L", "attempts": 1, "at": "2026-12-31T22:21:23+08:00", "name": "thedevtoolsdir.com"}
+[backlinks] try n2_thedevtoolslist_com thedevtoolslist.com
+[backlinks] n2_thedevtoolslist_com {"status": "failed", "http": 200, "url": "https://thedevtoolslist.com/submit/", "detail": "未识别到成功提示: Submit Your Product — Developer Tools by Workflow Stage TheDevToolsList Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submit Your Product Get listed with a dofollow backlink. No account ne", "attempts": 1, "at": "2026-12-31T22:21:25+08:00", "name": "thedevtoolslist.com"}
+[backlinks] try n2_thefreetoolsdirectory_com thefreetoolsdirectory.com
+[backlinks] n2_thefreetoolsdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T22:21:27+08:00", "name": "thefreetoolsdirectory.com"}
+[backlinks] try n2_thefreshbake_com thefreshbake.com
+[backlinks] n2_thefreshbake_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T22:21:29+08:00", "name": "thefreshbake.com"}
+[backlinks] try n2_themicrosaasdir_com themicrosaasdir.com
+[backlinks] n2_themicrosaasdir_com {"status": "failed", "http": 200, "url": "https://themicrosaasdir.com/submit/", "detail": "未识别到成功提示: Submit Your Product — Micro-SaaS Directory TheMicroSaaSDir Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submit Your Product Get listed with a dofollow backlink. No account needed. Leave t", "attempts": 1, "at": "2026-12-31T22:21:31+08:00", "name": "themicrosaasdir.com"}
+[backlinks] try n2_thesaasdir_com thesaasdir.com
+[backlinks] n2_thesaasdir_com {"status": "failed", "http": 200, "url": "https://thesaasdir.com/submit/", "detail": "未识别到成功提示: Submit Your Product — SaaS & AI Product Directory TheSaaSDir Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submit Your Product Get listed with a dofollow backlink. No account needed. Leave", "attempts": 1, "at": "2026-12-31T22:21:33+08:00", "name": "thesaasdir.com"}
+[backlinks] try n2_thetooldirectory_com thetooldirectory.com
+[backlinks] n2_thetooldirectory_com {"status": "submitted", "http": 200, "url": "https://thetooldirectory.com/submit-a-tool/?submitted=1", "detail": "自动填表提交成功: Submit a Tool - The Tool Directory T The Tool Directory Discover Categories Guides Community List for Free Free growth review Feature a tool Sign in Submit a tool ☰ Discover Categories Guides Community List for Free Free", "attempts": 1, "at": "2026-12-31T22:21:37+08:00", "name": "thetooldirectory.com"}
+[backlinks] try n2_tooldirs_com tooldirs.com
+[backlinks] n2_tooldirs_com {"status": "failed", "http": 200, "url": "https://tooldirs.com/submit", "detail": "未识别到成功提示: Submit Your Tool | ToolDirs ToolDirs Search Categories Explore Submit Checking session… Checking session… Submit Your Tool to Our Directory Add your tool, SaaS service, or software application to our curated tools direct", "attempts": 1, "at": "2026-12-31T22:21:40+08:00", "name": "tooldirs.com"}
+[backlinks] try n2_toolfinder_co toolfinder.co
+[backlinks] n2_toolfinder_co {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:42+08:00", "name": "toolfinder.co"}
+[backlinks] try n2_toolgrep_com toolgrep.com
+[backlinks] n2_toolgrep_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:44+08:00", "name": "toolgrep.com"}
+[backlinks] try n2_toolhunting_com toolhunting.com
+[backlinks] n2_toolhunting_com {"status": "failed", "http": 200, "url": "https://www.toolhunting.com/submit", "detail": "未识别到成功提示: Submit an AI tool | Toolhunting ✦ Your next workflow starts with the right tool. Start exploring ✳ Toolhunting Discover tools Categories Skills Journal Promote Submit a tool Explore Categories Skills Journal Promote Sear", "attempts": 1, "at": "2026-12-31T22:21:45+08:00", "name": "toolhunting.com"}
+[backlinks] try n2_toolifynav_com toolifynav.com
+[backlinks] n2_toolifynav_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T22:21:47+08:00", "name": "toolifynav.com"}
+[backlinks] try n2_toolsandagents_com toolsandagents.com
+[backlinks] n2_toolsandagents_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T22:21:49+08:00", "name": "toolsandagents.com"}
+[backlinks] try n2_toolsift_ai toolsift.ai
+[backlinks] n2_toolsift_ai {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:51+08:00", "name": "toolsift.ai"}
+[backlinks] try n2_toolvault_launchyard_app toolvault.launchyard.app
+[backlinks] n2_toolvault_launchyard_app {"status": "submitted", "http": 200, "url": "https://toolvault.launchyard.app/submit?success=1", "detail": "自动填表提交成功: Submit Your AI Tool — ToolVault ToolVault Browse Tools + Submit a Tool Submit Your AI Tool Add your AI tool to ToolVault free. Reach thousands of professionals looking for the perfect AI solution. ✅ Thank you! Your tool ", "attempts": 1, "at": "2026-12-31T22:21:54+08:00", "name": "toolvault.launchyard.app"}
+[backlinks] try n2_topaitools4u_site topaitools4u.site
+[backlinks] n2_topaitools4u_site {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:55+08:00", "name": "topaitools4u.site"}
+[backlinks] try n2_totallyfreetools_com totallyfreetools.com
+[backlinks] n2_totallyfreetools_com {"status": "failed", "http": 405, "url": "https://totallyfreetools.com/submit", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T22:21:57+08:00", "name": "totallyfreetools.com"}
+[backlinks] try n2_unlimitedai_tools unlimitedai.tools
+[backlinks] n2_unlimitedai_tools {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:21:59+08:00", "name": "unlimitedai.tools"}
+[backlinks] try n2_utseven_com utseven.com
+[backlinks] n2_utseven_com {"status": "submitted", "http": 200, "url": "https://utseven.com/submit-tool", "detail": "自动填表提交成功: Submit AI Tool â Get Listed on UT7 AI Tools Index (11,638+ Tools) Home About Experience Expertise AI Solutions Projects AI Tools Roadmaps Connect Let's Connect Home About Experience Expertise AI Solutions Projects AI T", "attempts": 1, "at": "2026-12-31T22:22:00+08:00", "name": "utseven.com"}
+[backlinks] try n2_vanetools_com vanetools.com
+[backlinks] n2_vanetools_com {"status": "failed", "http": 200, "url": "https://vanetools.com/submit?error=guard", "detail": "提交后返回报错: Submit a Tool | VaneTools VaneTools .com Categories Resources ▾ AI Apps MCP Prompts Agent Skills Plugins Workflows Learning MCP Server Rankings Blog ⌕ Search 🌐 EN ▾ English 中文 Submit tool Log in VaneTools .com Hunting th", "attempts": 1, "at": "2026-12-31T22:22:07+08:00", "name": "vanetools.com"}
+[backlinks] try n2_verifiedtools_info verifiedtools.info
+[backlinks] n2_verifiedtools_info {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T22:22:09+08:00", "name": "verifiedtools.info"}
+[backlinks] try n2_vibealternatives_com vibealternatives.com
+[backlinks] n2_vibealternatives_com {"status": "failed", "http": 400, "url": "https://vibealternatives.com/submit", "detail": "未识别到成功提示: Submit a Project | Vibe Alternatives Vibe Alternatives Alternatives Categories About Toggle theme Log in Submit a project For makers and discoverers Help others find your software Share an independent tool you built or f", "attempts": 1, "at": "2026-12-31T22:22:12+08:00", "name": "vibealternatives.com"}
+[backlinks] try n2_youaremyai_com youaremyai.com
+[backlinks] n2_youaremyai_com {"status": "submitted", "http": 200, "url": "https://youaremyai.com/for-publishers/?listing=sent", "detail": "自动填表提交成功: For publishers and tool owners: the rate card | You Are My AI Skip to main content You Are My AI Registry Tools 18,213 Agents 430 Jobs MCP servers Skills Services Stacks Submit a listing Pricing changes Trust Methodology", "attempts": 1, "at": "2026-12-31T22:22:15+08:00", "name": "youaremyai.com"}
+[backlinks] try n2_zorahunt_com zorahunt.com
+[backlinks] n2_zorahunt_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T22:22:17+08:00", "name": "zorahunt.com"}
+[backlinks] run finished: delivered=9 attempted=97 remaining=71
