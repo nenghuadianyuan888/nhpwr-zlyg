@@ -507,11 +507,24 @@ def _article_aside(site, post, lang, recent):
 </aside>'''
 
 
+def _with_lastmod(page, post):
+    """文章页 sitemap lastmod 取文章发布日期（核心页面仍用构建日期）。"""
+    page["lastmod"] = post.get("date") or ""
+    return page
+
+
 def article_page(site, post, lang):
     en = lang == "en"
     posts = site["en_posts"] if en else site["posts"]
     recent = [p for p in posts if p["key"] != post["key"]][:5]
     related = [p for p in posts if p["key"] != post["key"]][:3]
+    if not en and post.get("related"):
+        by_key = site.get("posts_by_key") or {}
+        custom = [by_key[k] for k in post["related"] if k in by_key and k != post["key"]]
+        if custom:
+            related = custom[:3]
+            ck = {c["key"] for c in custom}
+            recent = (custom + [p for p in recent if p["key"] not in ck])[:5]
     rel_cards = "".join(news_card_mini(p, lang) for p in related)
     body = post["body"]
     faqs = post.get("faqs") or []
@@ -548,9 +561,9 @@ def article_page(site, post, lang):
         banner = bn(post["title"], post["excerpt"], [post["cover"]] if post["cover"].startswith("assets/img/cut") else [], "TECHNICAL GUIDE", cls="compact article-banner", img_alt=post["title"])
         # English posts have no zh mirror; pair None
         zh_stub_rel = post["rel"][3:] if post["rel"].startswith("en/") else post["rel"]
-        return make_page(site, {"rel": zh_stub_rel, "url": "/" + zh_stub_rel, "ptype": "Article", "name": post["title"], "kw": post["keywords"]}, lang,
+        return _with_lastmod(make_page(site, {"rel": zh_stub_rel, "url": "/" + zh_stub_rel, "ptype": "Article", "name": post["title"], "kw": post["keywords"]}, lang,
                          title=post["seo_title"], desc=post["desc"], keywords=post["keywords"], content=content, banner=banner, crumbs=crumbs,
-                         schema=schema, priority="0.55", changefreq="monthly", pair=None, og_type="article", og_image=post["cover"])
+                         schema=schema, priority="0.55", changefreq="monthly", pair=None, og_type="article", og_image=post["cover"]), post)
     # zh article
     intro_cta = f'''
 <div class="article-cta">
@@ -583,9 +596,9 @@ def article_page(site, post, lang):
         schema.append(T.faq_schema(faqs, "zh"))
     banner = bn(post["title"], post["excerpt"], [post["cover"]] if post["cover"].startswith("assets/img/cut") else [], post.get("cat_zh", "技术文章"), cls="compact article-banner", img_alt=post["title"])
     zh_stub = {"rel": post["rel"], "url": "/" + post["rel"], "name": post["title"], "kw": post["kw"]}
-    return make_page(site, zh_stub, "zh", title=post["seo_title"], desc=post["desc"], keywords=post["keywords"],
+    return _with_lastmod(make_page(site, zh_stub, "zh", title=post["seo_title"], desc=post["desc"], keywords=post["keywords"],
                      content=content, banner=banner, crumbs=crumbs, schema=schema, priority="0.6", changefreq="monthly",
-                     pair=None, og_type="article", og_image=post["cover"])
+                     pair=None, og_type="article", og_image=post["cover"]), post)
 
 
 def news_card_mini(p, lang="zh"):

@@ -20,7 +20,15 @@ import pages_core as PC
 import pages_tools as PT
 from templates import esc
 
-TODAY = "2026-12-27"
+def _today():
+    """构建日期：默认取北京时间当天（GitHub Actions 每日构建时 sitemap lastmod / generated_at 自动跟随）。"""
+    env = os.environ.get("SITE_TODAY")
+    if env:
+        return env
+    return (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).date().isoformat()
+
+
+TODAY = _today()
 
 
 def _font_path(name):
@@ -323,7 +331,7 @@ def write_sitemaps(site, out, all_pages):
             alts = (f'\n    <xhtml:link rel="alternate" hreflang="zh-CN" href="{url(zh_rel)}"/>'
                     f'\n    <xhtml:link rel="alternate" hreflang="en" href="{url(en_rel)}"/>'
                     f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{url(zh_rel)}"/>')
-        items.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{TODAY}</lastmod>\n    <changefreq>{p.get("changefreq","weekly")}</changefreq>\n    <priority>{p.get("priority","0.8")}</priority>{alts}\n  </url>')
+        items.append(f'  <url>\n    <loc>{loc}</loc>\n    <lastmod>{p.get("lastmod") or TODAY}</lastmod>\n    <changefreq>{p.get("changefreq","weekly")}</changefreq>\n    <priority>{p.get("priority","0.8")}</priority>{alts}\n  </url>')
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(items) + '\n</urlset>\n')
     open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write(xml)

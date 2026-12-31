@@ -23,6 +23,10 @@ CAT_MAP = {
     "A 原理认知": "principle", "原理认知": "principle", "选型计算": "selection", "方案设计": "solution",
     "施工安装": "installation", "运维排查": "ops", "产品对比": "selection", "行业应用": "application",
     "应用知识": "application", "认知": "principle", "选型": "selection", "运维": "ops",
+    # 批量产品词文章的 12 个分类（bulk_lib.CAT_SEG 口径）映射到列表筛选按钮
+    "选型指南": "selection", "线缆与距离": "selection", "方案对比": "solution", "设计规范": "solution",
+    "故障排查": "ops", "运维保养": "ops", "成本与报价": "selection", "案例复盘": "application",
+    "标准与认证": "principle", "能效与损耗": "principle", "趋势观察": "principle", "应用方案": "application",
 }
 
 
@@ -163,20 +167,23 @@ COVER_POOL = [D.SCENE["cabinet"], D.SCENE["row"], D.SCENE["montage"], D.CUT["co-
 
 
 def build_bulk_posts(site):
-    """由 bulk_plan_<key>.json 生成 5000 篇批量文章（正文确定性生成，不落大 JSON）。"""
+    """由 bulk_plan_<key>.json 生成批量产品词文章（10,000 篇计划由 kw_product.py 产出）。
+    正文确定性生成，不落大 JSON；相关文章取计划里相邻的 3 篇（同一产品词头聚集，内链更相关）。"""
     import bulk_lib
     plan = bulk_lib.load_plan(site["key"])
+    n = len(plan)
     posts = []
     for i, it in enumerate(plan):
         gen = bulk_lib.make_post(it, site)
+        related = [plan[(i + d) % n]["key"] for d in (1, 2, 3)] if n > 3 else []
         posts.append({
             "key": it["key"], "rel": f"news/{it['key']}/", "title": it["title"], "kw": it["kw"],
             "cat": CAT_MAP.get(it["cat"], "application"), "cat_zh": it["cat"], "date": it["date"],
             "excerpt": gen["excerpt"], "body": gen["body"], "faqs": gen["faqs"], "desc": gen["desc"],
-            "seo_title": (it["title"][:30] + "_" + site["short"] + "_能华")[:38],
-            "keywords": f"{it['kw']},{site['short']},{site['short_en']},远距离供电,能华机电",
+            "seo_title": (f"{it['kw']}_能华机电" if site["short"] in it["kw"] else f"{it['kw']}_{site['short']}_能华")[:38],
+            "keywords": ",".join(dict.fromkeys([it["kw"], site["short"], site["short_en"], "远程供电", "远距离供电", "能华机电"])),
             "cover": COVER_POOL[i % len(COVER_POOL)], "priority": 0.5, "read": "约 7 分钟",
-            "bulk": True,
+            "bulk": True, "related": related,
         })
     return posts
 
