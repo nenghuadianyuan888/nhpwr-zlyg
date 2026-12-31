@@ -20,6 +20,9 @@ COMPANY = {
     "founded": 2009,
     "staff": 120,
     "area": 8600,
+    # 站内询盘表单 → 直接发邮件：Web3Forms Access Key（绑定收件邮箱 18766446695@163.com，公开可嵌入网页）。
+    # 留空时表单回退为“打开访客本地邮件客户端”；填入 UUID 后改走 api.web3forms.com 直发邮箱。
+    "inquiry_access_key": "",
 }
 
 SITE_ORDER = ["zhiliu", "suidao", "gaosu", "cctv", "tongxin"]

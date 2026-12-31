@@ -782,10 +782,33 @@ def contact_page(site, zh, lang):
     return make_page(site, zh, lang, content=content, banner=banner, crumbs=[("Contact" if en else "联系我们", None)], schema=schema, priority="0.75")
 
 
+INQUIRY_ENDPOINT = "https://api.web3forms.com/submit"
+
+
+def inquiry_access_key():
+    """Web3Forms Access Key（表单收件邮箱 18766446695@163.com）。留空时回退为本地邮件客户端。"""
+    return (D.COMPANY.get("inquiry_access_key") or "").strip()
+
+
 def inquiry_form(en, site):
     product_opts = "".join(f'<option value="{esc(p["name_en"] if en else p["name"])}">{esc(p["name_en"] if en else p["name"])}</option>' for p in site["products"])
+    key = inquiry_access_key()
+    live = bool(key)
+    form_attr = f' action="{INQUIRY_ENDPOINT}" method="POST"' if live else ""
+    from_name = "NH POWER Website Inquiry" if en else "能华官网站内询盘"
+    subject = (f"[Website Inquiry] {site.get('name_en', '')}" if en else f"【官网询盘】{site.get('brand_zh') or site.get('name_zh') or '能华机电'}")
+    extra = ""
+    if live:
+        extra = (f'\n  <input type="hidden" name="access_key" value="{esc(key)}">'
+                 f'\n  <input type="hidden" name="from_name" value="{esc(from_name)}">'
+                 f'\n  <input type="hidden" name="subject" value="{esc(subject)}">'
+                 f'\n  <input type="checkbox" name="botcheck" class="hp-field" style="display:none !important" tabindex="-1" autocomplete="off" aria-hidden="true">')
+    if live:
+        note = ("Sent straight to " + D.COMPANY["email"] + " — an engineer replies within one business day." if en else "提交后直接发送至 " + D.COMPANY["email"] + "，工程师 1 个工作日内回复。")
+    else:
+        note = ("Static site: opens your email client; or call / WhatsApp us directly." if en else "静态站将打开邮件客户端发送；也可直接电话或微信联系。")
     return f'''
-<form class="inquiry-form" id="inquiryForm" novalidate>
+<form class="inquiry-form" id="inquiryForm" data-endpoint="{INQUIRY_ENDPOINT}"{form_attr} novalidate>{extra}
   <div class="form-grid">
     <label class="field"><span>{"Your name *" if en else "您的称呼 *"}</span><input name="name" type="text" autocomplete="name" placeholder="{"Mr / Ms / Company contact" if en else "先生/女士/公司对接人"}" required></label>
     <label class="field"><span>{"Phone / WeChat *" if en else "联系电话 / 微信 *"}</span><input name="phone" type="tel" autocomplete="tel" placeholder="{"Phone or WeChat ID" if en else "手机号或微信号"}" required></label>
@@ -798,7 +821,7 @@ def inquiry_form(en, site):
     <label class="field full"><span>{"WeChat / WhatsApp" if en else "微信 / WhatsApp"}</span><input name="im" type="text" placeholder="{"Optional" if en else "选填"}"></label>
   </div>
   <label class="consent"><input type="checkbox" name="consent" required> <span>{"I agree that my information will be used only to respond to this inquiry." if en else "我同意将信息用于本次询价沟通，并已阅读"}{" " if en else " "}<a href="{T.tpl(('en/' if en else '') + 'privacy/')}">{"Privacy Policy" if en else "隐私政策"}</a>{"." if en else "。"}</span></label>
-  <div class="form-actions"><button class="btn btn-primary" type="submit">{"Send inquiry" if en else "提交询价"}</button><span class="form-note">{"Static site: opens your email client; or call / WhatsApp us directly." if en else "静态站将打开邮件客户端发送；也可直接电话或微信联系。"}</span></div>
+  <div class="form-actions"><button class="btn btn-primary" type="submit">{"Send inquiry" if en else "提交询价"}</button><span class="form-note">{note}</span></div>
   <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
 </form>'''
 
@@ -810,7 +833,7 @@ def privacy_page(site, zh, lang):
 <h2>{'How we use information' if en else '信息使用方式'}</h2>
 <p>{'Inquiry information is used only to respond to your request, prepare a configuration proposal and follow up on project communication. We do not sell or rent personal information.' if en else '询价信息仅用于回复您的咨询、准备配置方案与后续项目沟通；我们不会出售或出租个人信息。'}</p>
 <h2>{'Forms and email' if en else '表单与邮件'}</h2>
-<p>{'The inquiry form opens your local email client and sends the message to ' + D.COMPANY['email'] + '. Nothing is stored on this static website.' if en else '在线询价表单通过您的本地邮件客户端发送至 ' + D.COMPANY['email'] + '，本静态网站不存储表单内容。'}</p>
+<p>{('The inquiry form is delivered to ' + D.COMPANY['email'] + ' through a third-party form relay (Web3Forms); nothing is stored on this static website.' if inquiry_access_key() else 'The inquiry form opens your local email client and sends the message to ' + D.COMPANY['email'] + '. Nothing is stored on this static website.') if en else ('在线询价表单经第三方表单转发服务 Web3Forms 直接发送至 ' + D.COMPANY['email'] + '，本静态网站不存储表单内容。' if inquiry_access_key() else '在线询价表单通过您的本地邮件客户端发送至 ' + D.COMPANY['email'] + '，本静态网站不存储表单内容。')}</p>
 <h2>{'Analytics and logs' if en else '访问统计与日志'}</h2>
 <p>{'Like most websites, the hosting provider may keep basic access logs (IP address, browser type, requested page) for security and performance. We do not use them to identify individuals.' if en else '与多数网站一样，托管服务商可能保留基本访问日志（IP 地址、浏览器类型、访问页面）用于安全与性能分析，不用于识别个人身份。'}</p>
 <h2>{'Contact' if en else '联系我们'}</h2>

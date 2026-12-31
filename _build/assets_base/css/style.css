@@ -966,3 +966,5 @@ button{cursor:pointer}
 
 /* 文章导语 */
 .article-lead{font-size:16px;line-height:1.9;color:#2b3b52;background:#f4f8fd;border-left:3px solid #0b5fa5;border-radius:0 8px 8px 0;padding:14px 16px;margin:0 0 18px}
+
+.inquiry-form .btn[disabled]{opacity:.65;cursor:wait}

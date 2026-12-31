@@ -361,3 +361,4 @@ a:hover{color:var(--blue)}
   .banner-copy h1{font-size:30px}
   .page-banner{min-height:250px}
 }
+.inquiry-form .btn[disabled]{opacity:.65;cursor:wait}
