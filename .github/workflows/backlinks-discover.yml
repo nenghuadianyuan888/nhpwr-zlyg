@@ -1,0 +1,58 @@
+name: Auto-discover new backlink directories
+
+# 每天北京时间 10:30（UTC 02:30）自动探测新的免登录外链目录站：
+# 抓公开「目录提交站清单」页 → 提取新域名 → 探测首页/常见提交路径/站内 submit 链接是否有 URL 字段且无验证码
+# → 确认可用的按 d_<slug> 追加到 _backlinks/backlinks.py 的 TARGETS 末尾（每轮最多 15 个）→ 提交回 main。
+# 新目标当天起进入 daily-backlinks.yml 的提交队列；已探测过的域名记在 _backlinks/logs/discover_seen.json 不重复探测。
+on:
+  schedule:
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backlinks-discover-zlyg
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install --quiet requests beautifulsoup4
+
+      - name: Probe and append new directory targets
+        run: |
+          set -o pipefail
+          python3 _backlinks/discover_dirs.py --max-add 15 | tee "_backlinks/logs/discover_$(date +%F).log"
+
+      - name: Validate and commit
+        run: |
+          python3 -c "import ast,sys; ast.parse(open('_backlinks/backlinks.py',encoding='utf-8').read()); print('backlinks.py syntax OK')"
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add _backlinks/backlinks.py _backlinks/logs/discover_seen.json _backlinks/logs/discover_*.log
+          if git diff --cached --quiet; then
+            echo "no new targets"
+          else
+            git commit -m "seo(backlinks): $(date +%F) auto-discovered new directory targets"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

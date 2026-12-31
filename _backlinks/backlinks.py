@@ -433,6 +433,17 @@ TARGETS = [
     {"key": "n3_utilo_io", "name": "utilo.io", "target": "https://utilo.io/submit", "kind": "generic"},
     {"key": "n3_yo_directory", "name": "yo.directory", "target": "https://yo.directory/new", "kind": "generic"},
     {"key": "n3_zoipi_com", "name": "zoipi.com", "target": "https://zoipi.com/submit", "kind": "generic"},
+    {"key": "d_9sites_net", "name": "9sites.net", "target": "https://9sites.net/addurl.php", "kind": "generic"},
+    {"key": "d_activesearchresults_com", "name": "activesearchresults.com", "target": "https://activesearchresults.com/addwebsite.php", "kind": "generic"},
+    {"key": "d_aitoolmix_com", "name": "aitoolmix.com", "target": "https://aitoolmix.com/", "kind": "generic"},
+    {"key": "d_avivadirectory_com", "name": "avivadirectory.com", "target": "https://avivadirectory.com/submit.php", "kind": "generic"},
+    {"key": "d_bloghints_com", "name": "bloghints.com", "target": "https://bloghints.com/", "kind": "generic"},
+    {"key": "d_futureaitoolbox_com", "name": "futureaitoolbox.com", "target": "https://futureaitoolbox.com/new-tool-form/", "kind": "generic"},
+    {"key": "d_joeant_com", "name": "joeant.com", "target": "http://joeant.com/DIR/add_URL/25000", "kind": "generic"},
+    {"key": "d_promoteindex_com", "name": "promoteindex.com", "target": "https://promoteindex.com/skills/submit", "kind": "generic"},
+    {"key": "d_thecompanyindex_com", "name": "thecompanyindex.com", "target": "https://thecompanyindex.com/add", "kind": "generic"},
+    {"key": "d_thedevtoolsindex_com", "name": "thedevtoolsindex.com", "target": "https://thedevtoolsindex.com/submit/", "kind": "generic"},
+    {"key": "d_vouchdex_com", "name": "vouchdex.com", "target": "https://vouchdex.com/", "kind": "generic"},
 ]
 
 def now_iso():
