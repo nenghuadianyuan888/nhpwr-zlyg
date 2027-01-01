@@ -1,21 +1,25 @@
 name: API backlinks publish
 
 # 每天北京时间 11:10（UTC 03:10）通过公开内容发布 API 匿名发布含本站链接的文章页：
-# telegra.ph / graph.org / glanote.com / write.as / rentry.co，每个平台每次 --per-platform 篇（默认 2）。
-# 发布记录（平台、URL、关键词）写入 _backlinks/logs/api_publish_state.json 并提交回 main。
+# telegra.ph / graph.org / glanote.com / rentry.co，份额由 inputs.quota 决定（默认 telegraph=60,graphorg=60,glanote=8,rentry=5）。
+# 关键词来自 _backlinks/api_kw_<site>.json（10000 条产品词库），已用词不重复；记录写入 _backlinks/logs/api_publish_state.json 并提交回 main。
 on:
   schedule:
     - cron: '10 3 * * *'
   workflow_dispatch:
     inputs:
-      per_platform:
-        description: "每个平台本次发几篇"
+      quota:
+        description: "各平台本次份额，如 telegraph=60,graphorg=60,glanote=8,rentry=5"
+        required: false
+        default: "telegraph=60,graphorg=60,glanote=8,rentry=5"
+      workers:
+        description: "telegraph/graph.org 并发线程数"
         required: false
         default: "4"
-      platforms:
-        description: "平台列表，逗号分隔"
+      docs:
+        description: "本次最多处理关键词数（0=按份额自动）"
         required: false
-        default: "telegraph,graphorg,glanote,rentry"
+        default: "0"
 
 permissions:
   contents: write
@@ -30,7 +34,7 @@ env:
 jobs:
   api_publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,11 +50,12 @@ jobs:
 
       - name: Publish backlink pages via public APIs
         env:
-          PER: ${{ github.event.inputs.per_platform || '4' }}
-          PLATS: ${{ github.event.inputs.platforms || 'telegraph,graphorg,glanote,rentry' }}
+          QUOTA: ${{ github.event.inputs.quota || 'telegraph=60,graphorg=60,glanote=8,rentry=5' }}
+          WORKERS: ${{ github.event.inputs.workers || '4' }}
+          DOCS: ${{ github.event.inputs.docs || '0' }}
         run: |
           set -o pipefail
-          python3 _backlinks/api_publish.py --per-platform "$PER" --platforms "$PLATS" 2>&1 | tee "_backlinks/logs/api_publish_$(date +%F).log"
+          python3 _backlinks/api_publish.py --quota "$QUOTA" --workers "$WORKERS" --docs "$DOCS" 2>&1 | tee "_backlinks/logs/api_publish_$(date +%F_%H%M).log"
 
       - name: Commit state back to main
         if: always()
@@ -62,6 +67,8 @@ jobs:
             echo "no state change"
           else
             git commit -m "seo(api-backlinks): $(date +%F) publish via public content APIs"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin HEAD:main && break
+              sleep 3
+            done
           fi
