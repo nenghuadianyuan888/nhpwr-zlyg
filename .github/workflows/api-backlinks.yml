@@ -1,0 +1,67 @@
+name: API backlinks publish
+
+# 每天北京时间 11:10（UTC 03:10）通过公开内容发布 API 匿名发布含本站链接的文章页：
+# telegra.ph / graph.org / glanote.com / write.as / rentry.co，每个平台每次 --per-platform 篇（默认 2）。
+# 发布记录（平台、URL、关键词）写入 _backlinks/logs/api_publish_state.json 并提交回 main。
+on:
+  schedule:
+    - cron: '10 3 * * *'
+  workflow_dispatch:
+    inputs:
+      per_platform:
+        description: "每个平台本次发几篇"
+        required: false
+        default: "2"
+      platforms:
+        description: "平台列表，逗号分隔"
+        required: false
+        default: "telegraph,graphorg,glanote,writeas,rentry"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: api-backlinks-zlyg
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+
+jobs:
+  api_publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install --quiet requests
+
+      - name: Publish backlink pages via public APIs
+        env:
+          PER: ${{ github.event.inputs.per_platform || '2' }}
+          PLATS: ${{ github.event.inputs.platforms || 'telegraph,graphorg,glanote,writeas,rentry' }}
+        run: |
+          set -o pipefail
+          python3 _backlinks/api_publish.py --per-platform "$PER" --platforms "$PLATS" 2>&1 | tee "_backlinks/logs/api_publish_$(date +%F).log"
+
+      - name: Commit state back to main
+        if: always()
+        run: |
+          git config user.name "nhpwr-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add _backlinks/logs/api_publish_state.json _backlinks/logs/api_publish_*.log 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no state change"
+          else
+            git commit -m "seo(api-backlinks): $(date +%F) publish via public content APIs"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
