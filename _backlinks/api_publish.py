@@ -183,30 +183,79 @@ def to_telegraph(doc):
 
 
 # ---------------------------------------------------------------- platforms
-def get_account(state, platform, site):
-    acc = state.setdefault("accounts", {}).get(platform)
-    if acc and acc.get("token"):
-        return acc["token"]
-    api = "https://api.telegra.ph" if platform == "telegraph" else "https://api.graph.org"
-    r = requests.get(api + "/createAccount", params={
-        "short_name": ("nhpwr" + site["key"])[:32],
-        "author_name": site["name"][:64]}, headers=UA, timeout=25)
-    j = r.json()
-    if not j.get("ok"):
-        raise RuntimeError("createAccount failed: %s" % str(j)[:200])
-    tok = j["result"]["access_token"]
-    with LOCK:
-        state.setdefault("accounts", {})[platform] = {"token": tok, "at": now()}
-    save_state(state)
-    return tok
+MAX_ACCOUNTS = 40
+
+
+class AccountPool:
+    """Telegraph / graph.org 账号池：单账号 FLOOD_WAIT 长达 10 分钟，故按账号轮换 + 遇洪泛即冷却换号 + 不足时自动 createAccount。"""
+
+    def __init__(self, state, platform, site):
+        self.state = state
+        self.platform = platform
+        self.site = site
+        self.lock = threading.Lock()
+        acc = state.setdefault("accounts", {}).setdefault(platform, {})
+        toks = acc.get("tokens")
+        if not toks:
+            toks = []
+            if acc.get("token"):
+                toks.append({"token": acc["token"], "cool_until": 0, "used": 0})
+            acc["tokens"] = toks
+            acc.pop("token", None)
+
+    def _api(self):
+        return "https://api.telegra.ph" if self.platform == "telegraph" else "https://api.graph.org"
+
+    def _new_account(self):
+        r = requests.get(self._api() + "/createAccount", params={
+            "short_name": ("nhpwr" + self.site["key"])[:32],
+            "author_name": self.site["name"][:64]}, headers=UA, timeout=25)
+        j = r.json()
+        if not j.get("ok"):
+            raise RuntimeError("RATE_LIMIT createAccount failed: %s" % str(j)[:150])
+        entry = {"token": j["result"]["access_token"], "cool_until": 0, "used": 0}
+        self.state["accounts"][self.platform]["tokens"].append(entry)
+        return entry
+
+    def acquire(self, max_wait=600):
+        t0 = time.time()
+        while True:
+            with self.lock:
+                toks = self.state["accounts"][self.platform]["tokens"]
+                nowt = time.time()
+                avail = [x for x in toks if x.get("cool_until", 0) <= nowt]
+                if avail:
+                    return min(avail, key=lambda x: x.get("used", 0))
+                if len(toks) < MAX_ACCOUNTS:
+                    return self._new_account()
+                wait = min(min(x["cool_until"] for x in toks) - nowt, 15)
+            if time.time() - t0 > max_wait:
+                raise RuntimeError("RATE_LIMIT all telegraph accounts cooling")
+            time.sleep(max(1, wait))
+
+    def flood(self, entry, secs):
+        with self.lock:
+            entry["cool_until"] = time.time() + min(secs + 2, 1200)
+
+
+POOLS = {}
+
+
+def get_pool(state, platform, site):
+    k = (site["key"], platform)
+    if k not in POOLS:
+        POOLS[k] = AccountPool(state, platform, site)
+    return POOLS[k]
 
 
 def publish_telegraph(state, site, doc, platform):
     api = "https://api.telegra.ph" if platform == "telegraph" else "https://api.graph.org"
-    tok = get_account(state, platform, site)
-    for attempt in range(3):
+    pool = get_pool(state, platform, site)
+    last = ""
+    for attempt in range(6):
+        entry = pool.acquire()
         r = requests.post(api + "/createPage", data={
-            "access_token": tok,
+            "access_token": entry["token"],
             "title": doc["title"][:128],
             "author_name": site["name"][:64],
             "content": json.dumps(to_telegraph(doc), ensure_ascii=False),
@@ -215,16 +264,20 @@ def publish_telegraph(state, site, doc, platform):
         try:
             j = r.json()
         except Exception:
-            raise RuntimeError("createPage HTTP %s: %s" % (r.status_code, r.text[:120]))
+            last = "createPage HTTP %s: %s" % (r.status_code, r.text[:120])
+            continue
         if j.get("ok"):
+            with pool.lock:
+                entry["used"] = entry.get("used", 0) + 1
             return j["result"]["url"]
         s = str(j)
         m = re.search(r"FLOOD_WAIT_(\d+)", s)
-        if m and attempt < 2:
-            time.sleep(min(int(m.group(1)) + 1, 20))
+        if m:
+            pool.flood(entry, int(m.group(1)))
+            last = s[:160]
             continue
         raise RuntimeError("createPage failed: %s" % s[:200])
-    raise RuntimeError("createPage flood wait exhausted")
+    raise RuntimeError("RATE_LIMIT createPage attempts exhausted: %s" % last)
 
 
 def publish_glanote(state, site, doc, platform):
