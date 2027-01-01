@@ -444,6 +444,42 @@ TARGETS = [
     {"key": "d_thecompanyindex_com", "name": "thecompanyindex.com", "target": "https://thecompanyindex.com/add", "kind": "generic"},
     {"key": "d_thedevtoolsindex_com", "name": "thedevtoolsindex.com", "target": "https://thedevtoolsindex.com/submit/", "kind": "generic"},
     {"key": "d_vouchdex_com", "name": "vouchdex.com", "target": "https://vouchdex.com/", "kind": "generic"},
+    {"key": "e_d_i_r_com", "name": "d-i-r.com", "target": "https://d-i-r.com/submit.php", "kind": "generic"},
+    {"key": "e_aicompare_to", "name": "aicompare.to", "target": "https://aicompare.to/submit", "kind": "generic"},
+    {"key": "e_ainavdir_com", "name": "ainavdir.com", "target": "https://ainavdir.com/submit", "kind": "generic"},
+    {"key": "e_aishortcutlab_com", "name": "aishortcutlab.com", "target": "https://aishortcutlab.com/submit-tool", "kind": "generic"},
+    {"key": "e_ainavbar_ai", "name": "ainavbar.ai", "target": "https://ainavbar.ai/submit", "kind": "generic"},
+    {"key": "e_aitrustlist_com", "name": "aitrustlist.com", "target": "https://aitrustlist.com/submit", "kind": "generic"},
+    {"key": "e_aitoolshotlist_com", "name": "aitoolshotlist.com", "target": "https://aitoolshotlist.com/submit-a-tool/", "kind": "generic"},
+    {"key": "e_aitoolsbox_com", "name": "aitoolsbox.com", "target": "https://aitoolsbox.com/submit-tool/", "kind": "generic"},
+    {"key": "e_boilerplates_directory", "name": "boilerplates.directory", "target": "https://boilerplates.directory/", "kind": "generic"},
+    {"key": "e_bestaitool_co", "name": "bestaitool.co", "target": "https://bestaitool.co/submit", "kind": "generic"},
+    {"key": "e_aitools_sh", "name": "aitools.sh", "target": "https://aitools.sh/submit-a-tool/", "kind": "generic"},
+    {"key": "e_dotprotools_com", "name": "dotprotools.com", "target": "https://dotprotools.com/submit-your-tool", "kind": "generic"},
+    {"key": "e_directory_index_com", "name": "directory-index.com", "target": "https://directory-index.com/", "kind": "generic"},
+    {"key": "e_electraindex_com", "name": "electraindex.com", "target": "https://electraindex.com/submit", "kind": "generic"},
+    {"key": "e_informationcrawler_com", "name": "informationcrawler.com", "target": "https://informationcrawler.com/submit.php", "kind": "generic"},
+    {"key": "e_jeetro_com", "name": "jeetro.com", "target": "https://jeetro.com/submit-tool.php", "kind": "generic"},
+    {"key": "e_launchpedia_co", "name": "launchpedia.co", "target": "https://launchpedia.co/submit", "kind": "generic"},
+    {"key": "e_linkwith_us", "name": "linkwith.us", "target": "https://linkwith.us/submit-website", "kind": "generic"},
+    {"key": "e_madewithbolt_com", "name": "madewithbolt.com", "target": "https://madewithbolt.com/submit-project", "kind": "generic"},
+    {"key": "e_mcpcollection_com", "name": "mcpcollection.com", "target": "https://mcpcollection.com/submit", "kind": "generic"},
+    {"key": "e_newtools_site", "name": "newtools.site", "target": "https://newtools.site/submit", "kind": "generic"},
+    {"key": "e_niceoneilike_com", "name": "niceoneilike.com", "target": "https://niceoneilike.com/website-submission/", "kind": "generic"},
+    {"key": "e_payonceuseforever_io", "name": "payonceuseforever.io", "target": "https://payonceuseforever.io/submit", "kind": "generic"},
+    {"key": "e_playdlegames_com", "name": "playdlegames.com", "target": "https://playdlegames.com/submit", "kind": "generic"},
+    {"key": "e_pz_ai_com", "name": "pz-ai.com", "target": "https://pz-ai.com/submit", "kind": "generic"},
+    {"key": "e_pwa_directory", "name": "pwa.directory", "target": "https://pwa.directory/", "kind": "generic"},
+    {"key": "e_spacebandits_io", "name": "spacebandits.io", "target": "https://spacebandits.io/submit", "kind": "generic"},
+    {"key": "e_tap4_ai", "name": "tap4.ai", "target": "https://tap4.ai/submit/", "kind": "generic"},
+    {"key": "e_switchtools_io", "name": "switchtools.io", "target": "https://switchtools.io/submit", "kind": "generic"},
+    {"key": "e_toolbird_com", "name": "toolbird.com", "target": "https://toolbird.com/submit", "kind": "generic"},
+    {"key": "e_toollions_com", "name": "toollions.com", "target": "https://toollions.com/submit-tool/", "kind": "generic"},
+    {"key": "e_topmusic_co", "name": "topmusic.co", "target": "https://topmusic.co/", "kind": "generic"},
+    {"key": "e_topgrowthmarketing_com", "name": "topgrowthmarketing.com", "target": "https://topgrowthmarketing.com/", "kind": "generic"},
+    {"key": "e_topaitools_net", "name": "topaitools.net", "target": "https://topaitools.net/submit", "kind": "generic"},
+    {"key": "e_vaultrai_com", "name": "vaultrai.com", "target": "https://vaultrai.com/submit-tool/", "kind": "generic"},
+    {"key": "e_weirdwebtools_com", "name": "weirdwebtools.com", "target": "https://weirdwebtools.com/submit", "kind": "generic"},
 ]
 
 def now_iso():
@@ -905,6 +941,9 @@ def try_generic(entry, timeout=25):
         break
     if best is None:
         return {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单"}
+    _names = [(e.get("name") or "").lower() for e in best.find_all(["input", "textarea"])]
+    if "comment" in _names or "comment_post_id" in _names or "wp-comments" in (best.get("action") or "").lower():
+        return {"status": "skipped", "detail": "博客评论表单，不是目录收录，跳过"}
     form_text = str(best)
     if CAPTCHA_RE.search(form_text) or "g-recaptcha" in form_text or "cf-turnstile" in form_text or "h-captcha" in form_text:
         return {"status": "skipped", "detail": "表单含验证码，跳过"}

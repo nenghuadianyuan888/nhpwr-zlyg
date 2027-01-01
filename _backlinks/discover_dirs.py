@@ -106,6 +106,9 @@ def has_url_form(html_text):
             continue
         if any((e.get("type") or "").lower() == "password" for e in fields):
             continue
+        _nm = [(e.get("name") or "").lower() for e in fields]
+        if "comment" in _nm or "comment_post_id" in _nm or "wp-comments" in (f.get("action") or "").lower():
+            continue  # 博客评论表单，不是目录收录
         for e in fields:
             typ = (e.get("type") or "text").lower()
             nm = " ".join([e.get("name") or "", e.get("id") or "", e.get("placeholder") or ""])
