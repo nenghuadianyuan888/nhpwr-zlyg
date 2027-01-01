@@ -129,6 +129,14 @@
    "title": "治安卡口750V直流远供电源装置｜厂家_价格_型号大全",
    "at": "2027-01-01T08:11:55+08:00",
    "site": "zlyg"
+  },
+  {
+   "platform": "rentry",
+   "url": "https://rentry.co/nhpwr-zlyg-2871570",
+   "kw": "ETC门架400V直流远供降压电源",
+   "title": "ETC门架400V直流远供降压电源｜厂家报价与选型参数",
+   "at": "2027-01-01T08:12:27+08:00",
+   "site": "zlyg"
   }
  ],
  "used_titles": [
@@ -146,7 +154,8 @@
   "水利泵站660V远程供电电源",
   "地铁隧道660V直流远供系统",
   "机场高压直流远供系统安装",
-  "治安卡口750V直流远供电源装置"
+  "治安卡口750V直流远供电源装置",
+  "ETC门架400V直流远供降压电源"
  ],
  "platform_status": {
   "telegraph": {
@@ -167,9 +176,8 @@
    "err": "write.as no slug: {'code': 201, 'data': {'id': 'contentisblocked', 'slug': None, 'appearance': 'sans', 'language': '', 'rtl': False, 'type': None, 'created': '0001-01-01T00:00:00Z', 'updated': '0001-0"
   },
   "rentry": {
-   "ok": false,
-   "at": "2027-01-01T08:09:58+08:00",
-   "err": "rentry failed: {'status': '400', 'content': 'Invalid data', 'errors': 'This field is required.'}"
+   "ok": true,
+   "at": "2027-01-01T08:12:27+08:00"
   }
  }
 }
