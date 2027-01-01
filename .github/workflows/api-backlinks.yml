@@ -15,7 +15,7 @@ on:
       platforms:
         description: "平台列表，逗号分隔"
         required: false
-        default: "telegraph,graphorg,glanote"
+        default: "telegraph,graphorg,glanote,rentry"
 
 permissions:
   contents: write
@@ -47,7 +47,7 @@ jobs:
       - name: Publish backlink pages via public APIs
         env:
           PER: ${{ github.event.inputs.per_platform || '4' }}
-          PLATS: ${{ github.event.inputs.platforms || 'telegraph,graphorg,glanote' }}
+          PLATS: ${{ github.event.inputs.platforms || 'telegraph,graphorg,glanote,rentry' }}
         run: |
           set -o pipefail
           python3 _backlinks/api_publish.py --per-platform "$PER" --platforms "$PLATS" 2>&1 | tee "_backlinks/logs/api_publish_$(date +%F).log"

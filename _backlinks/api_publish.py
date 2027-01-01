@@ -290,7 +290,7 @@ PLATFORMS = {
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-platform", type=int, default=2, help="每个平台本次最多新发几篇")
-    ap.add_argument("--platforms", default="telegraph,graphorg,glanote")
+    ap.add_argument("--platforms", default="telegraph,graphorg,glanote,rentry")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
