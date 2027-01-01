@@ -1,0 +1,67 @@
+{
+ "accounts": {
+  "telegraph": {
+   "token": "6e93327309b2bdd162877980117d5b2a7d62b27382b91437f12ee6104a8f",
+   "at": "2027-01-01T08:09:48+08:00"
+  },
+  "graphorg": {
+   "token": "2d8ff2db2826f91343133d4176b3e519a043263743ded655cde7f7f5b6a4",
+   "at": "2027-01-01T08:09:51+08:00"
+  }
+ },
+ "published": [
+  {
+   "platform": "telegraph",
+   "url": "https://telegra.ph/森林防火直流远供系统选型规格书与应用场景-01-01",
+   "kw": "森林防火直流远供系统选型",
+   "title": "森林防火直流远供系统选型｜规格书与应用场景",
+   "at": "2027-01-01T08:09:48+08:00",
+   "site": "zlyg"
+  },
+  {
+   "platform": "graphorg",
+   "url": "https://graph.org/森林防火直流远供系统选型规格书与应用场景-01-01-2",
+   "kw": "森林防火直流远供系统选型",
+   "title": "森林防火直流远供系统选型｜规格书与应用场景",
+   "at": "2027-01-01T08:09:52+08:00",
+   "site": "zlyg"
+  },
+  {
+   "platform": "glanote",
+   "url": "https://glanote.com/03db4f",
+   "kw": "森林防火直流远供系统选型",
+   "title": "森林防火直流远供系统选型｜规格书与应用场景",
+   "at": "2027-01-01T08:09:55+08:00",
+   "site": "zlyg"
+  }
+ ],
+ "used_titles": [
+  "森林防火直流远供系统选型",
+  "森林防火直流远供系统选型",
+  "森林防火直流远供系统选型"
+ ],
+ "platform_status": {
+  "telegraph": {
+   "ok": true,
+   "at": "2027-01-01T08:09:48+08:00"
+  },
+  "graphorg": {
+   "ok": true,
+   "at": "2027-01-01T08:09:52+08:00"
+  },
+  "glanote": {
+   "ok": true,
+   "at": "2027-01-01T08:09:55+08:00"
+  },
+  "writeas": {
+   "ok": false,
+   "at": "2027-01-01T08:09:58+08:00",
+   "err": "write.as no slug: {'code': 201, 'data': {'id': 'contentisblocked', 'slug': None, 'appearance': 'sans', 'language': '', 'rtl': False, 'type': None, 'created': '0001-01-01T00:00:00Z', 'updated': '0001-0"
+  },
+  "rentry": {
+   "ok": false,
+   "at": "2027-01-01T08:09:58+08:00",
+   "err": "rentry failed: {'status': '400', 'content': 'Invalid data', 'errors': 'This field is required.'}"
+  }
+ }
+}

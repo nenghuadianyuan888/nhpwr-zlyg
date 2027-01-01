@@ -1,0 +1,7 @@
+[api] site=zlyg pool=2010 used=0 picked=2
+[api] OK  telegraph 森林防火直流远供系统选型｜规格书与应用场景 -> https://telegra.ph/森林防火直流远供系统选型规格书与应用场景-01-01
+[api] OK  graphorg 森林防火直流远供系统选型｜规格书与应用场景 -> https://graph.org/森林防火直流远供系统选型规格书与应用场景-01-01-2
+[api] OK  glanote 森林防火直流远供系统选型｜规格书与应用场景 -> https://glanote.com/03db4f
+[api] ERR writeas: write.as no slug: {'code': 201, 'data': {'id': 'contentisblocked', 'slug': None, 'appearance': 'sans', 'language': '', 'rtl': False, 'type': None, 'created': '0001-01-01T00:00:00Z', 'updated': '0001-0
+[api] ERR rentry: rentry failed: {'status': '400', 'content': 'Invalid data', 'errors': 'This field is required.'}
+[api] done, total published=3
