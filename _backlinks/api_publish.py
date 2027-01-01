@@ -246,7 +246,8 @@ def publish_writeas(state, site, doc, platform):
 def publish_rentry(state, site, doc, platform):
     s = requests.Session()
     s.headers.update(UA)
-    r0 = s.get("https://rentry.co/", timeout=25)
+    host = "https://rentry.co"
+    r0 = s.get(host + "/", timeout=25)
     csrf = s.cookies.get("csrftoken") or ""
     if not csrf:
         m = re.search(r'name="csrfmiddlewaretoken" value="([^"]+)"', r0.text or "")
@@ -254,16 +255,26 @@ def publish_rentry(state, site, doc, platform):
     if not csrf:
         raise RuntimeError("rentry csrf not found (HTTP %s)" % r0.status_code)
     slug = "nhpwr-%s-%s" % (site["key"], random.randint(10 ** 6, 10 ** 7 - 1))
-    r = s.post("https://rentry.co/api/new", json={"csrfmiddlewaretoken": csrf, "url": slug,
-                                                  "edit_code": "nhpwr%s%d" % (site["key"], random.randint(1000, 9999)),
-                                                  "text": to_markdown(doc)},
-               headers={"Referer": "https://rentry.co/", "Origin": "https://rentry.co"}, timeout=30)
+    code = "nhpwr%s%d" % (site["key"], random.randint(100000, 999999))
+    md = to_markdown(doc)
+    hdr = {"Referer": host + "/", "Origin": host, "X-CSRFToken": csrf}
+    # 先 JSON，失败改表单编码
+    r = s.post(host + "/api/new", json={"csrfmiddlewaretoken": csrf, "url": slug, "edit_code": code, "text": md},
+               headers=hdr, timeout=30)
     try:
         j = r.json()
     except Exception:
-        raise RuntimeError("rentry HTTP %s: %s" % (r.status_code, r.text[:200]))
-    if str(j.get("status")) not in ("200", "201") and not j.get("url"):
-        raise RuntimeError("rentry failed: %s" % str(j)[:200])
+        j = None
+    if not (j and (str(j.get("status")) in ("200", "201") or j.get("url"))):
+        r2 = s.post(host + "/api/new", data={"csrfmiddlewaretoken": csrf, "url": slug, "edit_code": code, "text": md},
+                    headers=hdr, timeout=30)
+        try:
+            j2 = r2.json()
+        except Exception:
+            j2 = None
+        if j2 and (str(j2.get("status")) in ("200", "201") or j2.get("url")):
+            return j2.get("url") or ("https://rentry.co/%s" % slug)
+        raise RuntimeError("rentry json=%s / form=%s" % (str(j)[:150], (r2.text or "")[:150]))
     return j.get("url") or ("https://rentry.co/%s" % slug)
 
 
@@ -279,7 +290,7 @@ PLATFORMS = {
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-platform", type=int, default=2, help="每个平台本次最多新发几篇")
-    ap.add_argument("--platforms", default="telegraph,graphorg,glanote,writeas,rentry")
+    ap.add_argument("--platforms", default="telegraph,graphorg,glanote")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
