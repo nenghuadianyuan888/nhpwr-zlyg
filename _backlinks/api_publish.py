@@ -30,6 +30,7 @@ REPO = os.path.dirname(HERE)
 STATE = os.path.join(HERE, "logs", "api_publish_state.json")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
 LOCK = threading.Lock()
+GIT_LOCK = threading.Lock()
 
 
 def now():
@@ -51,6 +52,30 @@ def save_state(st):
         with open(tmp, "w", encoding="utf-8") as f:
             json.dump(st, f, ensure_ascii=False, indent=1)
         os.replace(tmp, STATE)
+
+
+def git_commit_state(msg):
+    """把 state 与日志提交回 main（尽力而为，失败不影响发布）。"""
+    if not GIT_LOCK.acquire(timeout=90):
+        return False
+    try:
+        import subprocess
+        cmds = [
+            ["git", "add", "_backlinks/logs/api_publish_state.json", "_backlinks/logs"],
+            ["git", "commit", "-q", "-m", msg],
+            ["git", "pull", "-q", "--rebase", "origin", "main"],
+            ["git", "push", "-q", "origin", "HEAD:main"],
+        ]
+        for c in cmds:
+            r = subprocess.run(c, cwd=REPO, capture_output=True, text=True, timeout=120)
+            if c[1] == "commit" and r.returncode != 0:
+                return False
+        return True
+    except Exception as e:
+        print("[api] git commit failed:", str(e)[:120], flush=True)
+        return False
+    finally:
+        GIT_LOCK.release()
 
 
 # ---------------------------------------------------------------- site data
@@ -179,7 +204,7 @@ def get_account(state, platform, site):
 def publish_telegraph(state, site, doc, platform):
     api = "https://api.telegra.ph" if platform == "telegraph" else "https://api.graph.org"
     tok = get_account(state, platform, site)
-    for attempt in range(4):
+    for attempt in range(3):
         r = requests.post(api + "/createPage", data={
             "access_token": tok,
             "title": doc["title"][:128],
@@ -195,8 +220,8 @@ def publish_telegraph(state, site, doc, platform):
             return j["result"]["url"]
         s = str(j)
         m = re.search(r"FLOOD_WAIT_(\d+)", s)
-        if m and attempt < 3:
-            time.sleep(min(int(m.group(1)) + 1, 90))
+        if m and attempt < 2:
+            time.sleep(min(int(m.group(1)) + 1, 20))
             continue
         raise RuntimeError("createPage failed: %s" % s[:200])
     raise RuntimeError("createPage flood wait exhausted")
@@ -273,7 +298,9 @@ def main():
     ap.add_argument("--workers", type=int, default=4, help="每个平台的并发线程数（telegraph/graph.org 用 4-6，glanote/rentry 用 1）")
     ap.add_argument("--docs", type=int, default=0, help="本次最多处理多少个关键词（默认=各平台最大份额）")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--max-seconds", type=int, default=2700, help="本次运行最长时间预算（秒），到点后保存并退出")
     args = ap.parse_args()
+    t_start = time.time()
 
     quota = {}
     if args.quota:
@@ -312,7 +339,8 @@ def main():
         stop = threading.Event()
 
         def job(d):
-            if stop.is_set():
+            if stop.is_set() or time.time() - t_start > args.max_seconds:
+                stop.set()
                 return
             try:
                 url = fn(state, site, d, pname)
@@ -320,7 +348,10 @@ def main():
                     published.append({"platform": pname, "url": url, "kw": d["kw"], "title": d["title"], "at": now(), "site": site["key"]})
                     state.setdefault("used_titles", []).append(d["kw"])
                     state.setdefault("platform_status", {})[pname] = {"ok": True, "at": now()}
+                    n_pub = len(published)
                 print("[api] OK  %s %s -> %s" % (pname, d["title"][:24], url), flush=True)
+                if n_pub and n_pub % 40 == 0:
+                    git_commit_state("seo(api-backlinks): progress %d pages (%s)" % (n_pub, pname))
             except Exception as e:
                 msg = str(e)[:200]
                 print("[api] ERR %s: %s" % (pname, msg), flush=True)
@@ -334,8 +365,9 @@ def main():
         with cf.ThreadPoolExecutor(max_workers=workers) as ex:
             list(ex.map(job, todo))
         print("[api] platform=%s done, total_published=%d quota=%s" % (pname, len(published), quota), flush=True)
+        git_commit_state("seo(api-backlinks): %s platform done, total %d" % (pname, len(published)))
         if stop.is_set():
-            print("[api] platform=%s rate-limited, stop this platform" % pname, flush=True)
+            print("[api] platform=%s stopped (rate-limited or time budget), stop" % pname, flush=True)
 
     save_state(state)
     print("[api] run finished, total published=%d" % len(published))
