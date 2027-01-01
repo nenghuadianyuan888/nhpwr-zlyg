@@ -1,7 +1,7 @@
 name: API backlinks publish
 
 # 每天北京时间 11:10（UTC 03:10）通过公开内容发布 API 匿名发布含本站链接的文章页：
-# telegra.ph / graph.org / glanote.com / rentry.co，份额由 inputs.quota 决定（默认 telegraph=60,graphorg=60,glanote=8,rentry=5）。
+# telegra.ph / graph.org / glanote.com / rentry.co，份额由 inputs.quota 决定（默认 telegraph=150,graphorg=150,glanote=8）。
 # 关键词来自 _backlinks/api_kw_<site>.json（10000 条产品词库），已用词不重复；记录写入 _backlinks/logs/api_publish_state.json 并提交回 main。
 on:
   schedule:
@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       quota:
-        description: "各平台本次份额，如 telegraph=60,graphorg=60,glanote=8,rentry=5"
+        description: "各平台本次份额，如 telegraph=150,graphorg=150,glanote=8"
         required: false
-        default: "telegraph=60,graphorg=60,glanote=8,rentry=5"
+        default: "telegraph=150,graphorg=150,glanote=8"
       workers:
         description: "telegraph/graph.org 并发线程数"
         required: false
@@ -50,7 +50,7 @@ jobs:
 
       - name: Publish backlink pages via public APIs
         env:
-          QUOTA: ${{ github.event.inputs.quota || 'telegraph=60,graphorg=60,glanote=8,rentry=5' }}
+          QUOTA: ${{ github.event.inputs.quota || 'telegraph=150,graphorg=150,glanote=8' }}
           WORKERS: ${{ github.event.inputs.workers || '4' }}
           DOCS: ${{ github.event.inputs.docs || '0' }}
         run: |
