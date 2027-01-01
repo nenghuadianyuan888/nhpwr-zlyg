@@ -248,23 +248,29 @@ def get_pool(state, platform, site):
     return POOLS[k]
 
 
+DEADLINE = [0]
+
+
 def publish_telegraph(state, site, doc, platform):
     api = "https://api.telegra.ph" if platform == "telegraph" else "https://api.graph.org"
     pool = get_pool(state, platform, site)
     last = ""
-    for attempt in range(6):
-        entry = pool.acquire()
-        r = requests.post(api + "/createPage", data={
-            "access_token": entry["token"],
-            "title": doc["title"][:128],
-            "author_name": site["name"][:64],
-            "content": json.dumps(to_telegraph(doc), ensure_ascii=False),
-            "return_content": "true",
-        }, headers=UA, timeout=30)
+    while True:
+        if DEADLINE[0] and time.time() > DEADLINE[0]:
+            raise RuntimeError("RATE_LIMIT time budget exceeded")
+        entry = pool.acquire(max_wait=300)
         try:
+            r = requests.post(api + "/createPage", data={
+                "access_token": entry["token"],
+                "title": doc["title"][:128],
+                "author_name": site["name"][:64],
+                "content": json.dumps(to_telegraph(doc), ensure_ascii=False),
+                "return_content": "true",
+            }, headers=UA, timeout=30)
             j = r.json()
-        except Exception:
-            last = "createPage HTTP %s: %s" % (r.status_code, r.text[:120])
+        except Exception as e:
+            last = "createPage err: %s" % str(e)[:120]
+            time.sleep(3)
             continue
         if j.get("ok"):
             with pool.lock:
@@ -273,11 +279,13 @@ def publish_telegraph(state, site, doc, platform):
         s = str(j)
         m = re.search(r"FLOOD_WAIT_(\d+)", s)
         if m:
-            pool.flood(entry, int(m.group(1)))
+            secs = int(m.group(1))
+            pool.flood(entry, secs)
             last = s[:160]
+            if secs > 30:
+                time.sleep(min(secs, 30))
             continue
         raise RuntimeError("createPage failed: %s" % s[:200])
-    raise RuntimeError("RATE_LIMIT createPage attempts exhausted: %s" % last)
 
 
 def publish_glanote(state, site, doc, platform):
@@ -354,6 +362,7 @@ def main():
     ap.add_argument("--max-seconds", type=int, default=2700, help="本次运行最长时间预算（秒），到点后保存并退出")
     args = ap.parse_args()
     t_start = time.time()
+    DEADLINE[0] = t_start + args.max_seconds
 
     quota = {}
     if args.quota:
