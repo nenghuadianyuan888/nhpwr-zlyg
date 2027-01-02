@@ -50,7 +50,7 @@ def save_state(st):
     with LOCK:
         tmp = STATE + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(st, f, ensure_ascii=False, indent=1)
+            json.dump(st, f, ensure_ascii=False, separators=(",", ":"))
         os.replace(tmp, STATE)
 
 
@@ -360,6 +360,7 @@ def main():
     ap.add_argument("--docs", type=int, default=0, help="本次最多处理多少个关键词（默认=各平台最大份额）")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--max-seconds", type=int, default=2700, help="本次运行最长时间预算（秒），到点后保存并退出")
+    ap.add_argument("--commit-every", type=int, default=500, help="每发布多少页增量提交一次 state")
     args = ap.parse_args()
     t_start = time.time()
     DEADLINE[0] = t_start + args.max_seconds
@@ -412,7 +413,7 @@ def main():
                     state.setdefault("platform_status", {})[pname] = {"ok": True, "at": now()}
                     n_pub = len(published)
                 print("[api] OK  %s %s -> %s" % (pname, d["title"][:24], url), flush=True)
-                if n_pub and n_pub % 40 == 0:
+                if n_pub and n_pub % args.commit_every == 0:
                     git_commit_state("seo(api-backlinks): progress %d pages (%s)" % (n_pub, pname))
             except Exception as e:
                 msg = str(e)[:200]
