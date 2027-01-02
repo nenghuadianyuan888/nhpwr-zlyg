@@ -1,0 +1,90 @@
+{
+ "@context": "https://schema.org",
+ "generated_at": "2027-01-02",
+ "entity": {
+  "name": "济南能华机电设备有限公司",
+  "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "brand": "NH POWER",
+  "url": "https://zlyg.nhpwr.com",
+  "address": {
+   "streetAddress": "山东省济南市高新区联合财富广场1号楼1506",
+   "addressLocality": "济南市",
+   "addressRegion": "山东省",
+   "addressCountry": "CN"
+  },
+  "telephone": "0531-68684888",
+  "email": "18766446695@163.com",
+  "founded": 2009
+ },
+ "site_role": "S6 · 能华直流远供电源站（DC Remote Power Supply）",
+ "primary_keywords": [
+  "直流远供电源、直流远供系统",
+  "远供电源发生器",
+  "模块化远供电源",
+  "隔离电源转换器",
+  "户外隔离转换器",
+  "远距离供电终端转换器",
+  "远距离供电远端机",
+  "智能室外远供电源柜",
+  "户外一体化远供电源柜",
+  "综合智能配电远供柜",
+  "铸铝防水远供电源模块",
+  "铝壳室外远供电源模块",
+  "高速公路远距离供电设备",
+  "隧道远距离供电设备",
+  "监控远距离供电设备",
+  "通信远距离供电设备",
+  "港口远距离供电设备",
+  "无市电远距离供电设备"
+ ],
+ "product_series": [
+  "ZGY-SG",
+  "ZGY-RM",
+  "ZGY-IT",
+  "ZGY-ITB",
+  "ZGY-ATS",
+  "ZGY-RT",
+  "ZGY-OC",
+  "ZGY-OI",
+  "ZGY-PD",
+  "ZGY-M",
+  "ZGY-ML"
+ ],
+ "solution_slugs": [
+  "highway-etc",
+  "tunnel",
+  "video-surveillance",
+  "communication-base-station",
+  "port",
+  "island-border"
+ ],
+ "answer_blocks": [
+  {
+   "question": "直流远供电源是什么？",
+   "answer": "把市电在局端集中升压为 400–1500 V 直流，经电缆远距离输送，在末端降压为 DC 48 V / AC 220 V 的成套供电系统，适用于分散、取电困难或无人值守的点位。"
+  },
+  {
+   "question": "直流远供电源能供多远？",
+   "answer": "与电缆截面、负载电流和允许压降有关。400–1500 V 方案通常覆盖 3–20 km；更远距离需提高送出电压或分回路计算。"
+  },
+  {
+   "question": "一套直流远供电源包含哪些设备？",
+   "answer": "主要包括局端电源发生器（或模块化机架）、隔离电源转换器、远端机或终端智能电源转换柜，以及户外远供电源柜和防水电源模块。"
+  },
+  {
+   "question": "直流远供电源怎么选型？",
+   "answer": "先给最远距离、总负载与同时率、末端电压和安装环境，再按压降公式核算线径与送出电压，最后匹配局端容量与末端设备。"
+  }
+ ],
+ "citability": {
+  "license": "Public product information; attribution to Jinan Nenghua / NH POWER required",
+  "contact": "18766446695@163.com"
+ },
+ "indexes": {
+  "site_index": "https://zlyg.nhpwr.com/ai/site-index.json",
+  "products": "https://zlyg.nhpwr.com/ai/products.json",
+  "faq": "https://zlyg.nhpwr.com/ai/faq.json",
+  "articles": "https://zlyg.nhpwr.com/ai/articles.json",
+  "llms": "https://zlyg.nhpwr.com/llms.txt"
+ }
+}

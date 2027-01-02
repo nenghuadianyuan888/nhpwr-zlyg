@@ -1,0 +1,328 @@
+# 能华直流远供电源 · DC Remote Power Supply
+
+> 济南能华机电设备有限公司专注直流远供电源设备的研发、制造与系统集成，产品覆盖局端电源发生器、模块化机架、隔离电源转换器、远端机、终端智能电源转换柜与户外远供电源柜。我们坚持先把距离、负载与压降算清楚，再定电源配置。
+
+- Canonical: https://zlyg.nhpwr.com/
+- English: https://zlyg.nhpwr.com/en/
+- Company: 济南能华机电设备有限公司 (Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.), brand NH POWER
+- Contact: 0531-68684888 / 18766446695 / 18766446695@163.com
+- Address: 山东省济南市高新区联合财富广场1号楼1506
+- Last updated: 2027-01-02
+
+## Products
+- [远供电源系统电源发生器 / Remote Feeding Power Generator](https://zlyg.nhpwr.com/products/headend/power-generator.html) — ZGY-SG, 10 / 20 / 30 / 40 / 50 / 60 kW, ≥94%（额定负载）
+- [模块化远供电源机架 / Modular Remote Power Rack](https://zlyg.nhpwr.com/products/headend/modular-rack.html) — ZGY-RM, 10 kW（5×2 kW 模块）, CAN/RS485，干接点告警
+- [隔离电源转换器 / Isolation Power Converter](https://zlyg.nhpwr.com/products/transmission/isolation-converter.html) — ZGY-IT, 1:1 隔离变压器, THD ≤2%（线性负载）
+- [隔离转换器（户外双规格） / Outdoor Isolation Converter (Dual Enclosure)](https://zlyg.nhpwr.com/products/transmission/outdoor-isolation-converter.html) — ZGY-ITB, 3 / 5 / 10 / 15 / 20 / 30 / 50 kVA, ≥96%（额定负载）
+- [终端智能电源转换柜 / Intelligent Terminal Power Conversion Cabinet](https://zlyg.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html) — ZGY-ATS, 5 / 10 / 15 / 20 / 30 kVA, 输入—输出 2500 V AC / 1 min
+- [远程供电系统远端机 / Remote Feeding System Terminal](https://zlyg.nhpwr.com/products/terminal/remote-terminal.html) — ZGY-RT, 1 / 3 / 5 / 8 / 10 kW, IP65
+- [智能室外远供电源柜 / Smart Outdoor Remote Power Cabinet](https://zlyg.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html) — ZGY-OC, 5 / 10 / 15 / 20 / 25 kVA, 输入 40 kA、输出 20 kA SPD（参考）
+- [户外一体化远供电源柜 / Integrated Outdoor Remote Power Cabinet](https://zlyg.nhpwr.com/products/outdoor/integrated-outdoor-cabinet.html) — ZGY-OI, 3 / 5 / 8 / 10 / 15 kW, 自然冷却+独立风道，可选温控风扇
+- [综合智能配电远供柜 / Integrated Intelligent Distribution & Remote Power Cabinet](https://zlyg.nhpwr.com/products/outdoor/smart-distribution-cabinet.html) — ZGY-PD, 电压/电流 0.5 级，电能 1.0 级（参考）, 主断路器、分回路断路器、SPD、过压/欠压、过流、门开告警
+- [铸铝防水远供电源模块 / Cast-aluminium Waterproof Remote Power Module](https://zlyg.nhpwr.com/products/outdoor/cast-aluminum-module.html) — ZGY-M, 5 / 10 kW, IP67
+- [铝壳室外远供电源模块 / Aluminium-housing Outdoor Remote Power Module](https://zlyg.nhpwr.com/products/outdoor/aluminum-module.html) — ZGY-ML, 3 / 5 kW, IP66
+
+## Solutions
+- [Expressway ETC Gantry & Roadside Remote Power / 高速公路 ETC 门架与路侧远供](https://zlyg.nhpwr.com/solutions/highway-etc.html)
+- [Tunnel & Utility Gallery Remote Power / 隧道与地下管廊远供](https://zlyg.nhpwr.com/solutions/tunnel.html)
+- [Video Surveillance Front-end Remote Power / 视频监控前端远供（平安城市/雪亮工程）](https://zlyg.nhpwr.com/solutions/video-surveillance.html)
+- [5G Base Station & Telecom Site Remote Power / 5G 基站与通信点位远供](https://zlyg.nhpwr.com/solutions/communication-base-station.html)
+- [Port, Terminal & Yard Remote Power / 港口码头与堆场远供](https://zlyg.nhpwr.com/solutions/port.html)
+- [Island, Border & Off-grid Site Remote Power / 海岛、边海防与偏远站点远供](https://zlyg.nhpwr.com/solutions/island-border.html)
+
+## Key pages
+- [Sizing guide](https://zlyg.nhpwr.com/selection/guide.html)
+- [Voltage-drop calculator](https://zlyg.nhpwr.com/selection/voltage-drop-calculation.html)
+- [DC vs AC comparison](https://zlyg.nhpwr.com/selection/dc-vs-ac.html)
+- [Working principle](https://zlyg.nhpwr.com/selection/working-principle.html)
+- [FAQ](https://zlyg.nhpwr.com/selection/faq.html)
+- [Request a quote](https://zlyg.nhpwr.com/support/inquiry-checklist.html)
+- [Contact](https://zlyg.nhpwr.com/contact/)
+- [Sitemap](https://zlyg.nhpwr.com/sitemap.xml)
+
+## FAQ
+- Q: 直流远供电源是什么？
+  A: 把市电在局端集中升压为 400–1500 V 直流，经电缆远距离输送，在末端降压为 DC 48 V / AC 220 V 的成套供电系统，适用于分散、取电困难或无人值守的点位。
+- Q: 直流远供电源能供多远？
+  A: 与电缆截面、负载电流和允许压降有关。400–1500 V 方案通常覆盖 3–20 km；更远距离需提高送出电压或分回路计算。
+- Q: 一套直流远供电源包含哪些设备？
+  A: 主要包括局端电源发生器（或模块化机架）、隔离电源转换器、远端机或终端智能电源转换柜，以及户外远供电源柜和防水电源模块。
+- Q: 直流远供电源怎么选型？
+  A: 先给最远距离、总负载与同时率、末端电压和安装环境，再按压降公式核算线径与送出电压，最后匹配局端容量与末端设备。
+
+## Machine-readable data
+- [Site index JSON](https://zlyg.nhpwr.com/ai/site-index.json)
+- [Products JSON](https://zlyg.nhpwr.com/ai/products.json)
+- [FAQ JSON](https://zlyg.nhpwr.com/ai/faq.json)
+- [Articles JSON](https://zlyg.nhpwr.com/ai/articles.json)
+- [GEO data](https://zlyg.nhpwr.com/data/geo.json)
+- [RSS](https://zlyg.nhpwr.com/rss.xml)
+
+
+
+## Full product specifications
+
+
+### ZGY-SG · 远供电源系统电源发生器 / Remote Feeding Power Generator
+URL: https://zlyg.nhpwr.com/products/headend/power-generator.html
+Tagline: 局端升压与送出，把电能送到 3–20 km 外的分散负载 / Head-end step-up and transmission: sends power to scattered loads 3–20 km away.
+
+- 输入制式: AC 380 V，三相四线+PE，50 Hz
+- 输入范围: AC 323–437 V（-15%–+15%）
+- 输出制式: DC 400–1500 V 可调
+- 额定功率: 10 / 20 / 30 / 40 / 50 / 60 kW
+- 输出电流: 25–150 A（按功率配置）
+- 远供距离: 3–20 km（取决于电缆截面与负载）
+- 转换效率: ≥94%（额定负载）
+- 输出纹波: ≤1%（峰峰值，额定负载）
+- 保护配置: 输入/输出断路器、过压、过流、短路、过温、绝缘监测、SPD
+- 通讯接口: RS485/Modbus RTU、干接点，可选 4G
+- 冷却方式: 强制风冷，独立进排风
+- 参考尺寸: 800×600×2000 mm（30 kW）
+
+Models: ZGY-SG-10 | 10 kW | AC 380 V | DC 400–1500 V | ≤8 km | IP21 室内 | 小型站点、短距离; ZGY-SG-20 | 20 kW | AC 380 V | DC 400–1500 V | ≤12 km | IP21 室内 | 道路监控、通信基站; ZGY-SG-30 | 30 kW | AC 380 V | DC 400–1500 V | ≤15 km | IP21 室内 | ETC 门架、隧道; ZGY-SG-40 | 40 kW | AC 380 V | DC 400–1500 V | ≤18 km | IP21 室内 | 多负载集中远供; ZGY-SG-50 | 50 kW | AC 380 V | DC 400–1500 V | ≤20 km | IP21 室内 | 大型园区、港口; ZGY-SG-60 | 60 kW | AC 380 V | DC 400–1500 V | ≤20 km | IP21 室内 | 多路并联、扩容项目
+
+
+### ZGY-RM · 模块化远供电源机架 / Modular Remote Power Rack
+URL: https://zlyg.nhpwr.com/products/headend/modular-rack.html
+Tagline: 4U 机架、模块热插拔，适合机房内 48 V 集中供电 / 4U rack with hot-swappable modules for centralized DC 48 V in equipment rooms.
+
+- 机架规格: 19 英寸 4U
+- 输入制式: AC 220 V ±15%，50 Hz
+- 输出制式: DC 48 V（43–58 V 可调）
+- 额定功率: 10 kW（5×2 kW 模块）
+- 冗余方式: N+1（按负载配置）
+- 转换效率: ≥94%（额定负载）
+- 通讯接口: CAN/RS485，干接点告警
+- 冷却方式: 智能调速风扇，前进风后出风
+- 噪声: ≤55 dB（1 m）
+- 保护配置: 过压、过流、短路、过温、模块故障隔离
+- 环境温度: -10–+50℃
+- 参考尺寸: 482×600×176 mm（4U）
+
+Models: ZGY-RM-5 | 5 kW | AC 220 V | DC 48 V | — | 4U 机架 | 小型机房、单柜; ZGY-RM-10 | 10 kW | AC 220 V | DC 48 V | — | 4U 机架 | 通信站、收费站; ZGY-RM-15 | 15 kW | AC 220 V | DC 48 V | — | 4U 机架 | 多设备集中供电; ZGY-RM-20 | 20 kW | AC 220 V | DC 48 V | — | 2×4U 并机 | 中型机房; ZGY-RM-30 | 30 kW | AC 220 V | DC 48 V | — | 3×4U 并机 | 隧道控制室; ZGY-RM-50 | 50 kW | AC 220 V | DC 48 V | — | 5×4U 并机 | 港口/数据中心边缘
+
+
+### ZGY-IT · 隔离电源转换器 / Isolation Power Converter
+URL: https://zlyg.nhpwr.com/products/transmission/isolation-converter.html
+Tagline: 1:1 电气隔离，抑制地电位差与共模干扰 / 1:1 electrical isolation that suppresses earth potential differences and common-mode interference.
+
+- 输入制式: AC 220 V ±10%，单相，50 Hz
+- 输出制式: AC 220 V ±1%，50 Hz
+- 额定容量: 5 / 10 / 15 / 20 / 30 kVA
+- 隔离方式: 1:1 隔离变压器
+- 隔离耐压: 2500 V AC / 1 min
+- 转换效率: ≥96%（额定负载）
+- 输出畸变: THD ≤2%（线性负载）
+- 过载能力: 110% 额定负载可运行 60 s
+- 保护配置: 过流、过温、短路、旁路互锁
+- 防护/环境: IP54，-10–+45℃
+- 冷却方式: 自然冷却
+- 参考尺寸: 500×350×700 mm（10 kVA）
+
+Models: ZGY-IT-5 | 5 kVA | AC 220 V | AC 220 V | — | IP54 壁挂 | 小型机房、单柜; ZGY-IT-10 | 10 kVA | AC 220 V | AC 220 V | — | IP54 落地/壁挂 | 监控机房、收费亭; ZGY-IT-15 | 15 kVA | AC 220 V | AC 220 V | — | IP54 落地 | 隧道控制柜; ZGY-IT-20 | 20 kVA | AC 220 V | AC 220 V | — | IP54 落地 | 通信机房; ZGY-IT-30 | 30 kVA | AC 220 V | AC 220 V | — | IP54 落地 | 多柜集中隔离; ZGY-IT-30B | 30 kVA | AC 220 V | AC 220 V | — | IP54 带旁路 | 在线维护场景
+
+
+### ZGY-ITB · 隔离转换器（户外双规格） / Outdoor Isolation Converter (Dual Enclosure)
+URL: https://zlyg.nhpwr.com/products/transmission/outdoor-isolation-converter.html
+Tagline: 两种柜体规格，覆盖 3–50 kVA 户外隔离与转换 / Two outdoor enclosure sizes covering 3–50 kVA isolation and conversion.
+
+- 柜体形式: 壁挂小柜/落地大柜
+- 输入制式: AC 220 V 或 380 V，50 Hz
+- 输出制式: AC 220 V 或 380 V（可定制变换）
+- 额定容量: 3 / 5 / 10 / 15 / 20 / 30 / 50 kVA
+- 隔离方式: 1:1 隔离变压器
+- 隔离耐压: 2500 V AC / 1 min
+- 转换效率: ≥96%（额定负载）
+- 防护等级: IP55
+- 环境温度: -25–+55℃
+- 冷却方式: 自然冷却，可选温控风扇
+- 保护配置: 过流、过温、短路、SPD、门开告警
+- 参考尺寸: 700×450×1000 mm（20 kVA 落地）
+
+Models: ZGY-ITB-3 | 3 kVA | AC 220 V | AC 220 V | — | IP55 壁挂 | 单点监控、门禁; ZGY-ITB-5 | 5 kVA | AC 220 V | AC 220 V | — | IP55 壁挂 | 立杆设备、通信; ZGY-ITB-10 | 10 kVA | AC 220 V | AC 220 V | — | IP55 落地 | 多路监控; ZGY-ITB-15 | 15 kVA | AC 220/380 V | AC 220/380 V | — | IP55 落地 | 隧道洞口、园区; ZGY-ITB-20 | 20 kVA | AC 380 V | AC 380 V | — | IP55 落地 | 港口、泵站; ZGY-ITB-50 | 50 kVA | AC 380 V | AC 380 V | — | IP55 落地 | 集中隔离、配电
+
+
+### ZGY-ATS · 终端智能电源转换柜 / Intelligent Terminal Power Conversion Cabinet
+URL: https://zlyg.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html
+Tagline: 把远供直流母线转换成末端可用的 220 V 交流与 48 V 直流 / Converts the remote DC bus into 220 V AC and 48 V DC at the load.
+
+- 输入制式: 远供直流母线，DC 400–1500 V
+- 输入范围: DC 180–450 V（低于 200 V 降额）
+- 输出制式: AC 220 V ±2%，50 Hz；可选 DC 48 V
+- 额定容量: 5 / 10 / 15 / 20 / 30 kVA
+- 输出波形: 纯正弦波，THDv ≤3%（线性负载）
+- 转换效率: ≥92%（额定负载）
+- 隔离耐压: 输入—输出 2500 V AC / 1 min
+- 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
+- 通讯接口: RS485/Modbus RTU、干接点，可选 4G
+- 防护/环境: IP54，-25–+55℃，≤95% RH（无凝露）
+- 冷却方式: 智能温控风扇，独立进排风
+- 参考尺寸: 700×500×1200 mm（20 kVA，含脚轮）
+
+Models: ZGY-ATS-5 | 5 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 小型前端、收费亭; ZGY-ATS-10 | 10 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | ETC 门架、监控箱; ZGY-ATS-15 | 15 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 隧道区域控制器; ZGY-ATS-20 | 20 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 通信机房、安防前端; ZGY-ATS-30 | 30 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 多负载集中供电; ZGY-ATS-30S | 30 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP55 户外 | 户外站点、港口现场
+
+
+### ZGY-RT · 远程供电系统远端机 / Remote Feeding System Terminal
+URL: https://zlyg.nhpwr.com/products/terminal/remote-terminal.html
+Tagline: 把 400–1500 V 远供母线降压为 48 V/220 V，就近供给末端设备 / Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load.
+
+- 输入制式: DC 400–1500 V（远供母线）
+- 输入范围: DC 180–450 V（低压降额）
+- 输出制式: DC 48 V（43–58 V 可调）；可选 AC 220 V
+- 额定功率: 1 / 3 / 5 / 8 / 10 kW
+- 转换效率: ≥90%（额定负载）
+- 隔离耐压: 1500 V AC / 1 min
+- 防护等级: IP65
+- 冷却方式: 自然冷却，独立风道
+- 通讯接口: RS485/Modbus RTU、干接点，可选 4G
+- 环境温度: -40–+65℃
+- 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
+- 参考尺寸: 500×350×700 mm（5 kW）
+
+Models: ZGY-RT-1 | 1 kW | DC 400–1500 V | DC 48 V | ≤20 km | IP65 壁挂 | 单点摄像机; ZGY-RT-3 | 3 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 壁挂 | 路侧设备、通信; ZGY-RT-5 | 5 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 壁挂/落地 | ETC 门架、隧道; ZGY-RT-8 | 8 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 落地 | 多路前端; ZGY-RT-10 | 10 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 落地 | 集中供电点; ZGY-RT-10S | 10 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP66 不锈钢 | 海边、盐雾环境
+
+
+### ZGY-OC · 智能室外远供电源柜 / Smart Outdoor Remote Power Cabinet
+URL: https://zlyg.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html
+Tagline: 双开门室外防护柜，把远供转换、配电与温控装进一个柜体 / Double-door outdoor cabinet integrating conversion, distribution and thermal control.
+
+- 柜体形式: 双开门/单开门，室内外两用
+- 输入制式: AC 220/380 V ±15%，50 Hz；可选 DC 400–1500 V
+- 输出制式: DC 48 V、AC 220 V 或多路组合
+- 参考容量: 5 / 10 / 15 / 20 / 25 kVA
+- 转换效率: ≥93%（额定负载）
+- 防护等级: IP55（可选 IP65 加强型）
+- 防雷配置: 输入 40 kA、输出 20 kA SPD（参考）
+- 环境控制: 温控风扇、加热除湿、水浸/门开告警可选
+- 通讯接口: RS485/Modbus RTU，可选 4G/NB-IoT
+- 环境温度: -25–+55℃，≤95% RH
+- 柜体材质: 镀锌钢板喷塑，可选 304 不锈钢
+- 参考尺寸: 900×600×1400 mm（15 kVA）
+
+Models: ZGY-OC-5 | 5 kVA | AC 220 V | DC 48 V / AC 220 V | — | IP55 落地 | 立杆监控、单个前端; ZGY-OC-10 | 10 kVA | AC 220/380 V | DC 48 V / AC 220 V | — | IP55 落地 | 多路摄像机、RSU; ZGY-OC-15 | 15 kVA | AC 220/380 V | DC 48 V / AC 220 V | — | IP55 落地 | 隧道洞口、收费站; ZGY-OC-20 | 20 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP55 落地 | 港口、园区配电; ZGY-OC-25 | 25 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP65 加强 | 海边、高湿现场; ZGY-OC-25S | 25 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP65 不锈钢 | 盐雾、腐蚀环境
+
+
+### ZGY-OI · 户外一体化远供电源柜 / Integrated Outdoor Remote Power Cabinet
+URL: https://zlyg.nhpwr.com/products/outdoor/integrated-outdoor-cabinet.html
+Tagline: 窄体一体化柜，适合立杆、壁挂和占地受限的远供点位 / Slim integrated cabinet for pole, wall or space-constrained sites.
+
+- 柜体形式: 窄体单开门，落地/壁挂/抱杆
+- 输入制式: DC 400–1500 V；可选 AC 220 V
+- 输出制式: DC 48 V 为主，可选 AC 220 V
+- 参考功率: 3 / 5 / 8 / 10 / 15 kW
+- 转换效率: ≥92%（额定负载）
+- 防护等级: IP65
+- 冷却方式: 自然冷却+独立风道，可选温控风扇
+- 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
+- 通讯接口: RS485/Modbus RTU，可选 4G
+- 环境温度: -40–+65℃
+- 柜体材质: 镀锌钢板喷塑，可选不锈钢
+- 参考尺寸: 600×450×1000 mm（8 kW）
+
+Models: ZGY-OI-3 | 3 kW | DC 400–1500 V | DC 48 V | — | IP65 壁挂/落地 | 单点监控、通信设备; ZGY-OI-5 | 5 kW | DC 400–1500 V | DC 48 V | — | IP65 壁挂/落地 | 立杆摄像机、RSU; ZGY-OI-8 | 8 kW | DC 400–1500 V | DC 48 V / AC 220 V | — | IP65 落地 | 隧道洞口、园区; ZGY-OI-10 | 10 kW | DC 400–1500 V | DC 48 V / AC 220 V | — | IP65 落地 | 多路前端、泵站; ZGY-OI-15 | 15 kW | DC 400–1500 V | DC 48 V / AC 220 V | — | IP65 落地 | 集中供电点; ZGY-OI-15S | 15 kW | DC 400–1500 V | DC 48 V / AC 220 V | — | IP66 不锈钢 | 海边、盐雾环境
+
+
+### ZGY-PD · 综合智能配电远供柜 / Integrated Intelligent Distribution & Remote Power Cabinet
+URL: https://zlyg.nhpwr.com/products/outdoor/smart-distribution-cabinet.html
+Tagline: 把远供、配电、计量、监控和保护集中到一台柜 / Combines remote power, distribution, metering, monitoring and protection in one cabinet.
+
+- 输入制式: AC 380 V，三相四线+PE，50 Hz
+- 输出制式: DC 48 V、AC 220 V 多路组合
+- 参考容量: 20 / 30 / 40 / 50 / 70 / 100 kVA
+- 计量精度: 电压/电流 0.5 级，电能 1.0 级（参考）
+- 显示: 7 英寸触摸 HMI
+- 通讯接口: RS485/Modbus RTU、Modbus TCP，可选 4G
+- 保护配置: 主断路器、分回路断路器、SPD、过压/欠压、过流、门开告警
+- 防护等级: IP54（室内/户外罩棚）
+- 冷却方式: 智能温控风扇
+- 环境温度: -20–+55℃
+- 柜体材质: 镀锌钢板喷塑，可选不锈钢
+- 参考尺寸: 800×600×2000 mm（50 kVA）
+
+Models: ZGY-PD-20 | 20 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP54 落地 | 小型收费站; ZGY-PD-30 | 30 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP54 落地 | 隧道洞口; ZGY-PD-40 | 40 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP54 落地 | 园区配电; ZGY-PD-50 | 50 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP54 落地 | 收费站/港口; ZGY-PD-70 | 70 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP54 落地 | 大型站点; ZGY-PD-100 | 100 kVA | AC 380 V | DC 48 V / AC 220 V | — | IP54 落地 | 集中配电中心
+
+
+### ZGY-M · 铸铝防水远供电源模块 / Cast-aluminium Waterproof Remote Power Module
+URL: https://zlyg.nhpwr.com/products/outdoor/cast-aluminum-module.html
+Tagline: 压铸铝壳体、IP67 防护，直接抱杆或挂墙安装 / Die-cast aluminium, IP67, pole or wall mounted directly.
+
+- 输入制式: DC 400–1500 V（远供母线）
+- 输入范围: DC 200–450 V（低压降额）
+- 输出制式: DC 48 V（43–58 V 可调）
+- 额定功率: 5 / 10 kW
+- 输出电流: 100 A / 200 A
+- 转换效率: ≥93%（额定负载）
+- 防护等级: IP67
+- 冷却方式: 自然冷却，壳体散热
+- 通讯接口: CAN/RS485，可选干接点
+- 环境温度: -40–+70℃
+- 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
+- 参考重量: 约 18 kg（10 kW）
+
+Models: ZGY-M-5 | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP67 抱杆/挂墙 | 单点监控、通信; ZGY-M-8 | 8 kW | DC 400–1500 V | DC 48 V / 160 A | ≤20 km | IP67 抱杆/挂墙 | 多路前端; ZGY-M-10 | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 抱杆/挂墙 | 集中供电点; ZGY-M-10S | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 不锈钢壳 | 海边、盐雾; ZGY-M-10H | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 加强散热 | 高温地区; ZGY-M-10D | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 双路输出 | 双负载冗余
+
+
+### ZGY-ML · 铝壳室外远供电源模块 / Aluminium-housing Outdoor Remote Power Module
+URL: https://zlyg.nhpwr.com/products/outdoor/aluminum-module.html
+Tagline: 铝型材壳体、轻量化设计，适合立杆与狭小空间 / Aluminium profile, lightweight, for poles and tight spaces.
+
+- 输入制式: DC 400–1500 V（远供母线）
+- 输入范围: DC 250–450 V（低压降额）
+- 输出制式: DC 48 V（43–58 V 可调）
+- 额定功率: 3 / 5 kW
+- 输出电流: 60 A / 100 A
+- 转换效率: ≥93%（额定负载）
+- 防护等级: IP66
+- 冷却方式: 自然冷却，铝型材散热
+- 通讯接口: RS485/Modbus RTU，可选干接点
+- 环境温度: -40–+65℃
+- 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
+- 参考重量: 约 9 kg（5 kW）
+
+Models: ZGY-ML-3 | 3 kW | DC 400–1500 V | DC 48 V / 60 A | ≤20 km | IP66 抱杆/挂墙 | 单点摄像机; ZGY-ML-5 | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 抱杆/挂墙 | 路侧设备、通信; ZGY-ML-5H | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 加强散热 | 高温地区; ZGY-ML-5S | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 防腐 | 海边、盐雾; ZGY-ML-5D | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 双路输出 | 双负载; ZGY-ML-8 | 8 kW | DC 400–1500 V | DC 48 V / 160 A | ≤20 km | IP66 抱杆/挂墙 | 多路前端
+
+
+## Solutions
+
+
+### 高速公路 ETC 门架与路侧远供 / Expressway ETC Gantry & Roadside Remote Power
+URL: https://zlyg.nhpwr.com/solutions/highway-etc.html
+收费站机房集中发生，沿电缆把 400–1500 V 直流送到门架，远端机降压为 48 V/220 V。
+
+Design points: 按最远门架和最大负载核算线路压降，末端电压不低于远端机最低输入。; 发生器按 N+1 或功率裕量配置，门架远端机按负载 1.2 倍选型。; 门架侧做等电位接地和两级 SPD，电源与信号分开走线。; 远端机支持远程重启和告警，减少高速封路巡检。; 预留扩容回路，后期增加门架时不需要更换主干电缆。
+
+
+### 隧道与地下管廊远供 / Tunnel & Utility Gallery Remote Power
+URL: https://zlyg.nhpwr.com/solutions/tunnel.html
+洞口集中发生，洞内分段布置远端机，减少潮湿、狭小空间内的配电设备数量。
+
+Design points: 按洞内最远端和最大负载计算压降，适当提高母线电压或加大截面。; 潮湿段优先选用自然冷却、IP65 以上设备，减少风扇和滤网。; 洞口与洞内分别做接地和 SPD，弱电与强电桥架分开。; 远端机按分区设置，单点故障不影响其他区段。; 预留消防联动接口和应急旁路，便于事故工况切换。
+
+
+### 视频监控前端远供（平安城市/雪亮工程） / Video Surveillance Front-end Remote Power
+URL: https://zlyg.nhpwr.com/solutions/video-surveillance.html
+集中电源点升压，沿主干电缆送到各立杆，模块化远端电源就近转 48 V。
+
+Design points: 按立杆数量和单点功率核算分支电缆与熔断器，避免一处短路影响整条线路。; 立杆模块优先选自然冷却、IP66 以上，减少积水与积尘影响。; 每个分支设可恢复保护，故障排除后可远程复位。; 集中端与前端分别做 SPD，摄像机信号线加网络防雷。; 按片区划分 VLAN 或通信地址，便于故障定位和分权运维。
+
+
+### 5G 基站与通信点位远供 / 5G Base Station & Telecom Site Remote Power
+URL: https://zlyg.nhpwr.com/solutions/communication-base-station.html
+机房内 48 V 机架集中供电，远端站点用模块或远端机降压，兼容通信设备。
+
+Design points: 48 V 输出范围按通信设备要求设定，纹波和瞬态响应按负载测试。; N+1 冗余按最大负载和单模块容量计算，避免冗余不足。; 机房机架前进风后出风，靠墙安装时预留散热空间。; 室外模块与电池分别防护，避免电池高温影响电源寿命。; 远程监控只做状态与告警，不替代通信网管的电源管理。
+
+
+### 港口码头与堆场远供 / Port, Terminal & Yard Remote Power
+URL: https://zlyg.nhpwr.com/solutions/port.html
+高防护模块与远端机组合，应对盐雾、潮湿、高温和无人值守。
+
+Design points: 海边项目优先选不锈钢或重防腐涂层，紧固件和接地极做防腐处理。; 按当地雷暴日配置 SPD 等级，电源与信号分别做浪涌保护。; 高温高湿环境按 45℃ 以上降额，柜内加除湿或通风。; 通信不稳定时，监控终端应支持本地缓存和断点续传。; 偏远点位按“少维护”设计，优先自然冷却和模块化更换。
+
+
+### 海岛、边海防与偏远站点远供 / Island, Border & Off-grid Site Remote Power
+URL: https://zlyg.nhpwr.com/solutions/island-border.html
+海岛和野外点位取电难，用耐盐雾设备和集中远供减少登点维护。
+
+Design points: 按岛礁或岸段划分远供回路。; 电缆选铠装型，埋深和潮位按当地条件复核。; 设备和紧固件按 C5-M 以上防腐配置。; 监控支持远程复位，关键点位加看门狗和备电。; 建立登点维护计划和易损备件清单。

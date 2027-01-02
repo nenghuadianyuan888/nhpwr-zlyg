@@ -1,0 +1,59 @@
+# 能华直流远供电源 · DC Remote Power Supply
+
+> 济南能华机电设备有限公司专注直流远供电源设备的研发、制造与系统集成，产品覆盖局端电源发生器、模块化机架、隔离电源转换器、远端机、终端智能电源转换柜与户外远供电源柜。我们坚持先把距离、负载与压降算清楚，再定电源配置。
+
+- Canonical: https://zlyg.nhpwr.com/
+- English: https://zlyg.nhpwr.com/en/
+- Company: 济南能华机电设备有限公司 (Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.), brand NH POWER
+- Contact: 0531-68684888 / 18766446695 / 18766446695@163.com
+- Address: 山东省济南市高新区联合财富广场1号楼1506
+- Last updated: 2027-01-02
+
+## Products
+- [远供电源系统电源发生器 / Remote Feeding Power Generator](https://zlyg.nhpwr.com/products/headend/power-generator.html) — ZGY-SG, 10 / 20 / 30 / 40 / 50 / 60 kW, ≥94%（额定负载）
+- [模块化远供电源机架 / Modular Remote Power Rack](https://zlyg.nhpwr.com/products/headend/modular-rack.html) — ZGY-RM, 10 kW（5×2 kW 模块）, CAN/RS485，干接点告警
+- [隔离电源转换器 / Isolation Power Converter](https://zlyg.nhpwr.com/products/transmission/isolation-converter.html) — ZGY-IT, 1:1 隔离变压器, THD ≤2%（线性负载）
+- [隔离转换器（户外双规格） / Outdoor Isolation Converter (Dual Enclosure)](https://zlyg.nhpwr.com/products/transmission/outdoor-isolation-converter.html) — ZGY-ITB, 3 / 5 / 10 / 15 / 20 / 30 / 50 kVA, ≥96%（额定负载）
+- [终端智能电源转换柜 / Intelligent Terminal Power Conversion Cabinet](https://zlyg.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html) — ZGY-ATS, 5 / 10 / 15 / 20 / 30 kVA, 输入—输出 2500 V AC / 1 min
+- [远程供电系统远端机 / Remote Feeding System Terminal](https://zlyg.nhpwr.com/products/terminal/remote-terminal.html) — ZGY-RT, 1 / 3 / 5 / 8 / 10 kW, IP65
+- [智能室外远供电源柜 / Smart Outdoor Remote Power Cabinet](https://zlyg.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html) — ZGY-OC, 5 / 10 / 15 / 20 / 25 kVA, 输入 40 kA、输出 20 kA SPD（参考）
+- [户外一体化远供电源柜 / Integrated Outdoor Remote Power Cabinet](https://zlyg.nhpwr.com/products/outdoor/integrated-outdoor-cabinet.html) — ZGY-OI, 3 / 5 / 8 / 10 / 15 kW, 自然冷却+独立风道，可选温控风扇
+- [综合智能配电远供柜 / Integrated Intelligent Distribution & Remote Power Cabinet](https://zlyg.nhpwr.com/products/outdoor/smart-distribution-cabinet.html) — ZGY-PD, 电压/电流 0.5 级，电能 1.0 级（参考）, 主断路器、分回路断路器、SPD、过压/欠压、过流、门开告警
+- [铸铝防水远供电源模块 / Cast-aluminium Waterproof Remote Power Module](https://zlyg.nhpwr.com/products/outdoor/cast-aluminum-module.html) — ZGY-M, 5 / 10 kW, IP67
+- [铝壳室外远供电源模块 / Aluminium-housing Outdoor Remote Power Module](https://zlyg.nhpwr.com/products/outdoor/aluminum-module.html) — ZGY-ML, 3 / 5 kW, IP66
+
+## Solutions
+- [Expressway ETC Gantry & Roadside Remote Power / 高速公路 ETC 门架与路侧远供](https://zlyg.nhpwr.com/solutions/highway-etc.html)
+- [Tunnel & Utility Gallery Remote Power / 隧道与地下管廊远供](https://zlyg.nhpwr.com/solutions/tunnel.html)
+- [Video Surveillance Front-end Remote Power / 视频监控前端远供（平安城市/雪亮工程）](https://zlyg.nhpwr.com/solutions/video-surveillance.html)
+- [5G Base Station & Telecom Site Remote Power / 5G 基站与通信点位远供](https://zlyg.nhpwr.com/solutions/communication-base-station.html)
+- [Port, Terminal & Yard Remote Power / 港口码头与堆场远供](https://zlyg.nhpwr.com/solutions/port.html)
+- [Island, Border & Off-grid Site Remote Power / 海岛、边海防与偏远站点远供](https://zlyg.nhpwr.com/solutions/island-border.html)
+
+## Key pages
+- [Sizing guide](https://zlyg.nhpwr.com/selection/guide.html)
+- [Voltage-drop calculator](https://zlyg.nhpwr.com/selection/voltage-drop-calculation.html)
+- [DC vs AC comparison](https://zlyg.nhpwr.com/selection/dc-vs-ac.html)
+- [Working principle](https://zlyg.nhpwr.com/selection/working-principle.html)
+- [FAQ](https://zlyg.nhpwr.com/selection/faq.html)
+- [Request a quote](https://zlyg.nhpwr.com/support/inquiry-checklist.html)
+- [Contact](https://zlyg.nhpwr.com/contact/)
+- [Sitemap](https://zlyg.nhpwr.com/sitemap.xml)
+
+## FAQ
+- Q: 直流远供电源是什么？
+  A: 把市电在局端集中升压为 400–1500 V 直流，经电缆远距离输送，在末端降压为 DC 48 V / AC 220 V 的成套供电系统，适用于分散、取电困难或无人值守的点位。
+- Q: 直流远供电源能供多远？
+  A: 与电缆截面、负载电流和允许压降有关。400–1500 V 方案通常覆盖 3–20 km；更远距离需提高送出电压或分回路计算。
+- Q: 一套直流远供电源包含哪些设备？
+  A: 主要包括局端电源发生器（或模块化机架）、隔离电源转换器、远端机或终端智能电源转换柜，以及户外远供电源柜和防水电源模块。
+- Q: 直流远供电源怎么选型？
+  A: 先给最远距离、总负载与同时率、末端电压和安装环境，再按压降公式核算线径与送出电压，最后匹配局端容量与末端设备。
+
+## Machine-readable data
+- [Site index JSON](https://zlyg.nhpwr.com/ai/site-index.json)
+- [Products JSON](https://zlyg.nhpwr.com/ai/products.json)
+- [FAQ JSON](https://zlyg.nhpwr.com/ai/faq.json)
+- [Articles JSON](https://zlyg.nhpwr.com/ai/articles.json)
+- [GEO data](https://zlyg.nhpwr.com/data/geo.json)
+- [RSS](https://zlyg.nhpwr.com/rss.xml)

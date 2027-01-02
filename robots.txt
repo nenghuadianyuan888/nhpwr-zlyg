@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# AI crawlers and search engines are welcome to read and cite this site
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://zlyg.nhpwr.com/sitemap.xml
+Sitemap: https://zlyg.nhpwr.com/sitemap-en.xml
+# LLM-friendly index: https://zlyg.nhpwr.com/llms.txt
+# Structured data: https://zlyg.nhpwr.com/data/geo.json

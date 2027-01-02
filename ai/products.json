@@ -1,0 +1,1854 @@
+{
+ "site": "DC Remote Power Supply",
+ "generated_at": "2027-01-02",
+ "products": [
+  {
+   "series": "ZGY-SG",
+   "name": "远供电源系统电源发生器",
+   "name_en": "Remote Feeding Power Generator",
+   "category": "局端发生设备",
+   "category_en": "Head-end Generation",
+   "url": "https://zlyg.nhpwr.com/en/products/headend/power-generator.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/headend/power-generator.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/co-generator.png",
+   "tagline": "局端升压与送出，把电能送到 3–20 km 外的分散负载",
+   "tagline_en": "Head-end step-up and transmission: sends power to scattered loads 3–20 km away.",
+   "specs": [
+    {
+     "name": "输入制式",
+     "value": "AC 380 V，三相四线+PE，50 Hz"
+    },
+    {
+     "name": "输入范围",
+     "value": "AC 323–437 V（-15%–+15%）"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 400–1500 V 可调"
+    },
+    {
+     "name": "额定功率",
+     "value": "10 / 20 / 30 / 40 / 50 / 60 kW"
+    },
+    {
+     "name": "输出电流",
+     "value": "25–150 A（按功率配置）"
+    },
+    {
+     "name": "远供距离",
+     "value": "3–20 km（取决于电缆截面与负载）"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥94%（额定负载）"
+    },
+    {
+     "name": "输出纹波",
+     "value": "≤1%（峰峰值，额定负载）"
+    },
+    {
+     "name": "保护配置",
+     "value": "输入/输出断路器、过压、过流、短路、过温、绝缘监测、SPD"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485/Modbus RTU、干接点，可选 4G"
+    },
+    {
+     "name": "冷却方式",
+     "value": "强制风冷，独立进排风"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "800×600×2000 mm（30 kW）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Input",
+     "value": "AC 380 V, 3-phase 4-wire + PE, 50 Hz"
+    },
+    {
+     "name": "Input range",
+     "value": "AC 323–437 V（-15%–+15%）"
+    },
+    {
+     "name": "Output",
+     "value": "DC 400–1500 V adjustable"
+    },
+    {
+     "name": "Rated power",
+     "value": "10 / 20 / 30 / 40 / 50 / 60 kW"
+    },
+    {
+     "name": "Output current",
+     "value": "25–150 A (by power rating)"
+    },
+    {
+     "name": "Feeding distance",
+     "value": "3–20 km (depends on cable size and load)"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥94% at rated load"
+    },
+    {
+     "name": "Output ripple",
+     "value": "≤1% peak-to-peak at rated load"
+    },
+    {
+     "name": "Protection",
+     "value": "Input/output breakers, over-voltage, over-current, short circuit, over-temperature, insulation monitoring, SPD"
+    },
+    {
+     "name": "Communication",
+     "value": "RS485/Modbus RTU, dry contacts, optional 4G"
+    },
+    {
+     "name": "Cooling",
+     "value": "Forced air cooling, independent intake/exhaust"
+    },
+    {
+     "name": "Dimensions",
+     "value": "800×600×2000 mm（30 kW）"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-SG-10",
+     "power": "10 kW",
+     "input": "AC 380 V",
+     "output": "DC 400–1500 V",
+     "distance": "≤8 km",
+     "protection": "IP21 室内",
+     "application": "小型站点、短距离"
+    },
+    {
+     "model": "ZGY-SG-20",
+     "power": "20 kW",
+     "input": "AC 380 V",
+     "output": "DC 400–1500 V",
+     "distance": "≤12 km",
+     "protection": "IP21 室内",
+     "application": "道路监控、通信基站"
+    },
+    {
+     "model": "ZGY-SG-30",
+     "power": "30 kW",
+     "input": "AC 380 V",
+     "output": "DC 400–1500 V",
+     "distance": "≤15 km",
+     "protection": "IP21 室内",
+     "application": "ETC 门架、隧道"
+    },
+    {
+     "model": "ZGY-SG-40",
+     "power": "40 kW",
+     "input": "AC 380 V",
+     "output": "DC 400–1500 V",
+     "distance": "≤18 km",
+     "protection": "IP21 室内",
+     "application": "多负载集中远供"
+    },
+    {
+     "model": "ZGY-SG-50",
+     "power": "50 kW",
+     "input": "AC 380 V",
+     "output": "DC 400–1500 V",
+     "distance": "≤20 km",
+     "protection": "IP21 室内",
+     "application": "大型园区、港口"
+    },
+    {
+     "model": "ZGY-SG-60",
+     "power": "60 kW",
+     "input": "AC 380 V",
+     "output": "DC 400–1500 V",
+     "distance": "≤20 km",
+     "protection": "IP21 室内",
+     "application": "多路并联、扩容项目"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-RM",
+   "name": "模块化远供电源机架",
+   "name_en": "Modular Remote Power Rack",
+   "category": "局端发生设备",
+   "category_en": "Head-end Generation",
+   "url": "https://zlyg.nhpwr.com/en/products/headend/modular-rack.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/headend/modular-rack.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/rack-4u.png",
+   "tagline": "4U 机架、模块热插拔，适合机房内 48 V 集中供电",
+   "tagline_en": "4U rack with hot-swappable modules for centralized DC 48 V in equipment rooms.",
+   "specs": [
+    {
+     "name": "机架规格",
+     "value": "19 英寸 4U"
+    },
+    {
+     "name": "输入制式",
+     "value": "AC 220 V ±15%，50 Hz"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 48 V（43–58 V 可调）"
+    },
+    {
+     "name": "额定功率",
+     "value": "10 kW（5×2 kW 模块）"
+    },
+    {
+     "name": "冗余方式",
+     "value": "N+1（按负载配置）"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥94%（额定负载）"
+    },
+    {
+     "name": "通讯接口",
+     "value": "CAN/RS485，干接点告警"
+    },
+    {
+     "name": "冷却方式",
+     "value": "智能调速风扇，前进风后出风"
+    },
+    {
+     "name": "噪声",
+     "value": "≤55 dB（1 m）"
+    },
+    {
+     "name": "保护配置",
+     "value": "过压、过流、短路、过温、模块故障隔离"
+    },
+    {
+     "name": "环境温度",
+     "value": "-10–+50℃"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "482×600×176 mm（4U）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Rack size",
+     "value": "19-inch 4U"
+    },
+    {
+     "name": "Input",
+     "value": "AC 220 V ±15%，50 Hz"
+    },
+    {
+     "name": "Output",
+     "value": "DC 48 V (43–58 V adjustable)"
+    },
+    {
+     "name": "Rated power",
+     "value": "10 kW (5 × 2 kW modules)"
+    },
+    {
+     "name": "Redundancy",
+     "value": "N+1 (configured by load)"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥94% at rated load"
+    },
+    {
+     "name": "Communication",
+     "value": "CAN/RS485, dry-contact alarms"
+    },
+    {
+     "name": "Cooling",
+     "value": "Variable-speed fans, front-to-back airflow"
+    },
+    {
+     "name": "Noise",
+     "value": "≤55 dB（1 m）"
+    },
+    {
+     "name": "Protection",
+     "value": "Over-voltage, over-current, short circuit, over-temperature, module fault isolation"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-10–+50℃"
+    },
+    {
+     "name": "Dimensions",
+     "value": "482×600×176 mm（4U）"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-RM-5",
+     "power": "5 kW",
+     "input": "AC 220 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "4U 机架",
+     "application": "小型机房、单柜"
+    },
+    {
+     "model": "ZGY-RM-10",
+     "power": "10 kW",
+     "input": "AC 220 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "4U 机架",
+     "application": "通信站、收费站"
+    },
+    {
+     "model": "ZGY-RM-15",
+     "power": "15 kW",
+     "input": "AC 220 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "4U 机架",
+     "application": "多设备集中供电"
+    },
+    {
+     "model": "ZGY-RM-20",
+     "power": "20 kW",
+     "input": "AC 220 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "2×4U 并机",
+     "application": "中型机房"
+    },
+    {
+     "model": "ZGY-RM-30",
+     "power": "30 kW",
+     "input": "AC 220 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "3×4U 并机",
+     "application": "隧道控制室"
+    },
+    {
+     "model": "ZGY-RM-50",
+     "power": "50 kW",
+     "input": "AC 220 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "5×4U 并机",
+     "application": "港口/数据中心边缘"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-IT",
+   "name": "隔离电源转换器",
+   "name_en": "Isolation Power Converter",
+   "category": "线路传输与隔离",
+   "category_en": "Line Transmission & Isolation",
+   "url": "https://zlyg.nhpwr.com/en/products/transmission/isolation-converter.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/transmission/isolation-converter.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/isolate-cabinet.png",
+   "tagline": "1:1 电气隔离，抑制地电位差与共模干扰",
+   "tagline_en": "1:1 electrical isolation that suppresses earth potential differences and common-mode interference.",
+   "specs": [
+    {
+     "name": "输入制式",
+     "value": "AC 220 V ±10%，单相，50 Hz"
+    },
+    {
+     "name": "输出制式",
+     "value": "AC 220 V ±1%，50 Hz"
+    },
+    {
+     "name": "额定容量",
+     "value": "5 / 10 / 15 / 20 / 30 kVA"
+    },
+    {
+     "name": "隔离方式",
+     "value": "1:1 隔离变压器"
+    },
+    {
+     "name": "隔离耐压",
+     "value": "2500 V AC / 1 min"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥96%（额定负载）"
+    },
+    {
+     "name": "输出畸变",
+     "value": "THD ≤2%（线性负载）"
+    },
+    {
+     "name": "过载能力",
+     "value": "110% 额定负载可运行 60 s"
+    },
+    {
+     "name": "保护配置",
+     "value": "过流、过温、短路、旁路互锁"
+    },
+    {
+     "name": "防护/环境",
+     "value": "IP54，-10–+45℃"
+    },
+    {
+     "name": "冷却方式",
+     "value": "自然冷却"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "500×350×700 mm（10 kVA）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Input",
+     "value": "AC 220 V ±10%, single phase, 50 Hz"
+    },
+    {
+     "name": "Output",
+     "value": "AC 220 V ±1%，50 Hz"
+    },
+    {
+     "name": "Rated capacity",
+     "value": "5 / 10 / 15 / 20 / 30 kVA"
+    },
+    {
+     "name": "Isolation",
+     "value": "1:1 isolation transformer"
+    },
+    {
+     "name": "Isolation withstand",
+     "value": "2500 V AC / 1 min"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥96% at rated load"
+    },
+    {
+     "name": "Output THD",
+     "value": "THD ≤2% (linear load)"
+    },
+    {
+     "name": "Overload",
+     "value": "110% rated load for 60 s"
+    },
+    {
+     "name": "Protection",
+     "value": "Over-current, over-temperature, short circuit, bypass interlock"
+    },
+    {
+     "name": "Protection / environment",
+     "value": "IP54，-10–+45℃"
+    },
+    {
+     "name": "Cooling",
+     "value": "Natural cooling"
+    },
+    {
+     "name": "Dimensions",
+     "value": "500×350×700 mm（10 kVA）"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-IT-5",
+     "power": "5 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP54 壁挂",
+     "application": "小型机房、单柜"
+    },
+    {
+     "model": "ZGY-IT-10",
+     "power": "10 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地/壁挂",
+     "application": "监控机房、收费亭"
+    },
+    {
+     "model": "ZGY-IT-15",
+     "power": "15 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "隧道控制柜"
+    },
+    {
+     "model": "ZGY-IT-20",
+     "power": "20 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "通信机房"
+    },
+    {
+     "model": "ZGY-IT-30",
+     "power": "30 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "多柜集中隔离"
+    },
+    {
+     "model": "ZGY-IT-30B",
+     "power": "30 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP54 带旁路",
+     "application": "在线维护场景"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-ITB",
+   "name": "隔离转换器（户外双规格）",
+   "name_en": "Outdoor Isolation Converter (Dual Enclosure)",
+   "category": "线路传输与隔离",
+   "category_en": "Line Transmission & Isolation",
+   "url": "https://zlyg.nhpwr.com/en/products/transmission/outdoor-isolation-converter.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/transmission/outdoor-isolation-converter.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/isolate-pair.png",
+   "tagline": "两种柜体规格，覆盖 3–50 kVA 户外隔离与转换",
+   "tagline_en": "Two outdoor enclosure sizes covering 3–50 kVA isolation and conversion.",
+   "specs": [
+    {
+     "name": "柜体形式",
+     "value": "壁挂小柜/落地大柜"
+    },
+    {
+     "name": "输入制式",
+     "value": "AC 220 V 或 380 V，50 Hz"
+    },
+    {
+     "name": "输出制式",
+     "value": "AC 220 V 或 380 V（可定制变换）"
+    },
+    {
+     "name": "额定容量",
+     "value": "3 / 5 / 10 / 15 / 20 / 30 / 50 kVA"
+    },
+    {
+     "name": "隔离方式",
+     "value": "1:1 隔离变压器"
+    },
+    {
+     "name": "隔离耐压",
+     "value": "2500 V AC / 1 min"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥96%（额定负载）"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP55"
+    },
+    {
+     "name": "环境温度",
+     "value": "-25–+55℃"
+    },
+    {
+     "name": "冷却方式",
+     "value": "自然冷却，可选温控风扇"
+    },
+    {
+     "name": "保护配置",
+     "value": "过流、过温、短路、SPD、门开告警"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "700×450×1000 mm（20 kVA 落地）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Enclosure form",
+     "value": "Wall-mount small / floor-standing large"
+    },
+    {
+     "name": "Input",
+     "value": "AC 220 V or 380 V, 50 Hz"
+    },
+    {
+     "name": "Output",
+     "value": "AC 220 V or 380 V (custom ratio available)"
+    },
+    {
+     "name": "Rated capacity",
+     "value": "3 / 5 / 10 / 15 / 20 / 30 / 50 kVA"
+    },
+    {
+     "name": "Isolation",
+     "value": "1:1 isolation transformer"
+    },
+    {
+     "name": "Isolation withstand",
+     "value": "2500 V AC / 1 min"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥96% at rated load"
+    },
+    {
+     "name": "Protection rating",
+     "value": "IP55"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-25–+55℃"
+    },
+    {
+     "name": "Cooling",
+     "value": "Natural cooling, optional thermostatic fans"
+    },
+    {
+     "name": "Protection",
+     "value": "Over-current, over-temperature, short circuit, SPD, door alarm"
+    },
+    {
+     "name": "Dimensions",
+     "value": "700 × 450 × 1000 mm (20 kVA floor-standing)"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-ITB-3",
+     "power": "3 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP55 壁挂",
+     "application": "单点监控、门禁"
+    },
+    {
+     "model": "ZGY-ITB-5",
+     "power": "5 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP55 壁挂",
+     "application": "立杆设备、通信"
+    },
+    {
+     "model": "ZGY-ITB-10",
+     "power": "10 kVA",
+     "input": "AC 220 V",
+     "output": "AC 220 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "多路监控"
+    },
+    {
+     "model": "ZGY-ITB-15",
+     "power": "15 kVA",
+     "input": "AC 220/380 V",
+     "output": "AC 220/380 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "隧道洞口、园区"
+    },
+    {
+     "model": "ZGY-ITB-20",
+     "power": "20 kVA",
+     "input": "AC 380 V",
+     "output": "AC 380 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "港口、泵站"
+    },
+    {
+     "model": "ZGY-ITB-50",
+     "power": "50 kVA",
+     "input": "AC 380 V",
+     "output": "AC 380 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "集中隔离、配电"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-ATS",
+   "name": "终端智能电源转换柜",
+   "name_en": "Intelligent Terminal Power Conversion Cabinet",
+   "category": "末端转换与配电",
+   "category_en": "Terminal Conversion & Distribution",
+   "url": "https://zlyg.nhpwr.com/en/products/terminal/intelligent-conversion-cabinet.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/stainless-cabinet.png",
+   "tagline": "把远供直流母线转换成末端可用的 220 V 交流与 48 V 直流",
+   "tagline_en": "Converts the remote DC bus into 220 V AC and 48 V DC at the load.",
+   "specs": [
+    {
+     "name": "输入制式",
+     "value": "远供直流母线，DC 400–1500 V"
+    },
+    {
+     "name": "输入范围",
+     "value": "DC 180–450 V（低于 200 V 降额）"
+    },
+    {
+     "name": "输出制式",
+     "value": "AC 220 V ±2%，50 Hz；可选 DC 48 V"
+    },
+    {
+     "name": "额定容量",
+     "value": "5 / 10 / 15 / 20 / 30 kVA"
+    },
+    {
+     "name": "输出波形",
+     "value": "纯正弦波，THDv ≤3%（线性负载）"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥92%（额定负载）"
+    },
+    {
+     "name": "隔离耐压",
+     "value": "输入—输出 2500 V AC / 1 min"
+    },
+    {
+     "name": "保护配置",
+     "value": "防反接、过压/欠压、过流、短路、过温、SPD"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485/Modbus RTU、干接点，可选 4G"
+    },
+    {
+     "name": "防护/环境",
+     "value": "IP54，-25–+55℃，≤95% RH（无凝露）"
+    },
+    {
+     "name": "冷却方式",
+     "value": "智能温控风扇，独立进排风"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "700×500×1200 mm（20 kVA，含脚轮）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Input",
+     "value": "Remote DC bus, DC 400–1500 V"
+    },
+    {
+     "name": "Input range",
+     "value": "DC 180–450 V (derate below 200 V)"
+    },
+    {
+     "name": "Output",
+     "value": "AC 220 V ±2%, 50 Hz; optional DC 48 V"
+    },
+    {
+     "name": "Rated capacity",
+     "value": "5 / 10 / 15 / 20 / 30 kVA"
+    },
+    {
+     "name": "Output waveform",
+     "value": "Pure sine wave, THDv ≤3% (linear load)"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥92% at rated load"
+    },
+    {
+     "name": "Isolation withstand",
+     "value": "Input–output 2500 V AC / 1 min"
+    },
+    {
+     "name": "Protection",
+     "value": "Reverse polarity, over/under-voltage, over-current, short circuit, over-temperature, SPD"
+    },
+    {
+     "name": "Communication",
+     "value": "RS485/Modbus RTU, dry contacts, optional 4G"
+    },
+    {
+     "name": "Protection / environment",
+     "value": "IP54, -25 to +55 °C, ≤95% RH non-condensing"
+    },
+    {
+     "name": "Cooling",
+     "value": "Thermostatic fans, independent intake/exhaust"
+    },
+    {
+     "name": "Dimensions",
+     "value": "700 × 500 × 1200 mm (20 kVA, castors)"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-ATS-5",
+     "power": "5 kVA",
+     "input": "DC 400–1500 V",
+     "output": "AC 220 V / DC 48 V",
+     "distance": "—",
+     "protection": "IP54 室内",
+     "application": "小型前端、收费亭"
+    },
+    {
+     "model": "ZGY-ATS-10",
+     "power": "10 kVA",
+     "input": "DC 400–1500 V",
+     "output": "AC 220 V / DC 48 V",
+     "distance": "—",
+     "protection": "IP54 室内",
+     "application": "ETC 门架、监控箱"
+    },
+    {
+     "model": "ZGY-ATS-15",
+     "power": "15 kVA",
+     "input": "DC 400–1500 V",
+     "output": "AC 220 V / DC 48 V",
+     "distance": "—",
+     "protection": "IP54 室内",
+     "application": "隧道区域控制器"
+    },
+    {
+     "model": "ZGY-ATS-20",
+     "power": "20 kVA",
+     "input": "DC 400–1500 V",
+     "output": "AC 220 V / DC 48 V",
+     "distance": "—",
+     "protection": "IP54 室内",
+     "application": "通信机房、安防前端"
+    },
+    {
+     "model": "ZGY-ATS-30",
+     "power": "30 kVA",
+     "input": "DC 400–1500 V",
+     "output": "AC 220 V / DC 48 V",
+     "distance": "—",
+     "protection": "IP54 室内",
+     "application": "多负载集中供电"
+    },
+    {
+     "model": "ZGY-ATS-30S",
+     "power": "30 kVA",
+     "input": "DC 400–1500 V",
+     "output": "AC 220 V / DC 48 V",
+     "distance": "—",
+     "protection": "IP55 户外",
+     "application": "户外站点、港口现场"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-RT",
+   "name": "远程供电系统远端机",
+   "name_en": "Remote Feeding System Terminal",
+   "category": "末端转换与配电",
+   "category_en": "Terminal Conversion & Distribution",
+   "url": "https://zlyg.nhpwr.com/en/products/terminal/remote-terminal.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/terminal/remote-terminal.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/remote-terminal.png",
+   "tagline": "把 400–1500 V 远供母线降压为 48 V/220 V，就近供给末端设备",
+   "tagline_en": "Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load.",
+   "specs": [
+    {
+     "name": "输入制式",
+     "value": "DC 400–1500 V（远供母线）"
+    },
+    {
+     "name": "输入范围",
+     "value": "DC 180–450 V（低压降额）"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 48 V（43–58 V 可调）；可选 AC 220 V"
+    },
+    {
+     "name": "额定功率",
+     "value": "1 / 3 / 5 / 8 / 10 kW"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥90%（额定负载）"
+    },
+    {
+     "name": "隔离耐压",
+     "value": "1500 V AC / 1 min"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP65"
+    },
+    {
+     "name": "冷却方式",
+     "value": "自然冷却，独立风道"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485/Modbus RTU、干接点，可选 4G"
+    },
+    {
+     "name": "环境温度",
+     "value": "-40–+65℃"
+    },
+    {
+     "name": "保护配置",
+     "value": "防反接、过压/欠压、过流、短路、过温、SPD"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "500×350×700 mm（5 kW）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Input",
+     "value": "DC 400–1500 V (feeder bus)"
+    },
+    {
+     "name": "Input range",
+     "value": "DC 180–450 V (derate at low input)"
+    },
+    {
+     "name": "Output",
+     "value": "DC 48 V (43–58 V adjustable); optional AC 220 V"
+    },
+    {
+     "name": "Rated power",
+     "value": "1 / 3 / 5 / 8 / 10 kW"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥90% at rated load"
+    },
+    {
+     "name": "Isolation withstand",
+     "value": "1500 V AC / 1 min"
+    },
+    {
+     "name": "Protection rating",
+     "value": "IP65"
+    },
+    {
+     "name": "Cooling",
+     "value": "Natural cooling, independent duct"
+    },
+    {
+     "name": "Communication",
+     "value": "RS485/Modbus RTU, dry contacts, optional 4G"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-40–+65℃"
+    },
+    {
+     "name": "Protection",
+     "value": "Reverse polarity, over/under-voltage, over-current, short circuit, over-temperature, SPD"
+    },
+    {
+     "name": "Dimensions",
+     "value": "500×350×700 mm（5 kW）"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-RT-1",
+     "power": "1 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V",
+     "distance": "≤20 km",
+     "protection": "IP65 壁挂",
+     "application": "单点摄像机"
+    },
+    {
+     "model": "ZGY-RT-3",
+     "power": "3 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "≤20 km",
+     "protection": "IP65 壁挂",
+     "application": "路侧设备、通信"
+    },
+    {
+     "model": "ZGY-RT-5",
+     "power": "5 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "≤20 km",
+     "protection": "IP65 壁挂/落地",
+     "application": "ETC 门架、隧道"
+    },
+    {
+     "model": "ZGY-RT-8",
+     "power": "8 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "≤20 km",
+     "protection": "IP65 落地",
+     "application": "多路前端"
+    },
+    {
+     "model": "ZGY-RT-10",
+     "power": "10 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "≤20 km",
+     "protection": "IP65 落地",
+     "application": "集中供电点"
+    },
+    {
+     "model": "ZGY-RT-10S",
+     "power": "10 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "≤20 km",
+     "protection": "IP66 不锈钢",
+     "application": "海边、盐雾环境"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-OC",
+   "name": "智能室外远供电源柜",
+   "name_en": "Smart Outdoor Remote Power Cabinet",
+   "category": "户外柜与电源模块",
+   "category_en": "Outdoor Cabinets & Power Modules",
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/smart-outdoor-cabinet.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/hv-cabinet.png",
+   "tagline": "双开门室外防护柜，把远供转换、配电与温控装进一个柜体",
+   "tagline_en": "Double-door outdoor cabinet integrating conversion, distribution and thermal control.",
+   "specs": [
+    {
+     "name": "柜体形式",
+     "value": "双开门/单开门，室内外两用"
+    },
+    {
+     "name": "输入制式",
+     "value": "AC 220/380 V ±15%，50 Hz；可选 DC 400–1500 V"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 48 V、AC 220 V 或多路组合"
+    },
+    {
+     "name": "参考容量",
+     "value": "5 / 10 / 15 / 20 / 25 kVA"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥93%（额定负载）"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP55（可选 IP65 加强型）"
+    },
+    {
+     "name": "防雷配置",
+     "value": "输入 40 kA、输出 20 kA SPD（参考）"
+    },
+    {
+     "name": "环境控制",
+     "value": "温控风扇、加热除湿、水浸/门开告警可选"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485/Modbus RTU，可选 4G/NB-IoT"
+    },
+    {
+     "name": "环境温度",
+     "value": "-25–+55℃，≤95% RH"
+    },
+    {
+     "name": "柜体材质",
+     "value": "镀锌钢板喷塑，可选 304 不锈钢"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "900×600×1400 mm（15 kVA）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Enclosure form",
+     "value": "Double or single door, indoor/outdoor"
+    },
+    {
+     "name": "Input",
+     "value": "AC 220/380 V ±15%, 50 Hz; optional DC 400–1500 V"
+    },
+    {
+     "name": "Output",
+     "value": "DC 48 V, AC 220 V or multi-output"
+    },
+    {
+     "name": "Rated capacity",
+     "value": "5 / 10 / 15 / 20 / 25 kVA"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥93% at rated load"
+    },
+    {
+     "name": "Protection rating",
+     "value": "IP55 (IP65 reinforced optional)"
+    },
+    {
+     "name": "Surge protection",
+     "value": "40 kA input / 20 kA output SPD (reference)"
+    },
+    {
+     "name": "Environmental control",
+     "value": "Thermostatic fans, heater/dehumidifier, water and door alarms optional"
+    },
+    {
+     "name": "Communication",
+     "value": "RS485/Modbus RTU, optional 4G/NB-IoT"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-25–+55℃，≤95% RH"
+    },
+    {
+     "name": "Enclosure material",
+     "value": "Powder-coated galvanized steel, 304 stainless optional"
+    },
+    {
+     "name": "Dimensions",
+     "value": "900×600×1400 mm（15 kVA）"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-OC-5",
+     "power": "5 kVA",
+     "input": "AC 220 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "立杆监控、单个前端"
+    },
+    {
+     "model": "ZGY-OC-10",
+     "power": "10 kVA",
+     "input": "AC 220/380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "多路摄像机、RSU"
+    },
+    {
+     "model": "ZGY-OC-15",
+     "power": "15 kVA",
+     "input": "AC 220/380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "隧道洞口、收费站"
+    },
+    {
+     "model": "ZGY-OC-20",
+     "power": "20 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP55 落地",
+     "application": "港口、园区配电"
+    },
+    {
+     "model": "ZGY-OC-25",
+     "power": "25 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP65 加强",
+     "application": "海边、高湿现场"
+    },
+    {
+     "model": "ZGY-OC-25S",
+     "power": "25 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP65 不锈钢",
+     "application": "盐雾、腐蚀环境"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-OI",
+   "name": "户外一体化远供电源柜",
+   "name_en": "Integrated Outdoor Remote Power Cabinet",
+   "category": "户外柜与电源模块",
+   "category_en": "Outdoor Cabinets & Power Modules",
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/integrated-outdoor-cabinet.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/outdoor/integrated-outdoor-cabinet.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/outdoor-pair.png",
+   "tagline": "窄体一体化柜，适合立杆、壁挂和占地受限的远供点位",
+   "tagline_en": "Slim integrated cabinet for pole, wall or space-constrained sites.",
+   "specs": [
+    {
+     "name": "柜体形式",
+     "value": "窄体单开门，落地/壁挂/抱杆"
+    },
+    {
+     "name": "输入制式",
+     "value": "DC 400–1500 V；可选 AC 220 V"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 48 V 为主，可选 AC 220 V"
+    },
+    {
+     "name": "参考功率",
+     "value": "3 / 5 / 8 / 10 / 15 kW"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥92%（额定负载）"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP65"
+    },
+    {
+     "name": "冷却方式",
+     "value": "自然冷却+独立风道，可选温控风扇"
+    },
+    {
+     "name": "保护配置",
+     "value": "防反接、过压/欠压、过流、短路、过温、SPD"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485/Modbus RTU，可选 4G"
+    },
+    {
+     "name": "环境温度",
+     "value": "-40–+65℃"
+    },
+    {
+     "name": "柜体材质",
+     "value": "镀锌钢板喷塑，可选不锈钢"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "600×450×1000 mm（8 kW）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Enclosure form",
+     "value": "Slim single door, floor / wall / pole"
+    },
+    {
+     "name": "Input",
+     "value": "DC 400–1500 V; optional AC 220 V"
+    },
+    {
+     "name": "Output",
+     "value": "DC 48 V standard, optional AC 220 V"
+    },
+    {
+     "name": "Rated power",
+     "value": "3 / 5 / 8 / 10 / 15 kW"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥92% at rated load"
+    },
+    {
+     "name": "Protection rating",
+     "value": "IP65"
+    },
+    {
+     "name": "Cooling",
+     "value": "Natural cooling + duct, optional fans"
+    },
+    {
+     "name": "Protection",
+     "value": "Reverse polarity, over/under-voltage, over-current, short circuit, over-temperature, SPD"
+    },
+    {
+     "name": "Communication",
+     "value": "RS485/Modbus RTU, optional 4G"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-40–+65℃"
+    },
+    {
+     "name": "Enclosure material",
+     "value": "Powder-coated galvanized steel, stainless optional"
+    },
+    {
+     "name": "Dimensions",
+     "value": "600×450×1000 mm（8 kW）"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-OI-3",
+     "power": "3 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "IP65 壁挂/落地",
+     "application": "单点监控、通信设备"
+    },
+    {
+     "model": "ZGY-OI-5",
+     "power": "5 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V",
+     "distance": "—",
+     "protection": "IP65 壁挂/落地",
+     "application": "立杆摄像机、RSU"
+    },
+    {
+     "model": "ZGY-OI-8",
+     "power": "8 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP65 落地",
+     "application": "隧道洞口、园区"
+    },
+    {
+     "model": "ZGY-OI-10",
+     "power": "10 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP65 落地",
+     "application": "多路前端、泵站"
+    },
+    {
+     "model": "ZGY-OI-15",
+     "power": "15 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP65 落地",
+     "application": "集中供电点"
+    },
+    {
+     "model": "ZGY-OI-15S",
+     "power": "15 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP66 不锈钢",
+     "application": "海边、盐雾环境"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-PD",
+   "name": "综合智能配电远供柜",
+   "name_en": "Integrated Intelligent Distribution & Remote Power Cabinet",
+   "category": "户外柜与电源模块",
+   "category_en": "Outdoor Cabinets & Power Modules",
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/smart-distribution-cabinet.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/outdoor/smart-distribution-cabinet.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/distribution-open.png",
+   "tagline": "把远供、配电、计量、监控和保护集中到一台柜",
+   "tagline_en": "Combines remote power, distribution, metering, monitoring and protection in one cabinet.",
+   "specs": [
+    {
+     "name": "输入制式",
+     "value": "AC 380 V，三相四线+PE，50 Hz"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 48 V、AC 220 V 多路组合"
+    },
+    {
+     "name": "参考容量",
+     "value": "20 / 30 / 40 / 50 / 70 / 100 kVA"
+    },
+    {
+     "name": "计量精度",
+     "value": "电压/电流 0.5 级，电能 1.0 级（参考）"
+    },
+    {
+     "name": "显示",
+     "value": "7 英寸触摸 HMI"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485/Modbus RTU、Modbus TCP，可选 4G"
+    },
+    {
+     "name": "保护配置",
+     "value": "主断路器、分回路断路器、SPD、过压/欠压、过流、门开告警"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP54（室内/户外罩棚）"
+    },
+    {
+     "name": "冷却方式",
+     "value": "智能温控风扇"
+    },
+    {
+     "name": "环境温度",
+     "value": "-20–+55℃"
+    },
+    {
+     "name": "柜体材质",
+     "value": "镀锌钢板喷塑，可选不锈钢"
+    },
+    {
+     "name": "参考尺寸",
+     "value": "800×600×2000 mm（50 kVA）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Input",
+     "value": "AC 380 V, 3-phase 4-wire + PE, 50 Hz"
+    },
+    {
+     "name": "Output",
+     "value": "Multiple DC 48 V / AC 220 V outputs"
+    },
+    {
+     "name": "Rated capacity",
+     "value": "20 / 30 / 40 / 50 / 70 / 100 kVA"
+    },
+    {
+     "name": "Metering accuracy",
+     "value": "Voltage/current class 0.5, energy class 1.0 (reference)"
+    },
+    {
+     "name": "Display",
+     "value": "7-inch touch HMI"
+    },
+    {
+     "name": "Communication",
+     "value": "RS485/Modbus RTU, Modbus TCP, optional 4G"
+    },
+    {
+     "name": "Protection",
+     "value": "Main and branch breakers, SPD, over/under-voltage, over-current, door alarm"
+    },
+    {
+     "name": "Protection rating",
+     "value": "IP54 (indoor / outdoor canopy)"
+    },
+    {
+     "name": "Cooling",
+     "value": "Thermostatic fans"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-20–+55℃"
+    },
+    {
+     "name": "Enclosure material",
+     "value": "Powder-coated galvanized steel, stainless optional"
+    },
+    {
+     "name": "Dimensions",
+     "value": "800×600×2000 mm（50 kVA）"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-PD-20",
+     "power": "20 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "小型收费站"
+    },
+    {
+     "model": "ZGY-PD-30",
+     "power": "30 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "隧道洞口"
+    },
+    {
+     "model": "ZGY-PD-40",
+     "power": "40 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "园区配电"
+    },
+    {
+     "model": "ZGY-PD-50",
+     "power": "50 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "收费站/港口"
+    },
+    {
+     "model": "ZGY-PD-70",
+     "power": "70 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "大型站点"
+    },
+    {
+     "model": "ZGY-PD-100",
+     "power": "100 kVA",
+     "input": "AC 380 V",
+     "output": "DC 48 V / AC 220 V",
+     "distance": "—",
+     "protection": "IP54 落地",
+     "application": "集中配电中心"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-M",
+   "name": "铸铝防水远供电源模块",
+   "name_en": "Cast-aluminium Waterproof Remote Power Module",
+   "category": "户外柜与电源模块",
+   "category_en": "Outdoor Cabinets & Power Modules",
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/cast-aluminum-module.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/outdoor/cast-aluminum-module.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/aluminum-unit.png",
+   "tagline": "压铸铝壳体、IP67 防护，直接抱杆或挂墙安装",
+   "tagline_en": "Die-cast aluminium, IP67, pole or wall mounted directly.",
+   "specs": [
+    {
+     "name": "输入制式",
+     "value": "DC 400–1500 V（远供母线）"
+    },
+    {
+     "name": "输入范围",
+     "value": "DC 200–450 V（低压降额）"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 48 V（43–58 V 可调）"
+    },
+    {
+     "name": "额定功率",
+     "value": "5 / 10 kW"
+    },
+    {
+     "name": "输出电流",
+     "value": "100 A / 200 A"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥93%（额定负载）"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP67"
+    },
+    {
+     "name": "冷却方式",
+     "value": "自然冷却，壳体散热"
+    },
+    {
+     "name": "通讯接口",
+     "value": "CAN/RS485，可选干接点"
+    },
+    {
+     "name": "环境温度",
+     "value": "-40–+70℃"
+    },
+    {
+     "name": "保护配置",
+     "value": "防反接、过压/欠压、过流、短路、过温、SPD"
+    },
+    {
+     "name": "参考重量",
+     "value": "约 18 kg（10 kW）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Input",
+     "value": "DC 400–1500 V (feeder bus)"
+    },
+    {
+     "name": "Input range",
+     "value": "DC 200–450 V (derate at low input)"
+    },
+    {
+     "name": "Output",
+     "value": "DC 48 V (43–58 V adjustable)"
+    },
+    {
+     "name": "Rated power",
+     "value": "5 / 10 kW"
+    },
+    {
+     "name": "Output current",
+     "value": "100 A / 200 A"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥93% at rated load"
+    },
+    {
+     "name": "Protection rating",
+     "value": "IP67"
+    },
+    {
+     "name": "Cooling",
+     "value": "Natural cooling through housing"
+    },
+    {
+     "name": "Communication",
+     "value": "CAN/RS485, optional dry contacts"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-40–+70℃"
+    },
+    {
+     "name": "Protection",
+     "value": "Reverse polarity, over/under-voltage, over-current, short circuit, over-temperature, SPD"
+    },
+    {
+     "name": "Weight",
+     "value": "Approx. 18 kg (10 kW)"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-M-5",
+     "power": "5 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 100 A",
+     "distance": "≤20 km",
+     "protection": "IP67 抱杆/挂墙",
+     "application": "单点监控、通信"
+    },
+    {
+     "model": "ZGY-M-8",
+     "power": "8 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 160 A",
+     "distance": "≤20 km",
+     "protection": "IP67 抱杆/挂墙",
+     "application": "多路前端"
+    },
+    {
+     "model": "ZGY-M-10",
+     "power": "10 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 200 A",
+     "distance": "≤20 km",
+     "protection": "IP67 抱杆/挂墙",
+     "application": "集中供电点"
+    },
+    {
+     "model": "ZGY-M-10S",
+     "power": "10 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 200 A",
+     "distance": "≤20 km",
+     "protection": "IP67 不锈钢壳",
+     "application": "海边、盐雾"
+    },
+    {
+     "model": "ZGY-M-10H",
+     "power": "10 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 200 A",
+     "distance": "≤20 km",
+     "protection": "IP67 加强散热",
+     "application": "高温地区"
+    },
+    {
+     "model": "ZGY-M-10D",
+     "power": "10 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 200 A",
+     "distance": "≤20 km",
+     "protection": "IP67 双路输出",
+     "application": "双负载冗余"
+    }
+   ]
+  },
+  {
+   "series": "ZGY-ML",
+   "name": "铝壳室外远供电源模块",
+   "name_en": "Aluminium-housing Outdoor Remote Power Module",
+   "category": "户外柜与电源模块",
+   "category_en": "Outdoor Cabinets & Power Modules",
+   "url": "https://zlyg.nhpwr.com/en/products/outdoor/aluminum-module.html/",
+   "url_zh": "https://zlyg.nhpwr.com/products/outdoor/aluminum-module.html",
+   "image": "https://zlyg.nhpwr.com/assets/img/cut/rrru-remote.png",
+   "tagline": "铝型材壳体、轻量化设计，适合立杆与狭小空间",
+   "tagline_en": "Aluminium profile, lightweight, for poles and tight spaces.",
+   "specs": [
+    {
+     "name": "输入制式",
+     "value": "DC 400–1500 V（远供母线）"
+    },
+    {
+     "name": "输入范围",
+     "value": "DC 250–450 V（低压降额）"
+    },
+    {
+     "name": "输出制式",
+     "value": "DC 48 V（43–58 V 可调）"
+    },
+    {
+     "name": "额定功率",
+     "value": "3 / 5 kW"
+    },
+    {
+     "name": "输出电流",
+     "value": "60 A / 100 A"
+    },
+    {
+     "name": "转换效率",
+     "value": "≥93%（额定负载）"
+    },
+    {
+     "name": "防护等级",
+     "value": "IP66"
+    },
+    {
+     "name": "冷却方式",
+     "value": "自然冷却，铝型材散热"
+    },
+    {
+     "name": "通讯接口",
+     "value": "RS485/Modbus RTU，可选干接点"
+    },
+    {
+     "name": "环境温度",
+     "value": "-40–+65℃"
+    },
+    {
+     "name": "保护配置",
+     "value": "防反接、过压/欠压、过流、短路、过温、SPD"
+    },
+    {
+     "name": "参考重量",
+     "value": "约 9 kg（5 kW）"
+    }
+   ],
+   "specs_en": [
+    {
+     "name": "Input",
+     "value": "DC 400–1500 V (feeder bus)"
+    },
+    {
+     "name": "Input range",
+     "value": "DC 250–450 V (derate at low input)"
+    },
+    {
+     "name": "Output",
+     "value": "DC 48 V (43–58 V adjustable)"
+    },
+    {
+     "name": "Rated power",
+     "value": "3 / 5 kW"
+    },
+    {
+     "name": "Output current",
+     "value": "60 A / 100 A"
+    },
+    {
+     "name": "Efficiency",
+     "value": "≥93% at rated load"
+    },
+    {
+     "name": "Protection rating",
+     "value": "IP66"
+    },
+    {
+     "name": "Cooling",
+     "value": "Natural cooling through aluminium profile"
+    },
+    {
+     "name": "Communication",
+     "value": "RS485/Modbus RTU, optional dry contacts"
+    },
+    {
+     "name": "Ambient temperature",
+     "value": "-40–+65℃"
+    },
+    {
+     "name": "Protection",
+     "value": "Reverse polarity, over/under-voltage, over-current, short circuit, over-temperature, SPD"
+    },
+    {
+     "name": "Weight",
+     "value": "Approx. 9 kg (5 kW)"
+    }
+   ],
+   "models": [
+    {
+     "model": "ZGY-ML-3",
+     "power": "3 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 60 A",
+     "distance": "≤20 km",
+     "protection": "IP66 抱杆/挂墙",
+     "application": "单点摄像机"
+    },
+    {
+     "model": "ZGY-ML-5",
+     "power": "5 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 100 A",
+     "distance": "≤20 km",
+     "protection": "IP66 抱杆/挂墙",
+     "application": "路侧设备、通信"
+    },
+    {
+     "model": "ZGY-ML-5H",
+     "power": "5 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 100 A",
+     "distance": "≤20 km",
+     "protection": "IP66 加强散热",
+     "application": "高温地区"
+    },
+    {
+     "model": "ZGY-ML-5S",
+     "power": "5 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 100 A",
+     "distance": "≤20 km",
+     "protection": "IP66 防腐",
+     "application": "海边、盐雾"
+    },
+    {
+     "model": "ZGY-ML-5D",
+     "power": "5 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 100 A",
+     "distance": "≤20 km",
+     "protection": "IP66 双路输出",
+     "application": "双负载"
+    },
+    {
+     "model": "ZGY-ML-8",
+     "power": "8 kW",
+     "input": "DC 400–1500 V",
+     "output": "DC 48 V / 160 A",
+     "distance": "≤20 km",
+     "protection": "IP66 抱杆/挂墙",
+     "application": "多路前端"
+    }
+   ]
+  }
+ ]
+}
