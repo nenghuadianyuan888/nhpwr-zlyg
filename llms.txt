@@ -7,7 +7,7 @@
 - Company: 济南能华机电设备有限公司 (Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.), brand NH POWER
 - Contact: 0531-68684888 / 18766446695 / 18766446695@163.com
 - Address: 山东省济南市高新区联合财富广场1号楼1506
-- Last updated: 2027-01-01
+- Last updated: 2027-01-02
 
 ## Products
 - [远供电源系统电源发生器 / Remote Feeding Power Generator](https://zlyg.nhpwr.com/products/headend/power-generator.html) — ZGY-SG, 10 / 20 / 30 / 40 / 50 / 60 kW, ≥94%（额定负载）

@@ -2,10 +2,10 @@
  "full_indexnow_at": "2026-12-31 21:10:04 +0800",
  "full_indexnow_count": 3583,
  "last_run": {
-  "at": "2027-01-02 09:25:11 +0800",
+  "at": "2027-01-02 14:26:30 +0800",
   "site": "zlyg",
   "host": "zlyg.nhpwr.com",
-  "url_count": 3593,
+  "url_count": 3603,
   "bing_sitemap_ping": [
    {
     "sitemap": "https://zlyg.nhpwr.com/sitemap.xml",
@@ -27,8 +27,8 @@
    }
   ]
  },
- "bing_sitemap_ping_at": "2027-01-02 09:25:11 +0800",
- "google_sitemap_ping_at": "2027-01-02 09:25:11 +0800",
+ "bing_sitemap_ping_at": "2027-01-02 14:26:30 +0800",
+ "google_sitemap_ping_at": "2027-01-02 14:26:30 +0800",
  "last_indexnow_full": {
   "at": "2026-12-31 21:10:04 +0800",
   "site": "zlyg",
